@@ -6,7 +6,8 @@
 - src/assets/tx_degf.png  "°f" in the style of the existing "°c" (89.png)
 - src/assets/tx_minus.png minus sign for negative temperatures
 - Makes the images drawn over the globe transparent where they were black, by changing only their
-  palettes (alpha = brightness), so text no longer cuts black boxes out of the globe. Safe to rerun.
+  palettes (premultiplied: colour kept, alpha = brightness), so text no longer cuts black boxes out of
+  the globe and looks the same over black. Safe to rerun.
 
 Usage: python3 tools/build_text.py
 """
@@ -41,16 +42,32 @@ def read_tga(path):
     return b, 18 + idlen
 
 
-def unmultiply_palette(path):
+def premultiply_palette(path):
+    """Make black transparent without changing how the image looks over black: each palette colour
+    keeps its RGB and gets alpha = its brightest channel, which is premultiplied form (see write_tga).
+    Entries that already are (alpha == brightest channel) are left alone, so this is safe to rerun."""
     b, off = read_tga(path)
-    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4).astype(float).copy()
-    m = pal[:, :3].max(axis=1)
-    a = pal[:, 3] * m / 255.0
-    rgb = np.where(m[:, None] > 0, pal[:, :3] * 255.0 / np.maximum(m[:, None], 1), 0)
-    new = np.concatenate([np.round(rgb), np.round(a)[:, None]], axis=1).clip(0, 255).astype(np.uint8)
-    new[new[:, 3] == 0] = 0
+    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4).astype(int).copy()
+    for e in pal:
+        if e[3] == 0:
+            e[:] = 0
+            continue
+        m = max(e[0], e[1], e[2])
+        if m == e[3]:
+            continue
+        c = [(v * e[3] + 127) // 255 for v in e[:3]]      # colour as it looked over black
+        e[:3] = c
+        e[3] = max(c)
+    pal[pal[:, 3] == 0] = 0
     with open(path, 'wb') as f:
-        f.write(b[:off] + new.tobytes() + b[off + 1024:])
+        f.write(b[:off] + pal.astype(np.uint8).tobytes() + b[off + 1024:])
+
+
+def visible_lum(rgba):
+    """Brightness over black, whether or not the palette was already premultiplied."""
+    rgba = rgba.astype(float)
+    m = rgba[..., :3].max(axis=-1)
+    return np.where(np.abs(m - rgba[..., 3]) < 1, m, m * rgba[..., 3] / 255.0)
 
 
 def glyph(ch, ss=4):
@@ -73,8 +90,7 @@ def deg_f():
     w = struct.unpack('<H', b[22:24])[0]
     pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4)
     px = np.frombuffer(b[off + 1024:off + 1024 + pw * h], np.uint8).reshape(h, pw)[:, :w]
-    rgba = pal[px].astype(float)
-    lum = rgba[..., :3].max(axis=2) * rgba[..., 3] / 255.0
+    lum = visible_lum(pal[px])
     dot = lum[15:20, 22:27].copy()          # one dot of the c's top row, centred at (24, 17)
     out = lum.copy()
     out[:, 10:] = 0                          # drop the c, keep the degree sign
@@ -107,8 +123,7 @@ def minus():
     w = struct.unpack('<H', b[22:24])[0]
     pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4)
     px = np.frombuffer(b[off + 1024:off + 1024 + pw * h], np.uint8).reshape(h, pw)[:, :w]
-    rgba = pal[px].astype(float)
-    lum = rgba[..., :3].max(axis=2) * rgba[..., 3] / 255.0
+    lum = visible_lum(pal[px])
     lum[lum < 90] = 0
     img = np.zeros((h, w, 4), np.uint8)
     img[..., :3] = 255
@@ -121,7 +136,7 @@ def main():
     for ch, name in CHARS.items():
         write_tga(os.path.join(ASSETS, 'tx_%s.png' % name), glyph(ch))
     for n in OVER_GLOBE:
-        unmultiply_palette(os.path.join(ASSETS, n))
+        premultiply_palette(os.path.join(ASSETS, n))
     write_tga(os.path.join(ASSETS, 'tx_degf.png'), deg_f())
     write_tga(os.path.join(ASSETS, 'tx_minus.png'), minus())
     print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png' % (len(CHARS), len(OVER_GLOBE)))

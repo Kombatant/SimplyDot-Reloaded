@@ -59,8 +59,12 @@ def write_tga(path, rgba):
     """rgba: HxWx4 uint8 array. Writes 8-bit palette TGA with Zepp's SOMH id block."""
     h, w = rgba.shape[:2]
     pw = (w + 15) // 16 * 16
-    flat = rgba.reshape(-1, 4)
-    flat = np.where(flat[:, 3:4] == 0, 0, flat)            # all transparent pixels -> one entry
+    flat = rgba.reshape(-1, 4).astype(np.uint32)
+    # The watch blends palette colours as premultiplied alpha (out = rgb + background * (1 - a)),
+    # so store each colour already multiplied by its alpha. Over black this looks the same however
+    # the watch blends; straight colours with partial alpha come out too bright (boxes, bold edges).
+    flat[:, :3] = (flat[:, :3] * flat[:, 3:4] + 127) // 255
+    flat = np.where(flat[:, 3:4] == 0, 0, flat).astype(np.uint8)   # all transparent pixels -> one entry
     colours, idx = np.unique(flat, axis=0, return_inverse=True)
     if len(colours) > 256:
         raise SystemExit('%s: %d colours, palette holds 256' % (path, len(colours)))
