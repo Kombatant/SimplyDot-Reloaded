@@ -1,0 +1,82 @@
+# SimplyDot Reloaded
+
+A minimal dot-matrix watch face for the **Amazfit Bip Max** (Zepp OS, 432 × 514).
+Every line is right-aligned, the big clock dominates the middle, and the minutes come in a colour of your choice.
+
+![SimplyDot Reloaded: normal screen, battery estimate and always-on screen](docs/screenshot.png)
+
+*Left to right: the normal screen, the battery-time estimate after tapping the battery, and the always-on screen.*
+
+## Install
+
+<img src="docs/install-qr.png" alt="Install QR code" width="220" align="right">
+
+1. Open this page on another screen (a computer, for example).
+2. In the **Zepp** app on your phone, go to **Profile → your watch → Developer Mode → Scan**.
+3. Scan the QR code. The watch face downloads from the [latest release](../../releases/latest) and installs on your watch.
+
+If you don't see **Developer Mode**, go to **Profile → Settings → About** and tap the Zepp logo 7 times.
+Your phone and watch must be signed in to the same Zepp account, and you need Zepp app 6.6.0 or newer.
+
+The QR code contains:
+
+```
+zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/latest/download/SimplyDot_Reloaded.zip
+```
+
+You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../releases) and host it anywhere. Build your own QR code from its direct-download link with `https://` replaced by `zpkd1://`.
+
+<br clear="right">
+
+## Features
+
+- **Big clock with coloured minutes.** Tap the clock to cycle the minute colour: white, red, blue, YInMn blue (default), amber, yellow and purple. The am/pm marker (12-hour mode) follows the same colour, and your choice is remembered.
+- **One-line date:** `sat 03 jan 2026`, with the full four-digit year.
+- **Battery time left.** Tap the battery line to show an estimate, such as `13d 20h left`, for 5 seconds. See [How the battery estimate works](#how-the-battery-estimate-works).
+- **Activity and weather:** steps, current temperature with a weather icon, BioCharge (%), and heart rate with a red heart.
+- **Always-on display:** hours and the coloured minutes on black.
+- **Layout:** all lines end on the same right edge, with equal spacing between them.
+
+## How the battery estimate works
+
+Zepp OS gives watch faces the battery percentage but not the charging status, so the face learns from the percentage alone:
+
+- It notes the level and time after each charge (a rise of 2% or more, or reaching 100%) and measures how fast the battery drops from there.
+- It keeps a learned average drain rate from earlier charge cycles, so the estimate is sensible even right after charging. It switches to the current cycle's rate as data comes in.
+- Right after installing, it shows `still learning` until it has seen at least a 3% drop over 3 hours. It shows `charging` if it sees the level rise while you look at the face.
+- The data survives watch restarts. It is stored in the watch's system settings with a backup file.
+
+## Repository layout
+
+```
+src/                  watch face package contents (what goes into device.zip)
+  app.json            app manifest (appId, version, target device)
+  app.js
+  watchface/index.js  the watch face (Zepp OS API 1.0)
+  assets/             images in Zepp's TGA format (named .png)
+docs/                 screenshot and install QR code
+```
+
+The images in `assets/` are not real PNG files. They are Zepp palette TGA images (RGBA palette, width padded to 16 px). Re-saving them as ordinary PNGs will break the face.
+
+### Building the package yourself
+
+The installable package is a zip that contains one file, `device.zip`, which holds the contents of `src/`:
+
+```sh
+cd src && zip -r -D -X ../device.zip . -x '.*' && cd ..
+zip SimplyDot_Reloaded.zip device.zip
+```
+
+When you publish a release, attach the zip under exactly this name, `SimplyDot_Reloaded.zip`. The install QR code always downloads that file from the latest release.
+
+## Credits
+
+- Based on the **simple_dot** watch face for the Amazfit Bip 6, made with SashaCX75's Watch Face Editor.
+- Dot lettering for the weekdays, months and battery messages uses the **Doto** font (SIL Open Font License 1.1).
+- Ported to the Bip Max and extended with colour switching, the one-line date, the battery estimate and the new layout.
+
+## Notes
+
+- Built for and tested on the Amazfit Bip Max. Other Zepp OS watches with a different screen size are not supported.
+- Hosting your own build? Keep the same `appId` in `src/app.json` and raise `version.code`, so the new build replaces the old one on the watch.
