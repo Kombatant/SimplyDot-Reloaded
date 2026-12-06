@@ -87,7 +87,7 @@ When you publish a release, attach the zip as `SimplyDot_Reloaded.zip`. The inst
 
 ## Credits
 
-- Based on the **simple_dot** watch face for the Amazfit Bip 6, made with SashaCX75's Watch Face Editor.
+- Based on nyliya's [**simple_dot**](https://amazfitwatchfaces.com/bip/view/45302) watch face for the Amazfit Bip 6, made with SashaCX75's Watch Face Editor.
 - Land outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain). City names and coordinates from [GeoNames](https://www.geonames.org/) (CC BY 4.0).
 - Dot lettering for the weekdays, months and battery messages uses the **Doto** font (SIL Open Font License 1.1).
 - Ported to the Bip Max and extended with colour switching, the one-line date, the battery estimate, the location globe and the new layout.
