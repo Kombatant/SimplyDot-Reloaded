@@ -10,18 +10,23 @@ aksakovo	433	278
 al 'uyaynah	249	464
 al hamidiyah	254	555
 al medina	245	396
-albion	492	-1226
+albion	492	-1226	-32	-28
+albion	422	-848	-20	-16
 algê	367	31
-alhandra	-74	-349
+alhandra	-74	-349	-12	-12
+alhandra	389	-90	0	4
 aljzayr	367	31
 alkhrtwm bhry	156	325
-alkmaar	526	47
+alkmaar	526	47	4	8
+alkmaar	58	-550	-12	-12
 almodôvar	375	-81
 alpercata	-190	-420
 altus	346	-993
-amarante	-62	-428
+amarante	-62	-428	-12	-12
+amarante	413	-81	0	4
 amvrosiyivka	478	385
-an nasiriyah	272	312
+an nasiriyah	272	312	8	12
+an nasiriyah	326	129	8	8
 an nuhud	127	284
 andrelândia	-217	-443
 anie	78	12
@@ -35,7 +40,8 @@ ardrossan	557	-48
 arenillas	-36	-801
 argun	433	459
 armidale	-305	1517
-artesia	339	-1181
+artesia	339	-1181	-32	-28
+artesia	328	-1044	-28	-24
 arue	-175	-1495
 arvand kenar	300	485
 as sālimīyah	293	481
@@ -195,10 +201,13 @@ eustis	289	-817
 ewell	513	-2
 ez zahra	367	103
 fernando prestes	-213	-487
-ferndale	425	-831
+ferndale	425	-831	-20	-16
+ferndale	488	-1226	-32	-28
+ferndale	517	-34	0	4
 foum jam’a	320	-70
 fraccionamiento galaxia tarímbaro	198	-1012
-frederick	394	-774
+frederick	394	-774	-20	-16
+frederick	401	-1049	-28	-24
 fu-shun-shih	419	1239
 fukawa	358	1402
 furth im wald	493	128
@@ -240,7 +249,12 @@ hakha	226	936
 haldia	221	881
 hang-dang	366	1145
 harrodsburg	378	-848
-hastings	509	6
+hastings	509	6	0	4
+hastings	-396	1768	52	48
+hastings	406	-984	-24	-20
+hastings	-383	1452	44	40
+hastings	426	-853	-20	-16
+hastings	84	-131	0	0
 hazel dell	457	-1227
 he shan qu	286	1123
 herkimer	430	-750
@@ -307,7 +321,8 @@ kelaat mgouna	312	-61
 kelle	-1	145
 kenderes	472	207
 kerpen	509	67
-kesabpur	229	892
+kesabpur	229	892	24	24
+kesabpur	230	883	22	22
 kete krachi	78	0
 khapar	215	739
 khlong chan	138	1006
@@ -339,14 +354,18 @@ kütahya	394	300
 kūrāli	308	766
 l'ametlla del vallès	417	23
 la labor	145	-890
-la mesa	328	-1170
+la mesa	328	-1170	-32	-28
+la mesa	53	-739	-20	-20
 lagoa da confusao	-108	-496
 laitan	302	1065
 langenberg	518	83
 langlin	264	1116
 lasa ainjalasa	341	-1182
 lauf an der pegnitz	495	113
-laurel	391	-768
+laurel	391	-768	-20	-16
+laurel	317	-891	-24	-20
+laurel	141	1209	32	32
+laurel	457	-1088	-28	-24
 le grand-saconnex	462	61
 le portel	507	16
 lent	519	59
@@ -363,7 +382,8 @@ luos andžels	341	-1182
 lu’an	317	1165
 lílongve	-140	338
 madryd	404	-37
-magenta	455	89
+magenta	455	89	4	8
+magenta	-223	1665	44	44
 mahneshan	367	477
 malaybalay	82	1251
 malayinkeezhu	85	770
@@ -391,7 +411,8 @@ mbera	159	-58
 mbuguni	-36	370
 me dan	36	987
 mecayapan	182	-948
-medford	423	-1229
+medford	423	-1229	-32	-28
+medford	424	-711	-20	-16
 medina de rioseco	419	-50
 mediolan	455	92
 meerut city	290	777
@@ -516,7 +537,9 @@ pézenas	435	34
 qerbelaja	326	440
 qionghu	288	1124
 quillacollo	-174	-663
-quincy	423	-710
+quincy	423	-710	-20	-16
+quincy	399	-914	-24	-20
+quincy	472	-1199	-32	-28
 qus	259	328
 rahmatabad	286	591
 rairangpur	223	862
@@ -527,7 +550,10 @@ rayon akz	468	367
 razkrižje	465	163
 redenção	-80	-500
 rensha	301	1076
-retiro	404	-37
+retiro	404	-37	4	8
+retiro	-346	-584	-12	-12
+retiro	61	-755	-20	-20
+retiro	-361	-718	-12	-16
 reuver	513	61
 rialto	341	-1174
 rio colorado	-390	-641
@@ -562,11 +588,14 @@ santa fe do sul	-202	-509
 santa maria da boa vista	-88	-398
 santafe de bogota	46	-741
 santo antônio do monte	-201	-453
-santo tomas	141	1211
+santo tomas	141	1211	32	32
+santo tomas	108	-748	-20	-20
+santo tomas	121	-851	-24	-24
 santo tomé	-317	-608
 sao gabriel	-303	-543
 sao jose da lapa	-197	-440
-sao vicente	-240	-464
+sao vicente	-240	-464	-12	-12
+sao vicente	328	-170	0	4
 sawara	359	1405
 schönkirchen	543	102
 serravalle	440	125
@@ -604,7 +633,8 @@ soueto	-263	279
 south croydon	514	-1
 srinigar	341	748
 st james's	515	-1
-st. charles	386	-769
+st. charles	386	-769	-20	-16
+st. charles	419	-883	-24	-20
 stadtoldendorf	519	96
 stepanavan	410	444
 sterlibashevo	534	553
@@ -619,7 +649,8 @@ sundbyberg	594	180
 sungai kob	54	1006
 sunne	598	131
 suva	-181	1784
-syracuse	430	-761
+syracuse	430	-761	-20	-16
+syracuse	411	-1121	-28	-24
 sāhibganj	252	876
 sāja	217	813
 sındırgı	392	282

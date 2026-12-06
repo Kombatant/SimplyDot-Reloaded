@@ -56,7 +56,12 @@ barreiro	387	-91
 barrett town	185	-778
 basmat	193	772
 batal	167	1216
-bedford	521	-5
+bedford	521	-5	0	4
+bedford	328	-971	-24	-20
+bedford	447	-637	-16	-12
+bedford	429	-715	-20	-16
+bedford	-327	261	8	8
+bedford	-319	1159	32	32
 beecroft	-337	1511
 beixín	399	1164
 bejrut oshs'	339	355
@@ -103,13 +108,17 @@ bāli	226	883
 cadereyta	256	-1000
 cajabamba	-76	-780
 cajari	-33	-450
-caldwell	437	-1167
+caldwell	437	-1167	-28	-24
+caldwell	408	-743	-20	-16
 calumpang	146	1211
 camagüey	214	-779
 camargo	434	-39
 cambuí	-226	-461
-campbell	373	-1219
-campbelltown	-341	1508
+campbell	373	-1219	-32	-28
+campbell	411	-806	-20	-16
+campbell	-353	1492	44	40
+campbelltown	-341	1508	44	40
+campbelltown	-349	1387	42	38
 cangas del narcea	432	-66
 capljina	431	177
 capodrise	410	143
@@ -146,8 +155,10 @@ cobadin	441	282
 conselheiro lafaiete	-207	-438
 coolidge	330	-1115
 coquitlam town centre	493	-1228
-corning	421	-771
-cottage grove	448	-929
+corning	421	-771	-20	-16
+corning	399	-1222	-32	-28
+cottage grove	448	-929	-24	-20
+cottage grove	438	-1231	-32	-28
 croissy-sur-seine	489	21
 ct 0012	456	-735
 cuchi	-146	169
@@ -167,7 +178,8 @@ dipayal	293	809
 diéouzon	72	-73
 diòng-chŭng	439	1253
 djemmal	356	108
-dolo	135	396
+dolo	135	396	12	12
+dolo	454	121	4	8
 donnycarney	534	-62
 donsohouo	64	-57
 dubrovytsya	516	266
@@ -344,7 +356,8 @@ laitila	609	217
 laives	464	113
 lajeado novo	-62	-470
 lake grove	409	-731
-langgar	367	815
+langgar	367	815	24	24
+langgar	61	1004	32	32
 larsmo	638	227
 las palmas	229	-1099
 launaguet	437	15
@@ -468,7 +481,8 @@ omihachiman	351	1361
 ongkharak	141	1010
 orange farm	-265	279
 orange park	302	-817
-oswego	417	-884
+oswego	417	-884	-24	-20
+oswego	435	-765	-20	-16
 ouellah	-114	433
 oyama-kanaicho	357	1397
 pagaluñgan	71	1244
@@ -537,10 +551,13 @@ saint-juéry	439	22
 salvador de bahio	-130	-385
 samālkha	292	770
 san bartolome de tirajana	279	-156
-san nicolás	280	-158
+san nicolás	280	-158	0	4
+san nicolás	205	-999	-24	-24
 san paulas	-235	-466
 san-ja	183	1095
-sandown	507	-12
+sandown	507	-12	0	4
+sandown	-261	281	8	8
+sandown	429	-712	-20	-16
 sangli	169	746
 sant petersburgo	599	303
 sant'ilario d'enza	448	104

@@ -34,13 +34,15 @@ apace	467	159
 apan	197	-985
 aradeo	401	181
 arbizzano-santa maria	455	109
-arlington heights	421	-880
+arlington heights	421	-880	-24	-20
+arlington heights	410	-752	-20	-16
 astkhlm	593	181
 asunsiyona	-253	-576
 ateli mandi	281	763
 augsburg	484	109
 aulendorf	480	96
-aveiro	406	-86
+aveiro	406	-86	0	4
+aveiro	-36	-553	-12	-12
 awash	90	402
 ayazlı	410	375
 ayrivan	402	445
@@ -153,7 +155,8 @@ colider	-108	-555
 conceicao do castelo	-204	-412
 corbasca	463	272
 corbeni	453	246
-country club	259	-803
+country club	259	-803	-20	-16
+country club	380	-1213	-32	-28
 couëron	472	-17
 crest hill	416	-881
 ct 0014	456	-735
@@ -205,7 +208,8 @@ espargos	168	-229
 ezanville	490	24
 fandriana	-202	474
 fangshan	397	1160
-faro	370	-79
+faro	370	-79	0	4
+faro	-22	-567	-12	-12
 felege neway	63	369
 fernandes pinheiro	-254	-505
 findon	-349	1385
@@ -257,7 +261,8 @@ haren	528	72
 havelberg	528	121
 havelian	341	732
 hazro	382	408
-hendersonville	363	-866
+hendersonville	363	-866	-24	-20
+hendersonville	353	-825	-20	-16
 heng-chou	269	1126
 herbrechtingen	486	102
 hibarigaoka	357	1395
@@ -288,7 +293,8 @@ jalai nur	494	1177
 jali	140	745
 jedda	215	392
 jemeppe-sur-sambre	505	47
-jericho	319	354
+jericho	319	354	8	12
+jericho	408	-735	-20	-16
 jia xing shi	308	1208
 jima abajo	191	-704
 jonage	458	50
@@ -343,7 +349,8 @@ korokaha	99	-56
 kosmichnyi	478	352
 kotlas	613	467
 krapkowice	505	180
-krasnoarmeysk	510	457
+krasnoarmeysk	510	457	16	16
+krasnoarmeysk	561	381	12	12
 ksawerów	517	194
 kullada	200	846
 kuma	337	1329
@@ -514,10 +521,12 @@ pante makasar	-92	1244
 parakar	402	444
 paramaribo	59	-552
 paranaíba	-197	-512
-pari	-235	-466
+pari	-235	-466	-12	-12
+pari	489	23	4	8
 pascagoula	304	-886
 paschall	399	-752
-paterson	409	-742
+paterson	409	-742	-20	-16
+paterson	-334	260	8	8
 patos de minas	-186	-465
 pearl	323	-901
 pedra azul	-160	-413
@@ -533,7 +542,10 @@ plan de ayala	205	-975
 playa de san juan	282	-168
 ploieşti	450	260
 plosca	440	251
-plymouth	504	-41
+plymouth	504	-41	0	4
+plymouth	450	-935	-24	-20
+plymouth	417	-731	-20	-16
+plymouth	167	-622	-16	-16
 po'loti	390	657
 ponciano arriaga	223	-986
 portico di caserta	411	143
@@ -583,7 +595,10 @@ saint-paul	-210	553
 saint-tropez	433	66
 sakchu-ŭp	404	1250
 san carlos de bolivar	-362	-611
-san francisco	378	-1224
+san francisco	378	-1224	-32	-28
+san francisco	85	1260	32	32
+san francisco	-314	-621	-12	-12
+san francisco	100	-841	-24	-24
 san ignacio rio muerto	274	-1102
 san salvador de jujuy	-242	-653
 san'jan	343	1087
@@ -629,10 +644,12 @@ slantsy	591	281
 sououon	373	1270
 souq larb'a al gharb	347	-60
 southwood	510	-1141
-sovetskoye	411	727
+sovetskoye	411	727	24	24
+sovetskoye	523	854	28	28
 sri madhopur	275	756
 strensall	540	-10
-stuttgart	488	92
+stuttgart	488	92	4	8
+stuttgart	345	-916	-24	-20
 su-ch’ien-ch’eng	339	1183
 sulakyurt	402	337
 sun city west	337	-1123
@@ -652,7 +669,8 @@ tamayong	71	1254
 tando muhammad khan	251	685
 taoyuan ju	226	1139
 tarquinia	423	118
-tavares	288	-817
+tavares	288	-817	-20	-16
+tavares	-76	-379	-12	-12
 tawang town	276	918
 taylors lakes	-377	1448
 techirghiol	440	286
@@ -665,7 +683,8 @@ thi tran lam son	199	1054
 thoi-nam-su	230	1202
 thum	507	130
 thị trấn sao vàng	199	1055
-tipton	525	-21
+tipton	525	-21	0	4
+tipton	403	-860	-20	-16
 tire	381	277
 tlacotepec	187	-977
 tn̂g-soa-chhī	282	1130
@@ -706,7 +725,8 @@ vicuña mackenna	-339	-644
 vieux-montreal	455	-735
 vila valerio	-190	-404
 villaviciosa de odón	404	-39
-vinton	373	-799
+vinton	373	-799	-20	-16
+vinton	422	-920	-24	-20
 viyana	482	164
 volgodonsk	475	422
 voskresenskyi-1	505	306
@@ -714,12 +734,15 @@ völkendorf	466	138
 waalwijk	517	51
 wahn-heide	509	71
 wangji	340	1178
-warwick	417	-714
+warwick	417	-714	-20	-16
+warwick	523	-16	0	4
+warwick	-282	1520	40	40
 watsonia	-377	1451
 wattwil	473	91
 wesoła	523	212
 west end village	182	-631
-winfield	372	-970
+winfield	372	-970	-24	-20
+winfield	500	-1194	-32	-28
 wonsan	392	1274
 woodlyn	399	-753
 wu zhong shi	380	1062

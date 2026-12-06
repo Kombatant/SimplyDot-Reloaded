@@ -14,7 +14,10 @@ al barakat	249	102
 al markhīyah	253	515
 al ‘awwāmīyah	266	500
 al-'aluas	327	140
-albany	427	-738
+albany	427	-738	-20	-16
+albany	446	-1231	-32	-28
+albany	-350	1179	32	32
+albany	-367	1747	52	48
 alcala de guadaira	373	-58
 alcala del rio	375	-60
 alianca	-76	-352
@@ -98,7 +101,8 @@ bradford on avon	513	-23
 braziljo	-158	-479
 brisabena	-275	1530
 broadstone	508	-20
-buckingham	456	-754
+buckingham	456	-754	-20	-16
+buckingham	520	-10	0	4
 buenos-ayres	-346	-584
 buram	109	252
 buritama	-211	-501
@@ -116,7 +120,9 @@ campo limpo de goias	-163	-491
 cantillana	376	-58
 canápolis	-187	-492
 capixaba	-106	-677
-carbondale	377	-892
+carbondale	377	-892	-24	-20
+carbondale	416	-755	-20	-16
+carbondale	394	-1072	-28	-24
 carmópolis de minas	-205	-446
 caroebe	9	-597
 carterville	378	-891
@@ -128,7 +134,8 @@ cave creek	338	-1120
 cedeira	437	-81
 cefa	469	217
 central lonsdale	493	-1231
-centro	281	-154
+centro	281	-154	0	4
+centro	451	77	4	8
 cezayir	367	31
 ch'ang-te-shih	290	1117
 ch'in	220	1087
@@ -162,7 +169,8 @@ corbii mari	446	255
 corityba	-254	-493
 coruche	390	-85
 cota	48	-741
-cromwell	416	-726
+cromwell	416	-726	-20	-16
+cromwell	-450	1692	52	48
 culiacán	248	-1074
 curumaní	92	-735
 câmara de lobos	327	-170
@@ -213,7 +221,8 @@ farnworth	536	-24
 fartura	-234	-495
 fiditi	77	39
 forchtenberg	493	96
-forest heights	434	-805
+forest heights	434	-805	-20	-16
+forest heights	510	-1140	-28	-24
 francheville	457	48
 fu shan guang yu shi	351	1290
 furnace green	511	-2
@@ -226,7 +235,8 @@ garmsār	352	523
 garni	401	447
 gata de gorgos	388	1
 gedo	90	374
-general carneiro	-264	-513
+general carneiro	-264	-513	-12	-12
+general carneiro	-157	-528	-16	-16
 ghiror	272	788
 givet	501	48
 glenmore	-263	308
@@ -261,7 +271,8 @@ hattian bala	342	737
 havârna	481	266
 hawick	554	-28
 he fei shi	319	1173
-heathcote	-341	1510
+heathcote	-341	1510	44	40
+heathcote	404	-746	-20	-16
 hedong	239	1158
 helsingor	560	126
 herselt	511	49
@@ -358,7 +369,8 @@ lakshmīnārāyanapuram	118	796
 lanciano	422	144
 larmor-plage	477	-34
 lauffen am neckar	491	91
-lawrence	390	-952
+lawrence	390	-952	-24	-20
+lawrence	427	-712	-20	-16
 leeming	-321	1159
 lend	471	154
 leoben	474	151
@@ -513,7 +525,8 @@ raisio	605	222
 rajapur	254	811
 rancho cucamonga	341	-1176
 ratnagiri	170	733
-ravenna	444	122
+ravenna	444	122	4	8
+ravenna	412	-812	-20	-16
 rennertshofen	488	110
 rio casca	-202	-427
 risaralda	52	-758
@@ -575,7 +588,8 @@ sombreffe	505	46
 sosnovaya polyana	598	301
 south lake tahoe	389	-1200
 south lyon	425	-837
-sovetsk	551	219
+sovetsk	551	219	8	8
+sovetsk	576	490	12	12
 spezzano albanese	397	163
 sredneuralsk	570	605
 staden	510	30
@@ -602,7 +616,8 @@ tai seng	13	1039
 tajuanas	379	1126
 takli	205	750
 tarboro	359	-775
-taşkent	369	325
+taşkent	369	325	12	12
+taşkent	413	692	20	20
 tencarola	454	118
 teolandia	-136	-395
 the gap	-274	1529
@@ -651,7 +666,8 @@ wachtebeke	512	39
 waiau-pacific palisades	214	-1580
 waikanae	-409	1751
 wakaf baharu	61	1022
-wallington	514	-2
+wallington	514	-2	0	4
+wallington	409	-741	-20	-16
 wani	201	790
 wardle	536	-21
 washim	201	771

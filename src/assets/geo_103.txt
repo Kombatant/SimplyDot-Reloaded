@@ -18,8 +18,10 @@ al-musayab	328	443
 ala-jaza'ira	367	31
 alausí	-22	-788
 aleksandrij	312	299
-alexandra	-261	281
-alice	278	-981
+alexandra	-261	281	8	8
+alexandra	-452	1694	52	48
+alice	278	-981	-24	-20
+alice	-328	268	8	8
 altes lager	484	95
 alto barinas	86	-702
 ankura	399	329
@@ -32,7 +34,8 @@ argao	99	1236
 aritao	163	1210
 as salihiyah al jadidah	306	319
 asau village	-75	1787
-ascensión	-157	-631
+ascensión	-157	-631	-16	-16
+ascensión	311	-1080	-28	-24
 asela	80	391
 asunsion	-253	-576
 austintown	411	-808
@@ -58,10 +61,15 @@ batu	-79	1125
 bavel	516	48
 beirût	339	355
 beisu	382	1148
-belen	-38	-732
+belen	-38	-732	-20	-20
+belen	365	362	12	12
+belen	-276	-670	-12	-12
+belen	347	-1068	-28	-24
+belen	178	-926	-24	-24
 belogradum	448	205
 belyye berega	532	347
-benfica	-89	132
+benfica	-89	132	4	4
+benfica	388	-92	0	4
 bessarabske	462	291
 beulajillia	-158	-479
 beynost	458	50
@@ -71,7 +79,9 @@ bhim kanari	238	862
 bhubaneswar	203	858
 bidur	41	1013
 binh nhuong	390	1258
-birmingham	525	-19
+birmingham	525	-19	0	4
+birmingham	335	-868	-24	-20
+birmingham	425	-832	-20	-16
 birobidzhan	488	1329
 bisalpur	283	798
 blghrad	448	205
@@ -88,7 +98,8 @@ brickfields	31	1017
 brock hall	389	-768
 bromborough	533	-30
 brussel	509	43
-buda	475	190
+buda	475	190	4	8
+buda	301	-978	-24	-20
 budapest xviii. keruelet	474	192
 buetzow	538	120
 bulusan	127	1241
@@ -192,7 +203,9 @@ dzuunmod	477	1070
 east perrine	256	-803
 east rutherford	408	-741
 edaccheri	117	756
-edmonton	536	-1135
+edmonton	536	-1135	-28	-24
+edmonton	516	-1	0	4
+edmonton	-170	1457	40	40
 eisden	510	57
 eissendorf	535	100
 ekali	381	238
@@ -357,10 +370,14 @@ kòng-chiu-chhī	258	1149
 l'ile-bizard-sainte-genevieve	455	-739
 la carolina	383	-36
 la ferté-saint-aubin	477	19
-la libertad	-22	-809
+la libertad	-22	-809	-20	-20
+la libertad	135	-893	-24	-24
+la libertad	100	1232	32	32
 la salvetat-saint-gilles	436	13
 lagas	65	34
-lagoa	377	-256
+lagoa	377	-256	-4	0
+lagoa	371	-85	0	4
+lagoa	-276	-485	-12	-12
 lagoseu	65	34
 lahwr	316	744
 laksar	298	780
@@ -384,14 +401,16 @@ loznica	445	192
 lu ben ba xi	-117	275
 lubu	232	1123
 lubumbashi	-117	275
-lucas	-163	-559
+lucas	-163	-559	-16	-16
+lucas	331	-966	-24	-20
 luminárias	-215	-449
 lundu	17	1099
 lungsod quezon	146	1211
 lélouma	114	-127
 lākheri	257	762
 machados	-77	-355
-maghar	329	354
+maghar	329	354	8	12
+maghar	268	831	22	22
 mahārājganj	264	813
 majalgaon	192	762
 majhauli khetal	261	854
@@ -416,7 +435,8 @@ maţāy	284	308
 mbanza-ngungu	-53	149
 mcrae	321	-829
 meckenheim	506	70
-mentone	-380	1451
+mentone	-380	1451	44	40
+mentone	341	-1171	-32	-28
 mercogliano	409	147
 mersch	498	61
 mesa	334	-1118
@@ -439,7 +459,8 @@ moulay bou 'azza	332	-62
 mulhouse	478	73
 muthupet	104	795
 mutuípe	-132	-395
-mwanza	-25	329
+mwanza	-25	329	12	12
+mwanza	-156	345	8	8
 mxn te wi de xo	-349	-562
 mīrānpur	293	779
 m’daourouch	361	78
@@ -452,7 +473,8 @@ namsa	359	1270
 nanbin	300	1081
 nanjng	321	1188
 narauli	285	787
-narra	93	1184
+narra	93	1184	32	32
+narra	238	861	22	22
 natathara	105	763
 nazaré do piauí	-70	-427
 nen-po-su	299	1215
@@ -464,7 +486,8 @@ ngama	118	172
 nitro	384	-818
 noicattaro	410	170
 nopalucán	192	-978
-northbrook	421	-878
+northbrook	421	-878	-24	-20
+northbrook	392	-846	-20	-16
 nova cruz	-65	-354
 nova viçosa	-179	-394
 novo oriente do piauí	-65	-419
@@ -500,7 +523,8 @@ pao-ting-shih	389	1155
 paonta sahib	304	776
 parichhatgarh	290	779
 parvatsar	269	748
-payson	400	-1117
+payson	400	-1117	-28	-24
+payson	342	-1113	-28	-28
 perenchies	507	30
 pesca	56	-730
 peterhead	575	-18
@@ -568,10 +592,16 @@ saint-rémi	453	-736
 sambre	159	746
 san bartolome milpas altas	146	-907
 san diego de la unión	215	-1009
-san ignacio	172	-891
+san ignacio	172	-891	-24	-24
+san ignacio	-273	-555	-12	-12
+san ignacio	-51	-790	-20	-20
+san ignacio	71	1265	32	32
 san kamphaeng	187	991
 san martino buon albergo	454	111
-san mateo	147	1211
+san mateo	147	1211	32	32
+san mateo	376	-1223	-32	-28
+san mateo	102	-674	-16	-16
+san mateo	149	-916	-24	-24
 san miguel zinacantepec	193	-997
 san petersburgo	599	303
 san victor arriba	195	-705
@@ -580,7 +610,9 @@ sankadiokro	69	-35
 sant adrià de besòs	414	22
 santa clara de valladares	196	-1025
 santa filomena do maranhao	-55	-446
-santo antónio	222	1135
+santo antónio	222	1135	32	32
+santo antónio	327	-169	0	4
+santo antónio	16	74	0	0
 sants-montjuïc	414	22
 sao bento do sul	-263	-494
 sao francisco de itabapoana	-213	-410
@@ -667,7 +699,8 @@ triparappu	84	773
 trippeali	329	132
 trou du nord	196	-720
 tsingyunhsien	237	1130
-tuban	-69	1121
+tuban	-69	1121	28	28
+tuban	-87	1152	32	32
 turda	466	238
 turvo	-250	-515
 tuy hòa	131	1093
@@ -694,7 +727,8 @@ vratimov	498	183
 vāzhakulam	101	764
 vălenii de munte	452	260
 wachtendonk	514	63
-walker	430	-858
+walker	430	-858	-20	-16
+walker	305	-909	-24	-20
 walton-on-the-naze	518	13
 warilla	-346	1509
 weinheim	495	87

@@ -92,7 +92,8 @@ bonny	45	72
 borisovka	506	360
 boumahra ahmed	365	75
 bovenkarspel	527	52
-bowie	389	-767
+bowie	389	-767	-20	-16
+bowie	336	-978	-24	-20
 braine-le-comte	506	41
 briancon	449	66
 bridgwater forest	498	-972
@@ -144,12 +145,14 @@ chōfu	357	1395
 citeureup	-65	1069
 citlaltepec	213	-979
 cité soleil	186	-723
-coburg	503	110
+coburg	503	110	4	8
+coburg	-378	1450	44	40
 coité do nóia	-96	-366
 combarbala	-312	-710
 corum	405	350
 cuatro caminos	404	-37
-cudahy	340	-1182
+cudahy	340	-1182	-32	-28
+cudahy	430	-879	-24	-20
 czechowice-dziedzice	499	190
 câmpia turzii	466	239
 córrego fundo	-204	-456
@@ -158,10 +161,12 @@ dahab	285	345
 damaskasa	335	363
 daro	25	1114
 dastna'	321	508
-daulatpur	265	680
+daulatpur	265	680	20	20
+daulatpur	323	756	22	22
 davaó	71	1256
 den chai	180	1001
-desaguadero	-166	-690
+desaguadero	-166	-690	-16	-16
+desaguadero	-166	-690	-20	-20
 destrnik	465	159
 deutschlandsberg	468	152
 devendranagar	246	804
@@ -183,8 +188,10 @@ eichenau	482	113
 eisenhüttenstadt	522	146
 ekenaes	600	234
 el rosal	49	-743
-elwood	-379	1450
-encanto	335	-1121
+elwood	-379	1450	44	40
+elwood	408	-733	-20	-16
+encanto	335	-1121	-28	-28
+encanto	-61	-383	-12	-12
 encarnación de díaz	215	-1022
 encruzilhada	-155	-409
 eremo	451	107
@@ -196,7 +203,8 @@ et taiyiba	323	350
 ettimadai	109	769
 falāvarjān	326	515
 fareham	509	-12
-farrington	213	-1579
+farrington	213	-1579	-40	-40
+farrington	182	-630	-16	-16
 fayt-lez-manage	505	42
 fernandopolis	-203	-502
 fiambalá	-277	-676
@@ -216,12 +224,14 @@ frinton-on-sea	518	12
 frumuşica	475	269
 fréjus	434	67
 fucjou	261	1193
-fuji	352	1387
+fuji	352	1387	36	36
+fuji	291	1054	32	32
 fung tak estate	223	1142
 furukawa	386	1410
 gajsinghpur	297	734
 garca	-222	-497
-gateway	266	-818
+gateway	266	-818	-20	-16
+gateway	616	-1492	-36	-32
 gelida	414	19
 general miguel alemán	189	-968
 general toshevo	437	280
@@ -229,7 +239,12 @@ gerimari chapori	264	920
 gizel'	430	446
 gjo son	207	1068
 glan	58	1252
-glendale	335	-1122
+glendale	335	-1122	-28	-28
+glendale	341	-1183	-32	-28
+glendale	407	-739	-20	-16
+glendale	431	-879	-24	-20
+glendale	-174	311	8	8
+glendale	397	-1049	-28	-24
 godofredo viana	-14	-458
 golyshmanovo	564	684
 gresford	531	-30
@@ -392,7 +407,8 @@ matamey	134	85
 mayevka	429	746
 maysville	386	-837
 mayāng imphāl	246	939
-mazatlan	232	-1064
+mazatlan	232	-1064	-28	-28
+mazatlan	174	-995	-24	-24
 mbinga	-109	350
 mdynt mksykw	194	-991
 medina de ríoseco	419	-50
@@ -440,24 +456,30 @@ napanee	443	-769
 naqādah	259	327
 narowal	321	749
 navolato	248	-1077
-nazaré	-130	-390
+nazaré	-130	-390	-12	-12
+nazaré	396	-91	0	4
 neckartenzlingen	486	92
 neder-hardinxveld	518	49
 neratovice	503	145
 new hamburg	434	-807
 new mill	536	-18
-newlands	193	-813
+newlands	193	-813	-20	-20
+newlands	-412	1748	52	48
+newlands	-340	184	8	8
 nganjuk	-76	1119
 ngchesar hamlet	75	1346
 niederfischbach	508	79
 nishinippori	357	1398
 nkowakowa	-239	303
 noi giang	296	1051
-nola	35	160
+nola	35	160	4	4
+nola	409	145	4	8
 north horr	33	371
 northeim	517	100
 northwest harborcreek	421	-800
-norwalk	339	-1181
+norwalk	339	-1181	-32	-28
+norwalk	411	-734	-20	-16
+norwalk	415	-937	-24	-20
 nova crixas	-141	-503
 nova esperanca do piria	-23	-470
 nova tchaj-pej	251	1215
@@ -507,7 +529,8 @@ piongiang	390	1258
 pirajui	-220	-495
 pkanbarw	5	1014
 placas	-39	-542
-plainfield	406	-744
+plainfield	406	-744	-20	-16
+plainfield	416	-882	-24	-20
 pohořelice	490	165
 polanica-zdrój	504	165
 ponnūru	161	806
@@ -547,16 +570,19 @@ rousínov	492	169
 roztoky	502	144
 rugao	324	1206
 ryton	526	-24
-río segundo	-317	-639
+río segundo	-317	-639	-12	-12
+río segundo	102	-843	-24	-24
 sabancuy	190	-912
 sable-sur-sarthe	478	-3
 saint dennis	382	-858
-saint-apollinaire	466	-715
+saint-apollinaire	466	-715	-20	-16
+saint-apollinaire	473	51	4	8
 saint-jean-sur-richelieu	453	-733
 saint-péray	449	48
 sainte-adèle	460	-741
 saku	362	1385
-salida	377	-1211
+salida	377	-1211	-32	-28
+salida	385	-1060	-28	-24
 salinas victoria	260	-1003
 san antonio buenavista	193	-997
 san felipe jalapa de díaz	181	-965
@@ -594,7 +620,8 @@ sitapur	276	807
 soddy-daisy	352	-852
 soria	418	-25
 south miami	257	-803
-southside	339	-860
+southside	339	-860	-24	-20
+southside	-262	1526	40	40
 soúda	355	241
 speke	533	-28
 spoleto	427	127
@@ -622,7 +649,8 @@ tamnag	66	1249
 tangara	-62	-358
 tangeran	-62	1066
 tanrake village	-72	1771
-tapa	303	754
+tapa	303	754	22	22
+tapa	593	260	8	12
 taroudant	305	-89
 tartagal	-225	-638
 taskentas	413	692

@@ -16,7 +16,8 @@ akhalkalaki	414	435
 al burj	316	310
 al qatif	266	500
 alberic	391	-5
-albert park	504	-1046
+albert park	504	-1046	-24	-24
+albert park	-378	1450	44	40
 alegre	-208	-415
 aliabad	415	466
 aliança	-76	-352
@@ -41,9 +42,12 @@ arevalo	411	-47
 arganil	402	-81
 arias	-336	-624
 ariccia	417	127
-arta	392	210
+arta	392	210	8	12
+arta	115	429	12	12
+arta	397	33	4	8
 as sallum	316	252
-ascot	514	-7
+ascot	514	-7	0	4
+ascot	-274	1531	40	40
 ash shaykh zuwayd	312	341
 aswnsywn	-253	-576
 ayios konstandinos	386	214
@@ -56,7 +60,8 @@ bagarasi	377	275
 baladrūz	337	451
 balatçık	385	270
 baloži	569	241
-balsas	-75	-460
+balsas	-75	-460	-12	-12
+balsas	-38	-798	-20	-20
 bamaur	263	781
 bambui	-200	-460
 bamkoka	138	1005
@@ -78,8 +83,12 @@ belebey	541	541
 belo	62	103
 belzyce	512	223
 bemaitso	-171	485
-benito juarez	194	-992
-berlin	525	134
+benito juarez	194	-992	-24	-24
+benito juarez	-377	-598	-12	-12
+berlin	525	134	4	8
+berlin	135	-885	-24	-24
+berlin	445	-712	-20	-16
+berlin	440	-889	-24	-20
 besana in brianza	457	93
 beyruta	339	355
 bezhetsk	578	367
@@ -128,7 +137,8 @@ bŭston	405	693
 cacu	-186	-511
 camajuaní	225	-798
 camlidere	405	325
-cancun	212	-868
+cancun	212	-868	-20	-20
+cancun	439	1253	32	32
 caririaçu	-70	-393
 carregado	390	-90
 casandrino	409	142
@@ -152,7 +162,8 @@ ciro redondo	220	-787
 citrus park	281	-826
 cità del cap	-339	184
 ciénaga de oro	89	-756
-clarinda	-379	1451
+clarinda	-379	1451	44	40
+clarinda	407	-950	-24	-20
 colonelganj	271	817
 colonia santa bárbara	195	-969
 comodoro	-137	-598
@@ -180,15 +191,20 @@ dhuwaran	222	728
 dhārni	216	769
 diaoyucheng	300	1063
 diboll	312	-948
-dickinson	469	-1028
+dickinson	469	-1028	-28	-24
+dickinson	295	-951	-24	-20
 dombóvár	464	181
 dorridge	524	-18
-dover	511	13
+dover	511	13	0	4
+dover	392	-755	-20	-16
+dover	13	1038	32	32
+dover	510	-1140	-28	-24
 drezdenko	528	158
 driouch	350	-34
 duekoue	67	-73
 dumpay	159	1204
-dunbar	560	-25
+dunbar	560	-25	0	4
+dunbar	384	-817	-20	-16
 duong gjong	102	1040
 dzedda	215	392
 dárasalám	-68	393
@@ -361,7 +377,8 @@ londan	515	-1
 longfellow community	449	-932
 loralai	304	686
 los villares	377	-38
-los ángeles	-375	-724
+los ángeles	-375	-724	-12	-16
+los ángeles	341	-1182	-32	-28
 loudéac	482	-28
 loyang	14	1040
 luis correia	-29	-417
@@ -379,7 +396,8 @@ machipanda	-190	327
 madina wandifa	131	-156
 madrids	404	-37
 maduraivayal	131	802
-mahina	139	-101
+mahina	139	-101	0	0
+mahina	-175	-1495	-40	-40
 mahmudabad nemuneh	363	499
 majholi	235	799
 makanya	-44	378
@@ -465,7 +483,8 @@ nimigea de sus	473	243
 nizhnesortymskiy	624	718
 nohur	385	570
 nondweni	-282	308
-northbridge	422	-716
+northbridge	422	-716	-20	-16
+northbridge	-338	1512	44	40
 novozavodskyi	515	313
 novyy chirkey	432	471
 nthabalala	-232	300
@@ -474,7 +493,8 @@ ober-mörlen	504	87
 ochira	91	765
 ode	78	57
 odongk	118	1047
-offa	81	47
+offa	81	47	4	4
+offa	59	-43	0	0
 old harbour	179	-771
 orkeny	471	194
 orlovskiy	469	421
@@ -483,7 +503,8 @@ padiham	538	-23
 padre paraíso	-171	-415
 painkulam	83	772
 pakistan employees cooperative housing society	249	671
-palmyra	403	-766
+palmyra	403	-766	-20	-16
+palmyra	-320	1158	32	32
 palotina	-243	-538
 panangad	103	762
 pantigliate	454	94
@@ -519,7 +540,8 @@ qaryat ‘umar al mukhtār	326	217
 queijas	387	-93
 quetta	302	670
 quievrechain	504	37
-qurayyat	313	373
+qurayyat	313	373	12	12
+qurayyat	233	589	16	16
 rada tilly	-459	-676
 ramma	419	125
 ramotswa	-249	259
@@ -574,9 +596,11 @@ satoraljaujhely	484	217
 sauk village	415	-876
 sauri	117	68
 savnik	430	191
-seaton	-349	1385
+seaton	-349	1385	42	38
+seaton	507	-31	0	4
 sebuyau	15	1109
-segovia	409	-41
+segovia	409	-41	4	8
+segovia	71	-747	-20	-20
 sehore	232	771
 sendaishi	383	1409
 serafimovskiy	544	538
@@ -627,7 +651,8 @@ talacogon	85	1258
 tamborine mountain	-280	1532
 tarabulus al gharb	329	132
 targu trotus	463	267
-taskent	369	325
+taskent	369	325	12	12
+taskent	413	692	20	20
 tateyama	350	1399
 tazeh shahr	382	447
 tchaj-čou	325	1199
@@ -646,7 +671,8 @@ trakai	546	249
 treuenbrietzen	521	129
 trzebinia	502	195
 tshylyabnsk	552	614
-tula	542	376
+tula	542	376	12	12
+tula	270	562	14	14
 tumbes	-36	-804
 tunja	55	-734
 turnu măgurele	437	249
@@ -672,7 +698,8 @@ waite park	456	-942
 wanghe	349	1059
 waranasi	253	830
 washington terrace	412	-1120
-wattle grove	-340	1509
+wattle grove	-340	1509	44	40
+wattle grove	-320	1160	32	32
 wayland	424	-714
 wendover	518	-7
 wenxing	287	1129

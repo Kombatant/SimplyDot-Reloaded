@@ -20,7 +20,8 @@ alfredo baquerizo moreno	-19	-795
 algiers	367	31
 aliamanu / salt lakes / foster village	214	-1579
 aligudarz	334	497
-alliance	409	-811
+alliance	409	-811	-20	-16
+alliance	421	-1029	-28	-24
 alto araguaia	-173	-532
 amlichaleu	316	749
 amritsar	316	749
@@ -48,7 +49,8 @@ barabinsk	554	784
 bari sādri	244	745
 baruni	255	860
 basaksehir	411	288
-bath	514	-24
+bath	514	-24	0	4
+bath	439	-698	-20	-16
 battagram	347	730
 bauan	138	1210
 bazré	67	-55
@@ -100,7 +102,8 @@ bình thạnh	108	1067
 cabatuan	109	1225
 cage mazumbo	-83	143
 calarca	45	-756
-campanha	412	-86
+campanha	412	-86	0	4
+campanha	-218	-454	-12	-12
 candi prambanan	-78	1105
 cantaura	93	-644
 caputira	-202	-423
@@ -114,13 +117,15 @@ cehegin	381	-18
 cenna'i	131	803
 cesson-sevigne	481	-16
 ch'ing-p'u	312	1211
-charlton	515	0
+charlton	515	0	0	4
+charlton	421	-720	-20	-16
 chelsfield	514	1
 chengam	123	788
 cheval	281	-825
 chheng-tó-chhī	361	1204
 chingola	-125	279
-chiquinquira	56	-738
+chiquinquira	56	-738	-20	-20
+chiquinquira	104	-716	-16	-16
 chorakhe bua	138	1006
 ciales	183	-665
 citagongo	223	918
@@ -169,7 +174,8 @@ el coco	89	-798
 el tejar	146	-908
 eldas	25	396
 elesbao veloso	-62	-421
-emiliano zapata	188	-992
+emiliano zapata	188	-992	-24	-24
+emiliano zapata	308	-1160	-32	-28
 eskisehir	398	305
 estômbar	371	-85
 evesham	521	-19
@@ -203,14 +209,18 @@ girov	470	265
 giruá	-280	-543
 gladstone park	-377	1449
 glen iris	-379	1451
-glenwood	-337	1509
+glenwood	-337	1509	44	40
+glenwood	493	-1228	-32	-28
+glenwood	415	-876	-24	-20
 glessen	510	67
 glina	444	262
 gomaringen	485	91
-gornozavodsk	584	583
+gornozavodsk	584	583	20	20
+gornozavodsk	466	1418	44	44
 goz beida	122	214
 gracho cardoso	-102	-372
-grand rapids	430	-857
+grand rapids	430	-857	-20	-16
+grand rapids	472	-935	-24	-20
 greikro	68	-71
 grossauheim	501	89
 grzegórzki	501	200
@@ -319,7 +329,8 @@ kim liên	189	1053
 kirasinoyarisiki	560	929
 kiudang	48	1147
 kolarovo	479	180
-komono	350	1365
+komono	350	1365	36	36
+komono	-33	132	4	4
 kongwa	-62	364
 kopargo	98	15
 kortenhoef	522	51
@@ -343,11 +354,15 @@ l.a.sagaram	139	799
 la chevroliere	471	-16
 la ciotat	432	56
 la courneuve	489	24
-la cruz	-328	-712
+la cruz	-328	-712	-12	-16
+la cruz	239	-1069	-28	-28
+la cruz	16	-770	-20	-20
+la cruz	-292	-566	-12	-12
 la llave	205	-1000
 la pomme	433	54
 labuha	-6	1275
-ladysmith	-286	298
+ladysmith	-286	298	8	8
+ladysmith	490	-1238	-32	-28
 laensi-pasila	602	249
 lajinha	-202	-416
 laktasi	449	173
@@ -379,7 +394,8 @@ mairwa	262	842
 majhauli	241	816
 makarska	433	170
 makka	214	398
-malaga	367	-44
+malaga	367	-44	4	8
+malaga	67	-727	-20	-20
 malagueno	-315	-644
 manly	-338	1513
 mansoa	121	-153
@@ -416,7 +432,8 @@ nandzjina	321	1188
 nangli sakrawat	286	770
 nanhera	303	768
 nanzhou	294	1124
-naples	409	143
+naples	409	143	4	8
+naples	261	-818	-20	-16
 necocli	84	-768
 newton upper falls	423	-712
 ngameno	121	150
@@ -426,7 +443,8 @@ niagara falls	431	-791
 nisa	395	-76
 niterói	-229	-431
 nizhneangarsk	558	1096
-njombe	-93	348
+njombe	-93	348	12	12
+njombe	46	97	4	4
 nkaziantep	371	374
 noerdliche innenstadt	524	131
 north andrews gardens	262	-801
@@ -436,7 +454,8 @@ nuenen	515	56
 nwfwsybyrsk	550	829
 nyahururu	0	364
 nyrany	497	132
-nzega	-42	332
+nzega	-42	332	12	12
+nzega	-25	296	8	8
 nýrsko	493	131
 nīlokheri	298	769
 nūāhatā	208	852
@@ -520,17 +539,22 @@ sakarçäge	377	617
 salemi	378	128
 saliste	458	239
 salpazari	409	392
-samaro	253	694
+samaro	253	694	20	20
+samaro	532	501	16	16
 sampsonievskiy	600	303
 san agustín acasaguastlán	149	-900
 san agustín tlaxco	191	-980
-san bartolo	198	-992
+san bartolo	198	-992	-24	-24
+san bartolo	-124	-768	-20	-20
 san bartolomé milpas altas	146	-907
 san diyego	327	-1172
 san gjau	234	1167
 san jose del monte	148	1210
 san jose iturbide	210	-1004
-san martin	-52	-807
+san martin	-52	-807	-20	-20
+san martin	-331	-685	-12	-12
+san martin	138	-889	-24	-24
+san martin	371	-1216	-32	-28
 san nicolas de los arroyos	-333	-602
 san nicolas tolentino	194	-996
 san pedro los baños	196	-998
@@ -556,7 +580,8 @@ senja	14	1038
 sha-erh-t’u	466	1250
 shahjahanpur	280	764
 shang rao	285	1179
-shannon	527	-89
+shannon	527	-89	0	4
+shannon	469	-715	-20	-16
 shirakawa	371	1403
 shushary	598	304
 shwe lin ban	169	961
@@ -567,7 +592,9 @@ singtam	272	885
 sirgitti	220	821
 skutskaer	606	174
 sokolovyy	516	458
-sola	589	57
+sola	589	57	4	8
+sola	-139	1676	44	44
+sola	376	1270	36	36
 solway	-410	1756
 sotouboua	86	10
 south norwood	514	-1
@@ -600,7 +627,8 @@ tarumã	-227	-506
 tarxien	359	145
 tavarnelle val di pesa	436	112
 taxkent	413	692
-tay ninh	113	1061
+tay ninh	113	1061	28	28
+tay ninh	366	1018	32	32
 teculutan	150	-897
 tel mond	323	349
 telimele	109	-130
@@ -688,7 +716,8 @@ zafferana etnea	377	151
 zagoreta	67	-62
 zalău	472	230
 zaouiet medien	368	91
-zheleznogorsk	523	354
+zheleznogorsk	523	354	12	12
+zheleznogorsk	563	935	28	28
 zhudong	247	1211
 zuerich (kreis 6)	474	85
 zukowo	543	184

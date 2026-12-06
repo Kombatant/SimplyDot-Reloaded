@@ -24,7 +24,8 @@ almè	457	96
 alpinópolis	-209	-464
 altlandsberg	526	137
 alto longa	-53	-422
-alzira	392	-4
+alzira	392	-4	4	8
+alzira	367	31	4	4
 amballūr	104	763
 amorebieta	432	-27
 ampov prey	114	1049
@@ -88,7 +89,8 @@ bogatyye saby	560	504
 boksitogorsk	595	339
 bolgar	550	490
 bolszewo	546	182
-bonga	73	362
+bonga	73	362	12	12
+bonga	133	1238	32	32
 borgosatollo	455	102
 bozkır	372	322
 bra	447	79
@@ -122,7 +124,8 @@ chandur	197	792
 charleroi	504	44
 charleville-mézières	498	47
 chañar ladeado	-333	-620
-cheltenham	519	-21
+cheltenham	519	-21	0	4
+cheltenham	-380	1450	44	40
 chernyshevskiy	630	1125
 cherëmukhovo	603	600
 cheshire	415	-729
@@ -139,9 +142,14 @@ citlaltépec	213	-979
 cittagonga	223	918
 ciudad apodaca	258	-1002
 coban	155	-904
-coimbra	402	-84
+coimbra	402	-84	0	4
+coimbra	-209	-428	-12	-12
 colomba	147	-917
-colon	94	-799
+colon	94	-799	-20	-20
+colon	227	-809	-20	-16
+colon	80	-723	-16	-16
+colon	-322	-581	-12	-12
+colon	99	-842	-24	-24
 comilla	235	912
 con gjao	87	1066
 corcolle	419	127
@@ -200,7 +208,8 @@ flagami	258	-803
 flakièdougou	85	-31
 flatbush	407	-740
 fleming island	301	-817
-forestville	388	-769
+forestville	388	-769	-20	-16
+forestville	-338	1512	44	40
 forney	327	-965
 fort gloster	225	882
 fort myers shores	267	-817
@@ -208,7 +217,8 @@ fort st. john	562	-1209
 fort uert	327	-973
 fort-de-france	146	-611
 frimley green	513	-7
-fu shan	230	1131
+fu shan	230	1131	32	32
+fu shan	351	1290	36	36
 fuki	346	1357
 gaimersheim	488	114
 gaojing	313	1215
@@ -221,7 +231,8 @@ geytepe	391	486
 ghidighici	471	288
 ghim moh	13	1038
 gifhorn	525	106
-gisborne	-387	1780
+gisborne	-387	1780	52	48
+gisborne	-375	1446	44	40
 gjingou	411	1211
 gobabis	-225	190
 gonie-tahouake	71	-73
@@ -229,12 +240,15 @@ gopināthpur	227	861
 gorongosa	-187	341
 gostivar	418	209
 grand-case	181	-631
-green	409	-815
+green	409	-815	-20	-16
+green	432	-1234	-32	-28
 greenbriar	389	-774
-griffin	332	-843
+griffin	332	-843	-20	-16
+griffin	-273	1530	40	40
 gross-zimmern	499	88
 grossschonau	509	147
-guadalajara	207	-1033
+guadalajara	207	-1033	-24	-24
+guadalajara	406	-32	4	8
 guaianases	-235	-464
 guajeru	-145	-419
 gulod	143	1212
@@ -319,7 +333,8 @@ kapsan-ŭp	411	1283
 karakasu	105	-669
 karāči	249	670
 kasamatsuchō	354	1368
-kayes	144	-114
+kayes	144	-114	0	0
+kayes	-42	133	4	4
 kazincbarcika	482	206
 kchun-šan	314	1210
 kebonarun	-77	1106
@@ -352,7 +367,9 @@ kotor varoš	446	174
 koynanagar	174	738
 kozienice	516	215
 kozyatyn	497	288
-krasnyy yar	465	483
+krasnyy yar	465	483	16	16
+krasnyy yar	507	447	12	12
+krasnyy yar	552	729	24	24
 krasnyye barrikady	462	479
 krzyz wielkopolski	529	160
 kudachi	166	749
@@ -409,7 +426,8 @@ lātehār	237	845
 madurai	99	781
 mahāgama	250	873
 malagueño	-315	-644
-malmesbury	-335	187
+malmesbury	-335	187	8	8
+malmesbury	516	-21	0	4
 manaveli	119	798
 mangaratiba	-230	-440
 manihari	253	876
@@ -429,7 +447,10 @@ medina estates	57	-2
 mernda	-376	1451
 mi wnik	481	116
 miasteczko śląskie	505	189
-midland	320	-1021
+midland	320	-1021	-24	-20
+midland	436	-842	-20	-16
+midland	472	-1224	-32	-28
+midland	-319	1160	32	32
 mihe	366	1185
 milão	455	92
 minante segundo	169	1218
@@ -442,7 +463,10 @@ moeng yang	218	997
 mohpa	213	788
 monlobia	63	-108
 monterejo	257	-1003
-montrose	385	-1079
+montrose	385	-1079	-28	-24
+montrose	567	-25	0	4
+montrose	375	-774	-20	-16
+montrose	-378	1454	44	40
 moringen	517	99
 moritzburg	512	137
 mosopa	-248	254
@@ -478,7 +502,8 @@ nông trường trần phú	215	1047
 nĝameno	121	150
 n’djamena	121	150
 o'connor	-353	1491
-odai	344	1364
+odai	344	1364	36	36
+odai	444	260	8	12
 ommoord	520	45
 omusuku	550	734
 oscadnica	494	189
@@ -518,7 +543,8 @@ piła	532	167
 planken	472	95
 pok fu lam	223	1141
 pokotylivka	499	362
-pokrovka	440	1316
+pokrovka	440	1316	40	40
+pokrovka	427	716	24	24
 pokrovskoye-streshnëvo	558	375
 ponta grossa	-251	-502
 popricani	473	275
@@ -558,7 +584,8 @@ rochor	13	1039
 romankivtsi	485	272
 roselands	-339	1511
 rudnyy	530	631
-runcorn	533	-27
+runcorn	533	-27	0	4
+runcorn	-276	1531	40	40
 ryki	516	219
 ryotsu-minato	381	1384
 río hato	84	-802
@@ -615,7 +642,8 @@ slavyansk-na-kubani	453	381
 sofij	427	233
 sooretama	-192	-401
 soran	367	445
-south granville	493	-1231
+south granville	493	-1231	-32	-28
+south granville	-339	1510	44	40
 southwest center city philadelphia	399	-752
 sriperumbudur	130	799
 staljingrad	487	445
@@ -640,7 +668,8 @@ taqah	170	544
 taubaté	-230	-456
 tchaj-jüan	379	1126
 teghra	255	859
-temple	311	-973
+temple	311	-973	-24	-20
+temple	511	-1139	-28	-24
 templeton-est	455	-756
 tendrara	330	-20
 tepalcatepec	192	-1028
@@ -704,7 +733,8 @@ wenju shehiri	280	1207
 wernigerode	518	108
 west bountiful	409	-1119
 wezep	525	60
-wheeling	421	-879
+wheeling	421	-879	-24	-20
+wheeling	401	-807	-20	-16
 wik’ro	138	396
 willingshausen	508	92
 wisbech	527	2

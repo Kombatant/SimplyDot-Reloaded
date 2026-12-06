@@ -24,7 +24,8 @@ alto paraguai	-145	-565
 altınsu	373	446
 ambāgarh chauki	208	807
 amfissa	385	224
-ammon	435	-1120
+ammon	435	-1120	-28	-24
+ammon	320	359	12	12
 andorinha	-103	-398
 andresy	490	21
 angono	145	1212
@@ -88,7 +89,9 @@ biguacu	-275	-487
 boca del mar	263	-801
 bocaina de minas	-222	-444
 bochnia	500	204
-bodo	673	144
+bodo	673	144	4	8
+bodo	118	157	4	4
+bodo	59	-47	0	0
 bodokro	79	-55
 bonares	373	-67
 borlai panchaitan	182	730
@@ -340,7 +343,9 @@ kāman	277	773
 k’ola diba	124	373
 l'aquila	424	134
 laflèche	455	-735
-lake forest	336	-1177
+lake forest	336	-1177	-32	-28
+lake forest	423	-878	-24	-20
+lake forest	260	-802	-20	-16
 lancon-provence	436	51
 lancusi-penta-bolano	408	148
 landquart	470	96
@@ -348,7 +353,8 @@ langquaid	488	121
 lasa enjilasa	341	-1182
 lauchringen	476	83
 laval-des-rapides	456	-737
-lawndale	339	-1184
+lawndale	339	-1184	-32	-28
+lawndale	401	-751	-20	-16
 lawrence park north	437	-794
 legazpi	404	-37
 lekki	64	35
@@ -407,7 +413,8 @@ monkstown	533	-62
 montelibano	80	-754
 montelimar	446	48
 montemorelos	252	-998
-montmagny	490	23
+montmagny	490	23	4	8
+montmagny	470	-706	-20	-16
 mooroopna	-364	1454
 morada nova	-51	-384
 moram	178	765
@@ -551,7 +558,8 @@ salvacion	80	1261
 sampues	92	-754
 san francisco ocotlan	191	-983
 san josé de gracia	200	-1030
-san marino	341	-1181
+san marino	341	-1181	-32	-28
+san marino	439	124	4	8
 san miguel zapotitlán	259	-1090
 san pedro de los baños	197	-998
 sanctuary point	-351	1506
@@ -575,7 +583,8 @@ serian	12	1106
 serra negra	-226	-467
 seung hoi	312	1215
 shahrak-e madani	305	493
-shal	359	498
+shal	359	498	14	14
+shal	302	670	20	20
 shatrovo	565	646
 shawgwan	248	1136
 shawshyng	300	1206
@@ -641,7 +650,9 @@ tulay na lupa	141	1228
 tuquerres	11	-776
 tuxiang	307	1092
 tuxtepec	181	-961
-twin lakes	505	-1047
+twin lakes	505	-1047	-24	-24
+twin lakes	398	-1050	-28	-24
+twin lakes	425	-882	-24	-20
 tłuszcz	524	214
 uiramuta	46	-602
 ujiie	367	1400
@@ -727,7 +738,8 @@ zundert	515	47
 ляньцзян	216	1103
 новосибирскай	550	829
 санкт петербург	599	303
-хајдерабад	174	785
+хајдерабад	174	785	22	22
+хајдерабад	254	684	20	20
 шъдзяджуан	380	1145
 јангон	168	962
 אבו דאבי	245	544

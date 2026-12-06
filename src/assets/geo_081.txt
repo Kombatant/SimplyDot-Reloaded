@@ -45,7 +45,8 @@ arbon	475	94
 arcella	454	119
 ariyalūr	111	791
 arumanai	84	772
-ashburton	-439	1717
+ashburton	-439	1717	52	48
+ashburton	-379	1451	44	40
 askern	536	-12
 baba	-18	-797
 bably	70	-79
@@ -70,7 +71,10 @@ bayang	78	1242
 begoro	64	-4
 beizhoushan	225	1140
 bell road (historical)	399	-752
-belleville	442	-774
+belleville	442	-774	-20	-16
+belleville	385	-900	-24	-20
+belleville	62	-69	0	0
+belleville	461	47	4	8
 beograd	448	205
 bestobe	525	731
 bharwelī	218	802
@@ -132,7 +136,8 @@ clydach	517	-39
 coevering	514	56
 coniግciniግ	296	1066
 coquimatlan	192	-1038
-corona	339	-1176
+corona	339	-1176	-32	-28
+corona	407	-739	-20	-16
 corunna	429	-824
 cranebrook	-337	1507
 csangsa	282	1130
@@ -166,11 +171,14 @@ dzeda	215	392
 dzudzov	278	1132
 dàmáskù	335	363
 east islip	407	-732
-eastwood	530	-13
+eastwood	530	-13	0	4
+eastwood	-338	1511	44	40
+eastwood	423	-856	-20	-16
 eberswalde	528	138
 edattala	101	764
 edenburg	-297	259
-edgewood	394	-763
+edgewood	394	-763	-20	-16
+edgewood	473	-1223	-32	-28
 eernegem	511	30
 eniwa	429	1416
 eqbaliyeh	362	499
@@ -214,7 +222,11 @@ goodyear	334	-1124
 gopālpur	193	849
 gormi	266	785
 goth phulji	269	677
-greenwood	396	-861
+greenwood	396	-861	-20	-16
+greenwood	335	-902	-24	-20
+greenwood	477	-1224	-32	-28
+greenwood	-318	1158	32	32
+greenwood	450	-649	-16	-12
 grossos	-50	-372
 grottaglie	405	174
 gryazovets	589	403
@@ -318,7 +330,8 @@ laakirchen	480	138
 ladang seri kundang	33	1015
 laihia	630	220
 lakang	247	972
-lamas	-64	-765
+lamas	-64	-765	-20	-20
+lamas	410	-86	0	4
 langemark	509	29
 lapa	-235	-467
 lathen	529	73
@@ -372,7 +385,8 @@ mariluz	-240	-531
 matelândia	-252	-540
 matias cardoso	-149	-439
 matipo	-203	-423
-maua	-237	-465
+maua	-237	-465	-12	-12
+maua	2	379	12	12
 medeljinas	62	-756
 media legua	404	-37
 miaojie	253	1003
@@ -408,7 +422,9 @@ naama	333	-3
 nahrin	361	691
 nan yang shi	330	1125
 nanteuil-lès-meaux	489	29
-naranjito	-22	-795
+naranjito	-22	-795	-20	-20
+naranjito	231	-824	-20	-16
+naranjito	183	-662	-16	-16
 narasimharajapura	136	755
 narutō	356	1404
 nasrullahganj	227	773
@@ -427,7 +443,9 @@ nuzvid	168	808
 nyaung waing	167	963
 nàm-kîn-sṳ	321	1188
 nördlingen	489	105
-oakridge	437	-793
+oakridge	437	-793	-20	-16
+oakridge	492	-1231	-32	-28
+oakridge	510	-1141	-28	-24
 oberkotzau	503	119
 ogwashi-uku	62	65
 olagadam	116	776
@@ -586,7 +604,8 @@ střížkov	501	145
 suefla	69	-57
 sullivan	382	-912
 sun tin wai	224	1142
-sydney	-339	1512
+sydney	-339	1512	44	40
+sydney	461	-602	-16	-12
 szecseny	481	195
 são joão do piauí	-84	-422
 são miguel do couto	413	-85
@@ -641,7 +660,8 @@ varanasis	253	830
 vettweiß	507	66
 vicksburg	324	-909
 viertola	603	250
-villa hidalgo	217	-1026
+villa hidalgo	217	-1026	-24	-24
+villa hidalgo	217	-1052	-28	-28
 villa huidobro	-348	-646
 visakhapatnamas	177	832
 vize	416	278

@@ -96,7 +96,8 @@ cabricán	151	-916
 candeias	-127	-386
 cangde	290	1117
 carrizo springs	285	-999
-carterton	518	-16
+carterton	518	-16	0	4
+carterton	-410	1755	52	48
 cascade heights	492	-1230
 castañas	139	1216
 cayon	174	-627
@@ -113,7 +114,8 @@ chavinda	200	-1025
 che-fej	319	1173
 cheliábinsk	552	614
 chennagiri	115	781
-chipping norton	-339	1510
+chipping norton	-339	1510	44	40
+chipping norton	519	-15	0	4
 chittagong ghat	223	918
 chiure	-134	398
 chokwé	-245	330
@@ -126,7 +128,9 @@ cintalapa de figueroa	167	-937
 ciudad altamirano	184	-1007
 ciudad guayana	84	-626
 ciutat vella	414	22
-cleveland	415	-817
+cleveland	415	-817	-20	-16
+cleveland	-275	1533	40	40
+cleveland	337	-907	-24	-20
 coco	180	-663
 cofimvaba	-320	276
 coity	515	-36
@@ -139,7 +143,8 @@ coquitlam west	493	-1229
 corsico	454	91
 cotton ground	172	-626
 coyuca de catalán	183	-1007
-creston	411	-944
+creston	411	-944	-24	-20
+creston	491	-1165	-28	-28
 crotone	391	171
 cucq	505	16
 cullinan	-257	285
@@ -177,7 +182,8 @@ déols	468	17
 dīdwāna	274	746
 east wittering	508	-9
 edgemoor	398	-755
-el porvenir	208	-1052
+el porvenir	208	-1052	-28	-28
+el porvenir	96	-790	-20	-20
 elanora	-281	1534
 elazığ	387	392
 elias fausto	-230	-474
@@ -234,7 +240,9 @@ gundlupet	118	767
 guérande	473	-24
 g’ijduvon shahri	401	647
 hakone	352	1390
-half moon bay	375	-1224
+half moon bay	375	-1224	-32	-28
+half moon bay	-369	1749	52	48
+half moon bay	193	-812	-20	-20
 half way tree	180	-768
 ham gjan	366	1145
 hashtrūd	375	471
@@ -291,7 +299,8 @@ kamapinasa	-229	-471
 kami-furano	435	1425
 kamiennaja horka	539	274
 kandıra	411	302
-karak	331	711
+karak	331	711	20	20
+karak	34	1020	32	32
 kathleen	281	-820
 kattimancode	82	774
 katunayaka	72	799
@@ -380,13 +389,17 @@ melton mowbray	528	-9
 melíssia	380	238
 mendarda	213	704
 menemeni	407	229
-mercedes	-347	-594
+mercedes	-347	-594	-12	-12
+mercedes	141	1230	32	32
+mercedes	261	-979	-24	-20
+mercedes	93	-836	-24	-24
 merizo village	133	1447
 merksplas	514	49
 migne	466	3
 milton keynes	520	-8
 minamichita	347	1370
-mission	262	-983
+mission	262	-983	-24	-20
+mission	491	-1223	-32	-28
 moca	194	-705
 mohnyin	248	964
 monjas	145	-899
@@ -404,7 +417,8 @@ mukerian	320	756
 munder buiten	58	-552
 murgud	164	742
 murnau am staffelsee	477	112
-mut	366	334
+mut	366	334	12	12
+mut	255	290	8	12
 myenigon	168	961
 myslowice	502	192
 mégara	380	233
@@ -436,7 +450,8 @@ novyi melitopol	468	353
 nu'akacota	181	-160
 nukus	425	596
 nurpur	291	784
-ocean shores	470	-1242
+ocean shores	470	-1242	-32	-28
+ocean shores	-285	1535	44	40
 ojiya	373	1388
 orlov	585	489
 oulad frej	330	-82
@@ -452,7 +467,8 @@ paso del norte	317	-1065
 paso del toro	190	-961
 patigi	87	58
 patiāli	277	790
-patti	313	749
+patti	313	749	22	22
+patti	381	150	4	8
 payocpoc sur	165	1203
 pechinu	399	1164
 pensacola	304	-872
@@ -503,7 +519,8 @@ raniግፑri	257	893
 ratangarh	281	746
 ressaca pacoval	1	-511
 rhondda	517	-34
-richfield	449	-933
+richfield	449	-933	-24	-20
+richfield	388	-1121	-28	-24
 richterswil	472	87
 rio do pires	-131	-423
 ripoll	422	22
@@ -513,7 +530,8 @@ roshtkhvar	350	596
 roskovec	407	197
 ruggell	472	95
 rusera	258	860
-rustaq	234	574
+rustaq	234	574	16	16
+rustaq	371	698	18	18
 rávalpindí	336	730
 rāiganj	256	881
 sadasivpet	176	780
@@ -522,7 +540,12 @@ samtredia	422	423
 samus’	567	847
 san andrés villa seca	146	-916
 san giuliano milanese	454	93
-san juan	185	-661
+san juan	185	-661	-16	-16
+san juan	146	1210	32	32
+san juan	-315	-685	-12	-12
+san juan	-38	-733	-20	-20
+san juan	262	-982	-24	-20
+san juan	100	-841	-24	-24
 san luis jilotepeque	146	-897
 san pedro de jujuy	-242	-649
 san zenon	92	-745
@@ -538,7 +561,8 @@ santiago cuautlalpan	197	-993
 santiago tuxtla	185	-953
 sao jose do goiabal	-199	-427
 sao jose do ouro	-278	-516
-sao mamede	-69	-371
+sao mamede	-69	-371	-12	-12
+sao mamede	387	-91	0	4
 sao miguel do guapore	-117	-627
 sao pedro dos ferros	-202	-425
 sapeacu	-127	-392
@@ -568,11 +592,13 @@ sohag	266	317
 sombor	458	191
 sonamura	235	913
 sorala	191	848
-st albans	518	-3
+st albans	518	-3	0	4
+st albans	-377	1448	44	40
 st martin	494	-26
 stalingrado	487	445
 stambol	410	289
-stanley	549	-17
+stanley	549	-17	0	4
+stanley	-517	-579	-12	-12
 stanwell	515	-5
 stauceni	471	289
 stepnoye ozero	528	799
@@ -650,7 +676,8 @@ vignola	445	110
 vill'albese	458	92
 villa adriana	420	128
 villa lázaro cárdenas	205	-977
-villanova	420	128
+villanova	420	128	4	8
+villanova	400	-753	-20	-16
 villars-sur-glâne	468	71
 viramgām	231	721
 voronovo	542	253
@@ -669,7 +696,8 @@ wellesley	423	-713
 wembesi	-290	298
 west milford	411	-744
 wethersfield	417	-727
-wheaton	419	-881
+wheaton	419	-881	-24	-20
+wheaton	390	-771	-20	-16
 whitecourt	542	-1157
 wolfratshausen	479	114
 wrentham	421	-713

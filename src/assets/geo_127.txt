@@ -59,7 +59,8 @@ ban talat yai	79	984
 banaybanay	139	1211
 bandar lampung	-54	1053
 bandar tun razak	29	1029
-bandon	517	-87
+bandon	517	-87	0	4
+bandon	-69	1076	28	28
 bani 'ubayd	280	308
 bankāpur	149	753
 barakī	339	689
@@ -71,14 +72,17 @@ bastak	272	544
 bayan hot	388	1057
 bearsden	559	-43
 beawar	261	743
-bela	259	820
+bela	259	820	22	22
+bela	262	663	20	20
 beliator	233	872
 bengalūru	130	776
-berkley	425	-832
+berkley	425	-832	-20	-16
+berkley	398	-1050	-28	-24
 bilderstöckchen	510	69
 bohorodchany	488	245
 bollullos de la mitacion	373	-61
-bolton	536	-24
+bolton	536	-24	0	4
+bolton	439	-797	-20	-16
 bonn hardtberg	507	71
 bordeaux	448	-6
 bouffémont	490	23
@@ -100,7 +104,8 @@ caazapá	-262	-564
 cameron park colonia	260	-975
 campanhã	412	-86
 candiba	-144	-429
-canela	-294	-508
+canela	-294	-508	-12	-12
+canela	-316	-708	-12	-16
 canon city	384	-1052
 carboneras	370	-19
 carnières	504	43
@@ -171,7 +176,9 @@ eden	365	-798
 egelsbach	500	87
 eijsden	508	57
 el banco	90	-740
-el rosario	146	-877
+el rosario	146	-877	-24	-24
+el rosario	230	-1059	-28	-28
+el rosario	17	-773	-20	-20
 elhāyī	317	486
 elói mendes	-216	-456
 engaru	440	1435
@@ -188,7 +195,8 @@ firgas	281	-156
 flin flon	548	-1019
 folkestone	511	12
 foŝan	230	1131
-fredericksburg	383	-775
+fredericksburg	383	-775	-20	-16
+fredericksburg	303	-989	-24	-20
 funabori	357	1399
 fusuno	419	1239
 fwyang	329	1158
@@ -235,7 +243,8 @@ hlohovec	484	178
 hoeoer	559	135
 hoi lai estate	223	1141
 holladay	407	-1118
-hopewell	373	-773
+hopewell	373	-773	-20	-16
+hopewell	-298	304	8	8
 horizon west	284	-816
 horodok	492	266
 hrqwb	500	363
@@ -257,12 +266,14 @@ itaguaçu	-198	-409
 itaim bibi	-236	-467
 itapitanga	-144	-396
 itsukaichi	357	1392
-itu	-233	-473
+itu	-233	-473	-12	-12
+itu	52	80	4	4
 iwamizawa	432	1418
 izunokuni	350	1390
 jamaat shaim	323	-88
 jammalamadugu	148	784
-jamālpur	249	899
+jamālpur	249	899	24	24
+jamālpur	253	865	22	22
 jasai	189	730
 jastrowie	534	168
 jette	509	43
@@ -277,7 +288,8 @@ kafr shams	331	361
 kaga-bandoro	70	192
 kahnūj	279	577
 kaili	266	1080
-kalaw	206	966
+kalaw	206	966	26	26
+kalaw	-121	-771	-20	-20
 kaliningrad	547	205
 kalka	308	769
 kamen’-na-obi	538	813
@@ -348,7 +360,8 @@ leytonstone	516	0
 liaozi	318	1086
 liffre	482	-15
 limbang	48	1150
-limerick	527	-86
+limerick	527	-86	0	4
+limerick	402	-755	-20	-16
 limoux	431	22
 livadia	350	336
 loma de cabrera	194	-716
@@ -376,7 +389,8 @@ maniago	462	127
 marikana	-257	275
 marilândia	-194	-405
 marina di cerveteri	420	121
-marion	420	-916
+marion	420	-916	-24	-20
+marion	406	-831	-20	-16
 martinez de la torre	201	-971
 mazeikiai	563	223
 meiderich	515	68
@@ -424,7 +438,8 @@ nidanpur pt-ii	260	903
 niramargar	129	749
 nirmali	263	866
 nižnij nowgorod	563	440
-norwich	526	13
+norwich	526	13	0	4
+norwich	415	-721	-20	-16
 norzagaray	149	1210
 nossa senhora de fátima	222	1135
 noto	369	151
@@ -498,7 +513,8 @@ ray	237	851
 regenstauf	491	121
 reghaïa	367	33
 rehli	236	791
-remedios	225	-795
+remedios	225	-795	-20	-16
+remedios	70	-747	-20	-20
 rengāli	216	841
 rijad	247	467
 rio de janêro	-229	-432
@@ -667,7 +683,8 @@ xak kra	56	-2
 xiaochang	293	1085
 xinglong	307	1094
 ye mun	171	963
-yeadon	539	-17
+yeadon	539	-17	0	4
+yeadon	399	-753	-20	-16
 yitang	343	1179
 yocon	150	-867
 yongji	349	1104

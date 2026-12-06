@@ -3,7 +3,8 @@ abadia de goiás	-168	-494
 adiake	53	-33
 affalikro	66	-34
 afonso claudio	-201	-411
-ajuda	387	-92
+ajuda	387	-92	0	4
+ajuda	119	-156	0	0
 al bīrah	319	352
 al fuwayliq	264	433
 al hudaiba	252	553
@@ -46,7 +47,8 @@ bad soden-salmünster	503	94
 bairut	339	355
 bakw	404	499
 balaklava	445	336
-bama	115	137
+bama	115	137	4	4
+bama	120	-44	0	0
 banabuiú	-53	-389
 banda aceh	55	953
 bandarban	222	922
@@ -64,7 +66,12 @@ bedong	57	1005
 begowal	316	755
 beiuş	467	224
 belagachhia	204	859
-belmont	375	-1223
+belmont	375	-1223	-32	-28
+belmont	424	-712	-20	-16
+belmont	-382	1443	44	40
+belmont	513	-2	0	4
+belmont	-319	1159	32	32
+belmont	536	-1134	-28	-24
 belpasso	376	150
 benwell	550	-17
 berd	409	454
@@ -76,7 +83,8 @@ birsinghpur	248	810
 biyuk-onlar	453	341
 blankenfelde	523	134
 bo gje	211	1059
-bonito	-85	-357
+bonito	-85	-357	-12	-12
+bonito	-211	-565	-16	-16
 bratislava - vajnory	482	172
 brebu manastirei	452	258
 bruselj	509	43
@@ -176,29 +184,38 @@ el geneina fort	135	225
 elizabeth city	363	-763
 elk grove	384	-1214
 elk grove village	420	-880
-elmwood park	419	-878
+elmwood park	419	-878	-24	-20
+elmwood park	409	-741	-20	-16
 endwell	421	-760
 epitaciolândia	-110	-687
 esquilino	419	125
 eşme	384	290
 faenza	443	119
-fairfax	388	-773
-fairview	493	-1231
+fairfax	388	-773	-20	-16
+fairfax	380	-1226	-32	-28
+fairview	493	-1231	-32	-28
+fairview	408	-740	-20	-16
+fairview	332	-966	-24	-20
+fairview	447	-636	-16	-12
 fannūj	266	596
 fatima do sul	-224	-545
 favona	-369	1748
 felda gugusan adela	15	1042
 flintbek	542	101
 flémalle-grande	506	55
-foca	387	268
+foca	387	268	12	12
+foca	435	188	4	8
 foggy bottom	389	-771
 fort mill	350	-809
 fort myers	266	-818
 fort-lamy	121	150
-franklin	359	-869
+franklin	359	-869	-24	-20
+franklin	421	-714	-20	-16
+franklin	-352	1491	44	40
 freeland	435	-841
 fudzhou	261	1193
-fundao	-199	-404
+fundao	-199	-404	-12	-12
+fundao	401	-75	0	4
 funes	-329	-608
 fürstenau	525	77
 gamboa	-229	-432
@@ -238,7 +255,8 @@ hangĝoŭo	303	1202
 hayange	493	61
 heinersdorf	526	134
 henttaa	602	247
-high rock	193	-811
+high rock	193	-811	-20	-20
+high rock	266	-783	-20	-16
 hilongos	104	1247
 hodmezovasarhely	464	203
 hoge vucht	516	48
@@ -271,7 +289,9 @@ jabal os saraj	351	692
 jacqueville	52	-44
 jaguapitã	-231	-515
 jaguarão	-326	-534
-jaleshwar	218	872
+jaleshwar	218	872	22	22
+jaleshwar	266	858	23	23
+jaleshwar	238	903	24	24
 jancengo	334	1202
 jatara	250	790
 jeksanavhila	303	-817
@@ -334,7 +354,8 @@ krutinka	560	715
 ksar chellala	352	23
 kuala belait	46	1142
 kujama	105	76
-kula	385	286
+kula	385	286	12	12
+kula	208	-1563	-40	-40
 kullattūr	129	802
 kun'min shaary	250	1027
 kurkino	534	387
@@ -432,7 +453,9 @@ niz - mankata	275	949
 nizza millefonti	450	77
 nogoya	-324	-598
 non thai	152	1021
-northam	-250	273
+northam	-250	273	8	8
+northam	510	-42	0	4
+northam	-316	1167	32	32
 notre-dame-de-l'île-perrot	454	-739
 novomykolayivka	480	359
 nowe	536	187
@@ -441,7 +464,8 @@ nueva rosita	279	-1012
 nueva taipei	251	1215
 nānjikkottai	107	791
 oadby	526	-11
-oak creek	429	-879
+oak creek	429	-879	-24	-20
+oak creek	337	-1178	-32	-28
 oberweimar	510	113
 odiongan	124	1220
 oeskemen	500	826
@@ -483,7 +507,8 @@ potrerillos	152	-880
 pound ridge	412	-736
 premnitz	525	123
 priladozhskiy	599	313
-prince albert	532	-1058
+prince albert	532	-1058	-24	-24
+prince albert	-332	220	8	8
 proddatur	148	785
 puerto madero	147	-924
 puerto principe	185	-723
@@ -527,7 +552,9 @@ sahiwal	307	731
 sahāwar	278	788
 sailana	235	749
 saint-genis-les-ollières	458	47
-saint-joseph	-214	556
+saint-joseph	-214	556	16	16
+saint-joseph	147	-610	-16	-16
+saint-joseph	433	54	4	8
 saint-ouen	489	23
 sajir	252	446
 salfit	321	352
@@ -536,7 +563,9 @@ saltivka	500	363
 salumbar	241	740
 salāmī	347	600
 samayanallūr	100	780
-san andres	126	-817
+san andres	126	-817	-20	-20
+san andres	142	-886	-24	-24
+san andres	140	1212	32	32
 san bernardo del tuyú	-367	-567
 san estanislao	104	-752
 san gavino monreale	396	88
@@ -576,7 +605,8 @@ sezimovo usti	494	147
 shabqadar	342	716
 shahr-e pir	283	543
 shaykh miskīn	328	362
-shendi	167	334
+shendi	167	334	8	8
+shendi	106	369	12	12
 shi bo shi	368	1181
 shili	340	1053
 shuangquan	290	1086
@@ -604,7 +634,8 @@ stănileşti	466	282
 suifenhe	444	1311
 sutrāpāra	208	705
 suzëmka	523	341
-svetlogorsk	526	297
+svetlogorsk	526	297	12	12
+svetlogorsk	549	202	8	8
 swzhw	313	1206
 szczecinek	537	167
 são pedro do ivaí	-239	-519
@@ -641,7 +672,8 @@ tissemsilt	356	18
 tkhane	192	730
 tlaltenango de sánchez román	218	-1033
 tonala	206	-1032
-toronto	437	-794
+toronto	437	-794	-20	-16
+toronto	-330	1516	44	40
 torregrotta	382	154
 tosontsengel	488	983
 tototlan	205	-1028
@@ -658,7 +690,8 @@ umm as summaq	319	359
 unterschleissheim	483	116
 upper roxborough	401	-752
 ust’-ilimsk	580	1027
-utrecht	521	51
+utrecht	521	51	4	8
+utrecht	-277	303	8	8
 uzes	440	44
 varzea da palma	-176	-447
 varzedo	-130	-394
@@ -683,7 +716,8 @@ visselhövede	530	96
 voreppe	453	56
 voronezas	517	392
 vínarborg	482	164
-waitara	-390	1742
+waitara	-390	1742	52	48
+waitara	-337	1511	44	40
 waiyeung	231	1144
 waldbüttelbrunn	498	98
 walheim - hahn	507	62

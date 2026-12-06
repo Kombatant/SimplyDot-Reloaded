@@ -35,7 +35,8 @@ arboga	594	158
 arbutus	393	-767
 arewusitang	438	815
 arkhara	494	1301
-armavir	450	411
+armavir	450	411	12	12
+armavir	402	440	16	16
 artarmon	-338	1512
 ashton in makerfield	535	-26
 asmanabad	339	465
@@ -95,7 +96,8 @@ broumov	506	163
 budakeszi	475	189
 budapest xx. kerület	474	191
 buharkent	380	287
-burgos	423	-37
+burgos	423	-37	4	8
+burgos	157	1206	32	32
 békéscsaba	467	211
 büdelsdorf	543	97
 büdingen	503	91
@@ -128,7 +130,8 @@ channagiri	140	759
 charkiv	500	363
 chiclayo	-68	-799
 chigorodo	77	-767
-chillicothe	393	-830
+chillicothe	393	-830	-20	-16
+chillicothe	398	-936	-24	-20
 chillán	-366	-721
 chingchou-fu	304	1122
 chwele	8	345
@@ -159,7 +162,8 @@ dayjywn	364	1274
 delhi hills	391	-846
 dergaon	267	940
 destelbergen	511	38
-devon	-264	288
+devon	-264	288	8	8
+devon	534	-1137	-28	-24
 dhupgari	266	890
 didy	-181	485
 dikodougou	91	-58
@@ -174,8 +178,10 @@ dyrban	-299	310
 dzida	215	392
 dęblin	516	218
 ea súp	131	1079
-eastleigh	510	-14
-easton	407	-752
+eastleigh	510	-14	0	4
+eastleigh	-261	282	8	8
+easton	407	-752	-20	-16
+easton	505	-24	0	4
 eden glen	-261	282
 edogawe	357	1399
 eil	509	71
@@ -195,7 +201,8 @@ ergue-gaberic	480	-40
 essaouira	315	-98
 estinnes-au-val	504	41
 esztergom	478	187
-fairmont	395	-801
+fairmont	395	-801	-20	-16
+fairmont	437	-945	-24	-20
 falavarjan	326	515
 farīj kulayb	253	515
 fatick	143	-164
@@ -242,7 +249,8 @@ han chey	123	1059
 haong samnam	116	1042
 haparanda	658	241
 harrisonville	387	-943
-hartford	418	-727
+hartford	418	-727	-20	-16
+hartford	433	-884	-24	-20
 haʻikū	209	-1563
 heihow	200	1103
 henichesk	462	348
@@ -269,14 +277,17 @@ iloilo	107	1226
 ilu benin	63	56
 ilza	512	212
 indian river estates	274	-803
-inglewood	340	-1184
+inglewood	340	-1184	-32	-28
+inglewood	536	-1135	-28	-24
+inglewood	-319	1159	32	32
 iskitim	546	833
 isyangulovo	522	566
 itaguai	-229	-438
 ivesti	457	275
 iông-kang-chhī	219	1120
 jalakandapuram	117	779
-jamalpur	249	899
+jamalpur	249	899	24	24
+jamalpur	253	865	22	22
 jamgah	339	723
 jannat shahr	287	547
 jereván	402	445
@@ -395,12 +406,14 @@ mehinli	375	594
 mehun-sur-yevre	471	22
 meiziya	292	1085
 mendeleyevskiy	541	376
-mendota	368	-1204
+mendota	368	-1204	-32	-28
+mendota	415	-891	-24	-20
 meuwanja	-25	329
 mezapa	156	-876
 mezőkövesd	478	206
 mi-sang	300	1038
-middle island	409	-729
+middle island	409	-729	-20	-16
+middle island	173	-628	-16	-16
 mihara	344	1331
 mikrorayon iii	489	363
 minsk	539	276
@@ -433,7 +446,8 @@ muriaé	-211	-424
 murrumba downs	-273	1530
 muzayri'	231	538
 myronivka	497	310
-mīrābād	304	618
+mīrābād	304	618	18	18
+mīrābād	364	454	14	14
 mīāneh	374	477
 m’batto	65	-44
 nacka	593	182
@@ -447,7 +461,8 @@ nang rong	146	1028
 nanin	228	1083
 nara	152	-73
 narendrapur	226	881
-nashville	362	-868
+nashville	362	-868	-24	-20
+nashville	360	-780	-20	-16
 nefteyugansk	611	726
 negotin	442	225
 nettersheim	505	66
@@ -456,12 +471,14 @@ neuruppin	529	128
 neustadt bei coburg	503	111
 new canaan	411	-735
 new kensington	406	-798
-newmarket	441	-795
+newmarket	441	-795	-20	-16
+newmarket	522	4	0	4
 nezu	357	1398
 nghia lo	216	1045
 ngur	235	934
 nicholls	-352	1491
-nicosia	352	334
+nicosia	352	334	8	12
+nicosia	377	144	4	8
 nirasaki	357	1384
 nizhniy kuranakh	588	1255
 nole	452	76
@@ -479,7 +496,8 @@ odesa	465	307
 onerahi	-358	1744
 onitsha	61	68
 opatow	508	214
-oregon	416	-835
+oregon	416	-835	-20	-16
+oregon	429	-894	-24	-20
 oshnaviyeh	370	451
 osiedle kosmonautow	511	170
 ostrów mazowiecka	528	219
@@ -539,7 +557,9 @@ porto empedocle	373	135
 poyya	102	763
 pretoria	-257	282
 pribor	496	181
-prospect	-349	1386
+prospect	-349	1386	42	38
+prospect	415	-730	-20	-16
+prospect	193	-813	-20	-20
 puerto berrio	65	-744
 pula	449	138
 punggol	14	1039
@@ -579,8 +599,16 @@ salqin	361	365
 sama'il	233	580
 samarvarni	203	730
 sambhar	269	752
-san antonio	294	-985
-san josé	99	-841
+san antonio	294	-985	-24	-20
+san antonio	-336	-716	-12	-16
+san antonio	-254	-575	-12	-12
+san antonio	149	1201	32	32
+san antonio	-172	-709	-20	-20
+san antonio	101	-637	-16	-16
+san antonio	100	-842	-24	-24
+san josé	99	-841	-24	-24
+san josé	-284	-657	-12	-12
+san josé	-67	-798	-20	-20
 san mateo ixtatán	158	-915
 san miguel ajusco	192	-992
 san pablo de las salinas	197	-991
@@ -620,7 +648,9 @@ shi yomi	285	944
 shingu	337	1304
 shiroishi	380	1406
 shizunai-furukawacho	423	1424
-shrewsbury	527	-28
+shrewsbury	527	-28	0	4
+shrewsbury	423	-717	-20	-16
+shrewsbury	386	-903	-24	-20
 siderópolis	-286	-494
 sikandariya	312	299
 silverton	450	-1228
@@ -642,13 +672,16 @@ sultanhisar	379	282
 surato	212	728
 szigetvár	460	178
 são conrado	-230	-433
-são domingos	-108	-376
+são domingos	-108	-376	-12	-12
+são domingos	124	-162	0	0
+são domingos	150	-236	-4	-4
 são miguel dos campos	-98	-361
 sémé	152	-129
 ta'iyu'ana	379	1126
 tabocas do brejo velho	-127	-440
 tagbilaran city	97	1239
-tamboril	-48	-403
+tamboril	-48	-403	-12	-12
+tamboril	195	-706	-16	-16
 tanshan'	396	1182
 tarímbaro	198	-1012
 tavarede	402	-88
@@ -725,8 +758,10 @@ vu hồ	314	1184
 værløse	558	124
 vétraz-monthoux	462	63
 walpole	421	-712
-waltham	424	-712
-wawa	99	44
+waltham	424	-712	-20	-16
+waltham	535	-1	0	4
+wawa	99	44	4	4
+wawa	522	210	4	8
 whitmore lake	424	-837
 wieringerwerf	529	50
 wilrijk	512	44

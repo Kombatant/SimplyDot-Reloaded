@@ -1,4 +1,6 @@
-abadan	303	483
+abadan	303	483	14	14
+abadan	381	582	20	20
+abadan	74	39	4	4
 abw zby	245	544
 abū dīs	318	353
 acton vale	457	-726
@@ -12,7 +14,8 @@ al qusiyah	274	308
 al-riyad	247	467
 almozara	417	-9
 altach	474	97
-altona	536	99
+altona	536	99	4	8
+altona	-379	1448	44	40
 alāwalpur	314	757
 amizmiz	312	-82
 amta	226	880
@@ -24,7 +27,8 @@ ankyra (ankyra)	399	329
 apalit	150	1208
 aparecida de goiania	-168	-492
 arden-arcade	386	-1214
-arenal	194	-989
+arenal	194	-989	-24	-24
+arenal	85	-739	-20	-20
 ario de rosales	192	-1017
 ashoknagar kalyangarh	229	886
 asounsyon	-253	-576
@@ -56,7 +60,8 @@ bangbontai	136	1004
 bangkok noi	138	1005
 bani suwayf	291	311
 baodin	389	1155
-barcelos	-10	-629
+barcelos	-10	-629	-16	-16
+barcelos	415	-86	0	4
 barrancas de san nicolas	110	-748
 barselono	414	22
 baselona	414	22
@@ -170,7 +175,8 @@ djougou	97	17
 doebeln	511	131
 dongen	516	49
 dougnane	150	-169
-dudley	525	-21
+dudley	525	-21	0	4
+dudley	420	-719	-20	-16
 dudley park	-326	1157
 duesseldorf-pempelfort	512	68
 duitama	58	-730
@@ -235,7 +241,8 @@ grandview-woodlands	493	-1231
 grebenhain	505	93
 groesbeek	518	59
 grosskrotzenburg	501	90
-guajara	-75	-726
+guajara	-75	-726	-20	-20
+guajara	-30	-577	-16	-16
 guasipati	75	-619
 guder	90	378
 guemueshane	405	395
@@ -341,7 +348,8 @@ ladue	386	-904
 lake lucerne	260	-802
 lake wylie	351	-810
 lan krabue	166	998
-langford	484	-1235
+langford	484	-1235	-32	-28
+langford	-320	1159	32	32
 latisana	458	130
 laurel bay	325	-808
 laurence harbor	405	-742
@@ -358,7 +366,8 @@ lo-he	336	1140
 longhe	298	1080
 lontras	-272	-495
 loviguie i	58	-43
-lubao	149	1206
+lubao	149	1206	32	32
+lubao	-54	257	8	8
 luboń	523	169
 lutzville	-316	183
 lü-ta	389	1216
@@ -468,7 +477,10 @@ paço do lumiar	-25	-441
 pekan	35	1034
 pereshchepyne	490	354
 perito moreno	-466	-709
-pervomayskiy	532	403
+pervomayskiy	532	403	12	12
+pervomayskiy	517	1156	36	36
+pervomayskiy	549	612	20	20
+pervomayskiy	529	817	28	28
 pfaeffikon	474	88
 phú lộc	94	1057
 pingree grove	421	-884
@@ -488,7 +500,8 @@ prachantakham	141	1015
 prados	-211	-441
 praia bebe	-124	135
 prestice	496	133
-providence	418	-714
+providence	418	-714	-20	-16
+providence	417	-1118	-28	-24
 pu ning	233	1162
 puchuncaví	-327	-714
 périgueux	452	7
@@ -505,7 +518,8 @@ rades	368	103
 rajakheri	239	788
 rakunau	268	809
 ramenki	557	375
-ranipur	273	685
+ranipur	273	685	20	20
+ranipur	253	791	22	22
 ras tanura	267	501
 ravels	514	50
 regent's park	515	-2
@@ -530,7 +544,9 @@ saint-grégoire	482	-17
 sakiet ez zit	348	108
 salehabad	349	483
 san francisco coaxusco	193	-996
-san javier	-356	-717
+san javier	-356	-717	-12	-16
+san javier	378	-8	4	8
+san javier	-306	-599	-12	-12
 san jose village	150	1456
 san josé del guaviare	26	-726
 san juan ixtayopan	192	-990
@@ -561,7 +577,10 @@ senador josé porfírio	-26	-520
 serrano do maranhão	-19	-451
 sevnica	460	153
 shamkhir	408	460
-sherwood	348	-922
+sherwood	348	-922	-24	-20
+sherwood	454	-1228	-32	-28
+sherwood	463	-631	-16	-12
+sherwood	512	-1142	-28	-24
 sherwood park	535	-1133
 shiji	342	1185
 sholavandan	100	780
@@ -582,7 +601,8 @@ solwezi	-122	264
 sorriso	-125	-557
 south jordan	406	-1119
 spring creek	407	-1156
-stanford	374	-1222
+stanford	374	-1222	-32	-28
+stanford	-344	195	8	8
 sugar hill	341	-840
 sun valley	396	-1198
 sutsien	339	1183
@@ -630,7 +650,8 @@ trảng bom	110	1070
 tshiame	-283	290
 tukholma	593	181
 tumbi	-51	327
-tunis	368	102
+tunis	368	102	4	4
+tunis	266	317	8	12
 turpanyüzi	440	815
 turčianske teplice	489	189
 tuyen quang	218	1052
@@ -685,7 +706,8 @@ yomou	76	-93
 yotsutsuji	355	1351
 yue han ni si bao	-262	280
 yuehai	225	1139
-yuli	413	863
+yuli	413	863	24	24
+yuli	97	103	4	4
 zaojiacheng	393	1174
 zeist	521	52
 zrnovci	419	224

@@ -1,6 +1,7 @@
 aboisso	55	-32
 abu al matamir	309	302
-adra	367	-30
+adra	367	-30	4	8
+adra	235	867	22	22
 agastiswaram	81	775
 ain smara	363	65
 akina	-396	1768
@@ -28,11 +29,14 @@ arese	456	91
 aroeiras	-75	-357
 asakura	334	1307
 ash 'mariqah	253	554
-asola	285	772
+asola	285	772	22	22
+asola	452	104	4	8
+asola	603	251	8	12
 astʼana	512	714
 aurangābād	248	844
 avanca	408	-86
-aveley	-318	1160
+aveley	-318	1160	32	32
+aveley	515	3	0	4
 aversa	410	142
 awka	62	71
 azhagiapāndipuram	83	774
@@ -60,7 +64,8 @@ beirute	339	355
 bela vista de minas	-198	-431
 beleullin	525	134
 bellheim	492	83
-bellwood	419	-879
+bellwood	419	-879	-24	-20
+bellwood	374	-774	-20	-16
 belozërsk	600	378
 ben lomond	371	-1221
 benedito novo	-268	-494
@@ -78,7 +83,8 @@ bishunpur hakīmābād	258	858
 boden	658	217
 bodoco	-78	-399
 bogd	447	1022
-boli	458	1306
+boli	458	1306	32	32
+boli	72	-48	0	0
 bolingbrook	417	-881
 bonner	-352	1491
 borgo san lorenzo	440	114
@@ -91,11 +97,14 @@ brambleton	390	-775
 brasels	509	43
 brasschaat	513	45
 brawley	330	-1155
-brooklyn park	451	-934
+brooklyn park	451	-934	-24	-20
+brooklyn park	392	-766	-20	-16
 broome	-180	1222
 brown deer	432	-880
 budhni	228	777
-buenos aires	-346	-584
+buenos aires	-346	-584	-12	-12
+buenos aires	92	-833	-24	-24
+buenos aires	-53	-800	-20	-20
 bukurešt	444	261
 bures-sur-yvette	487	22
 burgum	532	60
@@ -152,7 +161,8 @@ ciudad general escobedo	258	-1003
 claremore	363	-956
 clearwater	280	-828
 codsall	526	-22
-columbia	340	-810
+columbia	340	-810	-20	-16
+columbia	390	-923	-24	-20
 comacchio	447	122
 comines	508	30
 concepcion de ataco	139	-898
@@ -206,7 +216,8 @@ estocolm	593	181
 eğirdir	379	309
 farakhpur	301	772
 farasan	167	421
-fatima	-106	-382
+fatima	-106	-382	-12	-12
+fatima	396	-87	0	4
 faxinal do soturno	-296	-534
 filadehl'fija	400	-752
 filadel'fija	400	-752
@@ -219,7 +230,8 @@ fuchow	280	1163
 fuerstenau	525	77
 fujan	329	1158
 fukura	343	1347
-fulton	388	-919
+fulton	388	-919	-24	-20
+fulton	433	-764	-20	-16
 fulwood	534	-16
 fuorigrotta	408	142
 fusagasugá	43	-744
@@ -257,11 +269,14 @@ hasimara	267	894
 havant	509	-10
 havlickuv brod	496	156
 havran	396	271
-hayes	515	-4
+hayes	515	-4	0	4
+hayes	179	-772	-20	-20
 hayikwe	200	1103
 hazard	372	-832
 heusden	510	53
-hillcrest	-368	1747
+hillcrest	-368	1747	52	48
+hillcrest	389	-770	-20	-16
+hillcrest	-277	1530	40	40
 ho man tin estate	223	1142
 hofheim am taunus	501	84
 hoheluft-ost	536	100
@@ -368,7 +383,8 @@ l'étang-salé	-212	554
 la maddalena	412	94
 la mecca	214	398
 la sebala du mornag	367	103
-la trinite	147	-610
+la trinite	147	-610	-16	-16
+la trinite	437	73	4	8
 ladovskaya balka	456	414
 lahnstein	503	76
 lake forest park	478	-1223
@@ -398,7 +414,8 @@ lu’anfu	362	1131
 maai mahiu	-10	366
 macalelon	137	1221
 machiques	101	-726
-madera	370	-1201
+madera	370	-1201	-32	-28
+madera	292	-1081	-24	-24
 madinat-ehs-sadr	334	445
 magpet	71	1251
 majhgawan	249	808
@@ -534,7 +551,8 @@ rangia	264	916
 ravansar	347	467
 ravne na koroskem	465	150
 rejon placu swietego macieja	511	170
-ribeirão	-85	-354
+ribeirão	-85	-354	-12	-12
+ribeirão	414	-86	0	4
 rio bonito do iguacu	-255	-525
 rogašovci	468	160
 rolla	380	-918
@@ -559,10 +577,12 @@ salaspils	569	244
 salgótarján	481	198
 salitrillos	99	-841
 sallisaw	355	-948
-salsipuedes	194	-704
+salsipuedes	194	-704	-16	-16
+salsipuedes	-311	-643	-12	-12
 samarate	456	88
 samālūţ	283	307
-san agustín	205	-1035
+san agustín	205	-1035	-24	-24
+san agustín	19	-763	-20	-20
 san angelo	315	-1004
 san antonio de los banos	229	-825
 san antonio de palé	-14	56
@@ -616,7 +636,9 @@ smartno pri litiji	460	148
 sofija osh	427	233
 sogne	581	78
 sokol’skoye	571	432
-soledad	109	-748
+soledad	109	-748	-20	-20
+soledad	82	-636	-16	-16
+soledad	364	-1213	-32	-28
 soledad de graciano sánchez	222	-1009
 solonytsivka	500	360
 solothurn	472	75
@@ -634,7 +656,8 @@ swift current	503	-1078
 synٹ pyٹrz brg	599	303
 szczytna	504	164
 são josé da tapera	-96	-374
-são martinho	326	-169
+são martinho	326	-169	0	4
+são martinho	-277	-540	-12	-12
 são paulo de olivença	-34	-689
 sérignan	433	33
 sātkania	221	920
@@ -673,7 +696,8 @@ tranås	580	150
 trapiche	107	1224
 trekhgornyy	548	584
 trino	452	83
-truro	503	-51
+truro	503	-51	0	4
+truro	454	-633	-16	-12
 tshnghtshw	348	1136
 tséri	351	333
 tsévié	64	12
@@ -689,7 +713,8 @@ unanderra	-345	1508
 uraí	-232	-508
 urla	383	268
 uttamapalaiyam	98	773
-uxbridge	515	-5
+uxbridge	515	-5	0	4
+uxbridge	441	-791	-20	-16
 vadakkumbagam	101	764
 valdezarza	405	-37
 valea moldovei	475	260
@@ -710,7 +735,8 @@ vân tùng	224	1060
 vícar	368	-26
 vīrapāndiyanpattanam	85	781
 wadi 'utbah	261	136
-wamba	89	86
+wamba	89	86	4	4
+wamba	21	280	8	8
 wanéwa	58	-61
 warwick farm	-339	1509
 wasagu	114	58

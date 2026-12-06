@@ -1,5 +1,6 @@
 aba	51	74
-abbotsford	491	-1223
+abbotsford	491	-1223	-32	-28
+abbotsford	-378	1450	44	40
 abuca	91	75
 addūru	129	750
 adelia maria	-336	-640
@@ -53,7 +54,9 @@ bandabou	123	-691
 bangkoka	138	1005
 banhā	305	312
 baoding	389	1155
-batavia	419	-883
+batavia	419	-883	-24	-20
+batavia	430	-782	-20	-16
+batavia	-62	1068	28	28
 batu caves	32	1017
 bawding shehiri	389	1155
 beirots	339	355
@@ -153,7 +156,8 @@ dzjudzjan	297	1160
 dānmǎxī	13	1039
 east cambie	492	-1231
 el meghaïer	340	59
-el monte	341	-1180
+el monte	341	-1180	-32	-28
+el monte	-337	-710	-12	-16
 el wak	28	409
 elbistan	382	372
 elk plain	471	-1224
@@ -163,7 +167,8 @@ essingen	488	100
 etawah	268	790
 even yehuda	323	349
 eyguières	437	50
-fairhaven	416	-709
+fairhaven	416	-709	-20	-16
+fairhaven	521	-1067	-24	-24
 farmahīn	345	497
 farīmān	357	599
 fennpfuhl	525	135
@@ -217,7 +222,8 @@ heizyo	390	1258
 helin	306	1077
 hellertown	406	-753
 henchow	269	1126
-hermitage	362	-866
+hermitage	362	-866	-24	-20
+hermitage	412	-804	-20	-16
 highgate hill	-275	1530
 hiratachō	354	1328
 hitachi-naka	364	1405
@@ -258,7 +264,8 @@ jia xing	308	1208
 jilove u prahy	499	145
 jounieh	340	356
 juddah	215	392
-juru	53	1004
+juru	53	1004	32	32
+juru	-75	-378	-12	-12
 kaech'on	397	1259
 kai pu dui	-339	184
 kakegawa	348	1380
@@ -314,9 +321,12 @@ landenberg	398	-758
 lang's farm	434	-803
 laouamra	351	-61
 lapaz	-165	-682
-las vegas	362	-1151
+las vegas	362	-1151	-32	-28
+las vegas	95	-686	-16	-16
+las vegas	356	-1052	-28	-24
 lathi	217	714
-lau	92	113
+lau	92	113	4	4
+lau	249	849	22	22
 lavaltrie	459	-733
 lechinta	470	244
 lechinţa	470	244
@@ -325,7 +335,8 @@ lianghu	300	1209
 lianhua	351	1058
 ligezhuang	364	1201
 liliyo	60	-64
-lim	211	1060
+lim	211	1060	28	28
+lim	-120	-770	-20	-20
 lingao	199	1097
 lognes	488	26
 logrono	425	-25
@@ -337,7 +348,9 @@ lozen	426	235
 lubon	523	169
 lun pequeño	60	1253
 lü-ta-shih	389	1216
-macon	328	-836
+macon	328	-836	-20	-16
+macon	463	48	4	8
+macon	397	-925	-24	-20
 macukat	363	596
 madīna	245	396
 mahebourg	-204	577
@@ -376,7 +389,8 @@ minturno	413	137
 międzyrzecz	524	156
 moanalua	214	-1579
 moelan-sur-mer	478	-36
-mombaca	-57	-396
+mombaca	-57	-396	-12	-12
+mombaca	-41	397	12	12
 monacu di baviera	481	116
 mongaguá	-241	-466
 monte compatri	418	127
@@ -403,7 +417,10 @@ navotas	147	1210
 nesconset	409	-732
 new alresford	511	-12
 new port richey east	283	-827
-newtown	-339	1512
+newtown	-339	1512	44	40
+newtown	525	-33	0	4
+newtown	-413	1748	52	48
+newtown	-276	1519	40	40
 niebuell	548	88
 nisia floresta	-61	-352
 nivelles	506	43
@@ -496,7 +513,8 @@ rødekro	551	93
 rābor	293	569
 sa-cyacvanga	380	1145
 sadova	439	240
-saint-françois	464	39
+saint-françois	464	39	4	8
+saint-françois	163	-613	-16	-16
 saint-félicien	487	-724
 saint-laurent-de-la-salanque	428	30
 saint-loup	433	54
@@ -511,8 +529,15 @@ san cristóbal nexquipayac	196	-989
 san diyégo	327	-1172
 san francisco zapotitlan	146	-915
 san gennaro vesuviano	409	145
-san german	206	-761
-san isidro	-121	-770
+san german	206	-761	-20	-16
+san german	181	-670	-16	-16
+san isidro	-121	-770	-20	-20
+san isidro	-345	-585	-12	-12
+san isidro	404	-37	4	8
+san isidro	94	-837	-24	-24
+san isidro	281	-166	0	4
+san isidro	99	1239	32	32
+san isidro	184	-659	-16	-16
 san juan del puerto	373	-68
 san severo	417	154
 san vincenzo	431	105
@@ -532,7 +557,8 @@ sardārān	320	488
 sariveliler	367	326
 schiffdorf	535	87
 schramberg	482	84
-scone	-321	1509
+scone	-321	1509	44	40
+scone	564	-34	0	4
 seka	179	1040
 sembe	16	146
 semīrom	314	516
@@ -559,7 +585,8 @@ silveiras	-227	-449
 simcoe	428	-803
 sintiou bamambe	154	-131
 siverskodonetsk	489	385
-smiths station	325	-851
+smiths station	325	-851	-20	-16
+smiths station	334	-1121	-28	-28
 soest	516	81
 sokol’niki	558	377
 sononzo	86	-61
@@ -576,7 +603,8 @@ stockolm	593	181
 strathpine	-273	1530
 strumica	414	226
 stříbro	498	130
-subiaco	-319	1158
+subiaco	-319	1158	32	32
+subiaco	419	131	4	8
 suchedniów	510	208
 sugarland run	390	-774
 suiyuan	408	1117
@@ -598,7 +626,8 @@ taleigao	155	738
 tal’menka	538	836
 tarnogskiy gorodok	605	436
 tasakhanda	413	692
-tatarka	505	305
+tatarka	505	305	8	12
+tatarka	450	420	12	12
 taxco de alarcon	186	-996
 telaga batu	55	1002
 tianpeng	310	1039

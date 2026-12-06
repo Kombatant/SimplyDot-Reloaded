@@ -5,7 +5,8 @@ achkhoy-martan	432	453
 adancata	477	263
 afaahiti	-177	-1493
 afzalpur	172	764
-aga	309	313
+aga	309	313	8	12
+aga	141	1208	32	32
 aguilar de campoo	428	-43
 ajalo	599	107
 akçadağ	383	380
@@ -113,8 +114,10 @@ campina verde	-195	-495
 candás	436	-58
 caodzou	237	1166
 carcare	444	83
-casablanca	336	-76
-castillejos	149	1202
+casablanca	336	-76	4	4
+casablanca	-333	-714	-12	-16
+castillejos	149	1202	32	32
+castillejos	405	-37	4	8
 cee	430	-92
 celanova	422	-80
 centreville chicopee	434	-804
@@ -146,7 +149,8 @@ coyoacan	193	-992
 crispano	410	143
 cristalandia	-106	-492
 cristeşti	465	245
-cypress	300	-957
+cypress	300	-957	-24	-20
+cypress	338	-1180	-32	-28
 da bu li shi	381	463
 dahegām	232	728
 dallaseu	328	-968
@@ -156,7 +160,8 @@ darfield	535	-14
 dayr al balah	314	343
 dennery	139	-609
 depokas	-64	1068
-dhaka	237	904
+dhaka	237	904	24	24
+dhaka	267	852	22	22
 dharavi	190	729
 dieouzon	72	-73
 differdange	495	59
@@ -236,7 +241,8 @@ hayfon	209	1067
 hebbagodi	128	777
 hedemora	603	160
 heerenveen	530	59
-helensburgh	560	-47
+helensburgh	560	-47	0	4
+helensburgh	-342	1510	44	40
 herk-de-stad	509	52
 hiranagar	325	753
 hoefdaborg	-339	184
@@ -291,7 +297,8 @@ kambia	91	-129
 kamhlushwa	-257	317
 kamiitoda	337	1308
 kapenguria	12	351
-kari	112	106
+kari	112	106	4	4
+kari	248	789	22	22
 katerynivka	486	392
 kawāi	248	767
 keilor downs	-377	1448
@@ -319,7 +326,9 @@ köprübaşı	408	401
 körfez	408	298
 kōge	354	1343
 la bélgica	-176	-632
-la calera	-328	-712
+la calera	-328	-712	-12	-16
+la calera	-313	-643	-12	-12
+la calera	47	-740	-20	-20
 la chaux-de-fonds	471	68
 la porte	297	-950
 la queue-en-brie	488	26
@@ -336,7 +345,9 @@ las tres torres	414	21
 latkrabang	137	1007
 leatherhead	513	-3
 lendak	492	204
-libertad	89	1255
+libertad	89	1255	32	32
+libertad	83	-696	-16	-16
+libertad	-346	-566	-12	-12
 linselles	507	31
 lishu	433	1243
 litomerice	505	141
@@ -354,7 +365,8 @@ lucelia	-217	-510
 lungsod ng kyoto	350	1358
 lunteren	521	56
 luo-che	336	1140
-luzino	549	730
+luzino	549	730	24	24
+luzino	546	181	4	8
 luče	464	147
 lübz	535	120
 lędziny	501	191
@@ -380,7 +392,8 @@ mekao	214	398
 memmelsdorf	499	110
 mezdra	431	237
 midelt	327	-47
-midlothian	325	-970
+midlothian	325	-970	-24	-20
+midlothian	375	-776	-20	-16
 mira mesa	329	-1171
 miyazu	355	1352
 moghānjūq	382	448
@@ -389,7 +402,9 @@ monrovio	63	-108
 mons regis	257	-1003
 montlucon	463	26
 moraga	378	-1221
-moron	-347	-586
+moron	-347	-586	-12	-12
+moron	105	-682	-16	-16
+moron	221	-786	-20	-16
 morovis	183	-664
 motosu	355	1367
 moukden	418	1234
@@ -494,7 +509,8 @@ riegelsberg	493	69
 ries	471	155
 rio de zaneyro	-229	-432
 rio turbio	-515	-723
-rivera	-309	-556
+rivera	-309	-556	-12	-12
+rivera	28	-753	-20	-20
 rokiskis	560	256
 romont	467	69
 ronchin	506	31
@@ -508,7 +524,9 @@ saint-barthelemy	433	54
 saint-chamas	436	50
 saint-maximin-la-sainte-baume	434	59
 saint-pancrace	437	72
-saint-pierre	-213	555
+saint-pierre	-213	555	16	16
+saint-pierre	433	54	4	8
+saint-pierre	468	-562	-12	-8
 sainte-sigolene	452	42
 salinopolis	-6	-474
 salisbury north	-347	1386
@@ -518,7 +536,8 @@ san hipólito	189	-979
 san jose del castillo	205	-1032
 san jose el vidrio	197	-994
 san juan cancuc	169	-924
-san pascual	138	1210
+san pascual	138	1210	32	32
+san pascual	404	-37	4	8
 san pawl il-baħar	360	144
 sandikli	385	303
 santa cruz atizapan	192	-995
@@ -641,7 +660,8 @@ west hobart	-429	1473
 west valley city	407	-1120
 whitchurch-stouffville	440	-793
 wichelen	510	40
-wilton	412	-734
+wilton	412	-734	-20	-16
+wilton	384	-1213	-32	-28
 wittenburg	535	111
 wu lu mu qi	438	876
 wu-hu-shih	314	1184

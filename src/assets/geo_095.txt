@@ -94,7 +94,8 @@ boutzi-magi	-61	236
 brazzavil'	-43	153
 bredasdorp	-345	200
 bredy	524	603
-bridgewater	406	-746
+bridgewater	406	-746	-20	-16
+bridgewater	444	-645	-16	-12
 bruchkoebel	502	89
 bu-sek-chhi	316	1203
 budaka	10	339
@@ -137,10 +138,12 @@ citta giardino	450	76
 ciudad benito juarez	256	-1001
 ciudad de santa cruz de la sierra	-178	-632
 cloverly	391	-770
-clovis	368	-1197
+clovis	368	-1197	-32	-28
+clovis	344	-1032	-28	-24
 colts neck	403	-742
 columbia falls	484	-1142
-con son	87	1066
+con son	87	1066	28	28
+con son	314	1210	32	32
 conceicao do lago-acu	-38	-449
 conceição do castelo	-204	-412
 congachinga	296	1066
@@ -238,7 +241,8 @@ hamburk	536	100
 hanspura	251	845
 hanumāngarh	296	743
 hanwang	342	1171
-harvard	424	-886
+harvard	424	-886	-24	-20
+harvard	425	-716	-20	-16
 hasanpur	287	783
 havelock north	-397	1769
 hawera	-396	1743
@@ -325,7 +329,8 @@ la candelaria tlapala	192	-988
 la flèche	477	-1
 lachori	316	744
 lagoa nova	-61	-365
-lakeland	280	-819
+lakeland	280	-819	-20	-16
+lakeland	352	-897	-24	-20
 landžou	361	1038
 langue	136	-877
 lanĝoŭo	361	1038
@@ -333,7 +338,8 @@ le cannet	436	70
 le gros-morne	147	-610
 league city	295	-951
 lebaksiu	-70	1091
-lebyazh'ye	553	665
+lebyazh'ye	553	665	20	20
+lebyazh'ye	600	294	12	12
 lessines	507	38
 letňany	501	145
 li lxng we	-140	338
@@ -495,7 +501,9 @@ romeral	-350	-711
 rosario do catete	-107	-370
 rothenburg	522	105
 ruswil	471	81
-río grande	-538	-677
+río grande	-538	-677	-12	-12
+río grande	238	-1030	-24	-24
+río grande	197	-708	-16	-16
 rāmtek	214	793
 rānpur	224	717
 rāvu	226	758
@@ -549,7 +557,8 @@ siningas	366	1018
 siruguppa	156	769
 sison	162	1205
 sivagirippatti	105	775
-solano	165	1212
+solano	165	1212	32	32
+solano	7	-753	-20	-20
 solihull	524	-18
 solvay	431	-762
 songgang	228	1138
@@ -563,7 +572,9 @@ suedliche innenstadt	524	131
 suklayin	158	1216
 sullya	126	754
 sulţānah	245	396
-summerside	464	-638
+summerside	464	-638	-16	-12
+summerside	534	-1135	-28	-24
+summerside	391	-843	-20	-16
 supe puerto	-108	-777
 suria	418	18
 suurmetsae	603	251
@@ -638,9 +649,11 @@ vrilissia	380	238
 vrnjačka banja	436	209
 vrnograc	452	160
 vypin	100	762
-wakefield	537	-15
+wakefield	537	-15	0	4
+wakefield	409	-739	-20	-16
 walled lake	425	-835
-wallsend	550	-15
+wallsend	550	-15	0	4
+wallsend	-329	1517	44	40
 watthana	137	1006
 weesp	523	50
 weiden	497	122

@@ -1,11 +1,13 @@
 `afrin	365	369
 a-muong	245	1181
 aamritsar	316	749
-abrantes	404	-37
+abrantes	404	-37	4	8
+abrantes	395	-82	0	4
 ad-dar al-baydaʾ	336	-76
 adanë	370	353
 adelfas	404	-37
-agua boa	-140	-522
+agua boa	-140	-522	-16	-16
+agua boa	-180	-424	-12	-12
 agua ize	2	67
 ahualulco de mercado	207	-1040
 al hitmī	253	515
@@ -130,7 +132,8 @@ cadale	28	463
 caibi	-271	-532
 calimaya de diaz gonzalez	192	-996
 calp	386	0
-calverton	391	-769
+calverton	391	-769	-20	-16
+calverton	530	-11	0	4
 camama	-89	133
 cangi	362	1131
 canicattini bagni	370	151
@@ -147,7 +150,8 @@ chambray-les-tours	473	7
 chang-tien	368	1181
 changde	290	1117
 chateau-d'olonne	465	-17
-cheremushki	557	376
+cheremushki	557	376	12	12
+cheremushki	529	914	28	28
 chichli	228	788
 chikushino-shi	335	1305
 chiranellūr	106	761
@@ -189,7 +193,8 @@ deir el ahmar	341	361
 dersca	480	262
 dharmapuram	81	774
 dhrosia	385	235
-dili	-86	1256
+dili	-86	1256	36	36
+dili	287	772	22	22
 divrigi	394	381
 dobroslav	468	309
 doctor phillips	284	-815
@@ -208,7 +213,8 @@ el hed	366	48
 el tigre	89	-643
 emam shahr	284	532
 ende	-88	1217
-epsom	513	-3
+epsom	513	-3	0	4
+epsom	-369	1748	52	48
 eranapuram	116	780
 erewan	402	445
 erlanger	390	-846
@@ -267,7 +273,8 @@ hanbin	439	813
 haridwar	299	782
 harmelen	521	50
 hattingen	514	72
-havre	486	-1097
+havre	486	-1097	-28	-24
+havre	505	40	4	8
 hayvoron	483	299
 hefėjus	319	1173
 heist-op-den-berg	511	47
@@ -278,7 +285,8 @@ hoechst im odenwald	498	90
 holmia	593	181
 homeacre-lyndora	409	-799
 hood river	457	-1215
-horta	414	22
+horta	414	22	4	8
+horta	385	-286	-4	0
 hosakote	143	772
 hostivař	500	145
 houyu	261	1195
@@ -301,7 +309,8 @@ jaú	-223	-486
 jiĉang	307	1113
 jobstown	533	-64
 juatuba	-200	-443
-justicia	404	-37
+justicia	404	-37	4	8
+justicia	-249	314	8	8
 kabardinka	447	379
 kaesong	380	1266
 kafr al baţţīkh	314	317
@@ -359,10 +368,12 @@ kūdlu	125	750
 kūhpāyeh	327	524
 k’un-shan-hsien	314	1210
 la cabima	91	-795
-la montagne	-209	554
+la montagne	-209	554	16	16
+la montagne	472	-17	4	8
 ladpur	287	770
 lagoa real	-140	-421
-lagos	65	34
+lagos	65	34	4	4
+lagos	371	-87	0	4
 lambari	-220	-454
 lamporecchio	438	109
 langtang	91	98
@@ -384,7 +395,8 @@ lugoba	-64	383
 lumina	443	286
 lundra	515	-1
 lunujan'	251	1170
-lynwood	339	-1182
+lynwood	339	-1182	-32	-28
+lynwood	415	-875	-24	-20
 lālgola	244	883
 machacalis	-171	-407
 madina do boé	117	-142
@@ -409,7 +421,8 @@ maçayó	-97	-357
 mdynt alsdr	334	445
 menucourt	490	20
 menzel abderhaman	372	99
-merrimac	-281	1534
+merrimac	-281	1534	40	40
+merrimac	428	-710	-20	-16
 merrow	512	-5
 mesagne	406	178
 mhasal	208	786
@@ -502,7 +515,8 @@ pichari	-125	-738
 piešťany	486	178
 pimprí-čiňčvad	186	738
 pingdingshan	337	1133
-pinto	402	-37
+pinto	402	-37	4	8
+pinto	-367	-719	-12	-16
 pirassununga	-220	-474
 piwniczna-zdrój	494	207
 plettenberg bay	-341	234
@@ -528,14 +542,16 @@ qwrytybh	-254	-493
 ransbach-baumbach	505	77
 rastede	532	82
 razumnoye	505	367
-real	416	-84
+real	416	-84	0	4
+real	147	1216	32	32
 regina	505	-1046
 rembau	26	1021
 renkum	520	57
 ribeira do pombal	-108	-385
 rivière des anguilles	-205	576
 robinson heights	214	-1580
-rockford	423	-891
+rockford	423	-891	-24	-20
+rockford	431	-856	-20	-16
 rockledge	284	-807
 roggiano gravina	396	162
 roshal'	557	399
@@ -571,7 +587,8 @@ sangrampur	247	878
 santa cruz de la palma	287	-178
 santa cruz do rio pardo	-229	-496
 santo antonio de jesus	-130	-393
-santo domingo de guzmán	196	-998
+santo domingo de guzmán	196	-998	-24	-24
+santo domingo de guzmán	185	-699	-16	-16
 sao miguel dos milagres	-93	-354
 sao sebastiao da boa vista	-17	-495
 satkania	221	920

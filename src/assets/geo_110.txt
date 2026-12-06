@@ -156,7 +156,9 @@ cornubia	-277	1532
 cortalim	154	739
 corupá	-264	-492
 coulaines	480	2
-covington	391	-845
+covington	391	-845	-20	-16
+covington	474	-1221	-32	-28
+covington	305	-901	-24	-20
 cypress gardens	280	-817
 czarne	537	169
 czluchow	537	174
@@ -206,8 +208,10 @@ fastovetskaya	459	402
 feldkirchen	481	117
 felipe guerra	-56	-377
 felsőrákos	475	192
-fleetwood	492	-1228
-fletcher	354	-825
+fleetwood	492	-1228	-32	-28
+fleetwood	539	-30	0	4
+fletcher	354	-825	-20	-16
+fletcher	-329	1516	44	40
 florianopolis	-276	-485
 fonte ines	169	-250
 forbes	-334	1480
@@ -227,7 +231,8 @@ glashutten	502	84
 glubokoye	501	823
 gnarrenburg	534	90
 gobindapur	262	906
-goderich	84	-133
+goderich	84	-133	0	0
+goderich	437	-817	-20	-16
 gornja radgona	467	160
 grande-synthe	510	23
 greater melbourne	-378	1450
@@ -276,7 +281,8 @@ iloryn	85	45
 imaculada	-74	-375
 imandipur	238	903
 immendingen	479	87
-inga	-73	-356
+inga	-73	-356	-12	-12
+inga	600	240	8	12
 iroopara	86	769
 isla	180	-955
 izmiras	384	271
@@ -362,7 +368,9 @@ liezen	476	142
 liminka	648	254
 litovel	497	171
 liuzhi	262	1054
-luanda	-88	132
+luanda	-88	132	4	4
+luanda	119	-156	0	0
+luanda	0	346	12	12
 luangwa	-156	304
 lungsod juarez	317	-1065
 lungsod ng montreal	455	-736
@@ -476,7 +484,8 @@ pine lake park	400	-743
 pinecrest	257	-803
 pingawan	279	771
 pirthipur	252	788
-pleasant grove	404	-1117
+pleasant grove	404	-1117	-28	-24
+pleasant grove	335	-870	-24	-20
 pleasant plains	389	-770
 plumas lake	390	-1216
 polaia kalan	232	766
@@ -486,7 +495,9 @@ port kembla	-345	1509
 porta westfalica	522	89
 porto recanati	434	137
 posta calnau	452	268
-potosí	-196	-658
+potosí	-196	-658	-16	-16
+potosí	8	-776	-20	-20
+potosí	115	-859	-24	-24
 praia a mare	399	158
 prebbleton	-436	1725
 prior lake	447	-934
@@ -503,7 +514,8 @@ qiryat yam	328	351
 qiushan	344	1049
 quezon-stadt	146	1211
 quảng ngãi	151	1088
-raipur	212	816
+raipur	212	816	22	22
+raipur	230	908	24	24
 rajula	210	714
 ramhormoz	313	496
 rangeville	-276	1520
@@ -512,7 +524,8 @@ raszyn	522	209
 ratanpur	223	822
 redditch	523	-19
 rediu	472	275
-redlands	341	-1172
+redlands	341	-1172	-32	-28
+redlands	391	-1086	-28	-24
 redmond	477	-1221
 regla	231	-823
 remedios de escalada de san martin	-347	-584
@@ -541,7 +554,9 @@ san esteban tizatlan	193	-982
 san miguel octopan	206	-1007
 san pietro in cariano	455	109
 sanarate	148	-902
-sandy	406	-1119
+sandy	406	-1119	-28	-24
+sandy	521	-3	0	4
+sandy	454	-1223	-32	-28
 sant'ana do livramento	-309	-555
 santa peterburg	599	303
 santiago tilapa	192	-994
@@ -575,7 +590,8 @@ si ma cai	227	1043
 sik	58	1008
 sinnar	198	740
 sipocot	138	1230
-sirvan	399	489
+sirvan	399	489	16	16
+sirvan	381	420	12	12
 sisian	395	460
 sivasli	385	297
 sjöbo	556	137
@@ -662,7 +678,9 @@ veliki preslav	432	268
 venda do pinheiro	389	-92
 verdello	456	96
 verkhniye kigi	554	586
-verona	454	110
+verona	454	110	4	8
+verona	408	-742	-20	-16
+verona	430	-895	-24	-20
 vezirköprü	411	355
 vigevano	453	89
 villarejo de salvanés	402	-33
@@ -677,7 +695,8 @@ waldorf	386	-769
 walnut	340	-1179
 wao	77	1247
 wellard	-323	1158
-westbury	513	-22
+westbury	513	-22	0	4
+westbury	408	-736	-20	-16
 westminster-branson	438	-795
 wilkinsburg	404	-799
 winterberg	512	85
@@ -698,7 +717,9 @@ ying'airike	373	799
 yol cantonment	322	764
 zegban	52	-56
 zeitlarn	491	121
-zheleznodorozhnyy	557	380
+zheleznodorozhnyy	557	380	12	12
+zheleznodorozhnyy	579	1028	32	32
+zheleznodorozhnyy	551	615	20	20
 zhu zhou shi	278	1132
 zizkov	501	144
 zorleni	463	277

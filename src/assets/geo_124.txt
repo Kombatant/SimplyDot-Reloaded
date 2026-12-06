@@ -8,14 +8,17 @@ al 'idwah	287	308
 al awjām	266	499
 al sajaah	253	556
 alboraya	395	-4
-alcobaça	-175	-392
+alcobaça	-175	-392	-12	-12
+alcobaça	396	-90	0	4
 alejandria	312	299
 alfreton	531	-14
 altenberge	520	75
 alto garcas	-169	-535
 ambar	379	405
 amposta	407	6
-andover	512	-15
+andover	512	-15	0	4
+andover	452	-933	-24	-20
+andover	260	-802	-20	-16
 andrésy	490	21
 angelina	-276	-490
 antananarywa	-189	475
@@ -40,7 +43,9 @@ ban khlong bang bon	136	1004
 bandunq	-69	1076
 bang kho laem subdistrict	137	1005
 baqershahr	355	514
-barberton	-258	311
+barberton	-258	311	8	8
+barberton	410	-816	-20	-16
+barberton	457	-1226	-32	-28
 barentin	495	10
 bargawan	233	854
 bari sadri	244	745
@@ -91,7 +96,8 @@ bruhl	494	85
 brussels	509	43
 bububu	-61	392
 buenos ares	-346	-584
-buga	85	73
+buga	85	73	4	4
+buga	107	1223	32	32
 bujari	-98	-680
 butiama	-18	340
 bwsan	351	1290
@@ -108,9 +114,11 @@ calceta	-8	-802
 calchaqui	-299	-603
 campina grande do sul	-253	-491
 campo novo de rondônia	-106	-636
-cantanhede	-36	-444
+cantanhede	-36	-444	-12	-12
+cantanhede	403	-86	0	4
 carazinho	-283	-528
-carthage	369	103
+carthage	369	103	4	4
+carthage	372	-943	-24	-20
 cativá	94	-798
 caçapava	-231	-457
 ch'ao-chou-chen	237	1166
@@ -144,7 +152,8 @@ costeşti	447	249
 coutras	450	-1
 covelong	128	803
 coşoveni	442	239
-creswell	533	-12
+creswell	533	-12	0	4
+creswell	439	-1230	-32	-28
 croton-on-hudson	412	-739
 croxley green	516	-4
 cu-chaj	223	1136
@@ -249,7 +258,9 @@ ibiraiaras	-284	-516
 iitomi	354	1384
 iki	338	1297
 ilabaya	-174	-705
-imperial	-131	-764
+imperial	-131	-764	-20	-20
+imperial	404	-37	4	8
+imperial	328	-1156	-32	-28
 inbawhkon	204	969
 indapur	183	732
 inyonga	-67	321
@@ -264,7 +275,8 @@ jadugora	227	864
 jalalpur pirwala	295	712
 jalaun	261	793
 jaroslaw	500	227
-jawhar	28	455
+jawhar	28	455	12	12
+jawhar	199	732	22	22
 jeonju	358	1271
 jhadeshwar	217	730
 jhelum	329	737
@@ -318,7 +330,8 @@ kortenberg	509	45
 koshki	542	505
 koszalin	542	162
 koyiu	230	1125
-kozan	375	358
+kozan	375	358	12	12
+kozan	346	1330	36	36
 księże małe-księże wielkie	511	171
 kuej-lin	253	1103
 kukmor	562	509
@@ -352,7 +365,11 @@ long lama	38	1144
 longaví	-360	-717
 longuyon	494	56
 lontoo	515	-1
-loreto	455	92
+loreto	455	92	4	8
+loreto	223	-1020	-24	-24
+loreto	260	-1113	-28	-28
+loreto	-71	-451	-12	-12
+loreto	82	1259	32	32
 loushanguan	281	1068
 luando	-88	132
 luau	-107	222
@@ -401,7 +418,8 @@ mohajeran	351	486
 montbard	476	43
 montecatini-terme	439	108
 montigny-le-tilleul	504	44
-montmorency	490	23
+montmorency	490	23	4	8
+montmorency	-377	1451	44	40
 morgan city	297	-912
 moriki	129	65
 morombe	-217	434
@@ -433,7 +451,8 @@ neka	367	533
 netivot	314	346
 neu-guntramsdorf	481	163
 neustadt am rübenberge	525	95
-new city	418	-877
+new city	418	-877	-24	-20
+new city	411	-740	-20	-16
 new ipswich	427	-719
 new york borg	407	-740
 nice	437	73
@@ -456,7 +475,8 @@ nyala	120	249
 nzianouan	60	-48
 nünchritz	513	134
 oberwaltersdorf	480	163
-ocean city	393	-746
+ocean city	393	-746	-20	-16
+ocean city	304	-866	-24	-20
 ochi	335	1332
 oestermalm	593	181
 oezalp	387	440
@@ -471,7 +491,9 @@ owarino	370	1387
 panshan	412	1220
 parapat	27	989
 parixe	489	23
-parkwood	-280	1534
+parkwood	-280	1534	40	40
+parkwood	475	-1226	-32	-28
+parkwood	-320	1159	32	32
 patha deōsar	336	751
 paty do alferes	-224	-434
 paulo de faria	-200	-494
@@ -494,7 +516,8 @@ piraí do sul	-245	-499
 pishva	353	517
 pisochyn	500	361
 planura	-201	-487
-pokrov	477	341
+pokrov	477	341	8	12
+pokrov	559	392	12	12
 polignano a mare	410	172
 pompéu	-192	-449
 port neches	300	-940
@@ -544,7 +567,8 @@ sambava	-143	502
 sambayadi	370	352
 san clemente del tuyu	-364	-567
 san francisco zapotitlán	146	-915
-san germán	206	-761
+san germán	206	-761	-20	-16
+san germán	181	-670	-16	-16
 san juan de los morros	99	-674
 san martin azcatepec	197	-990
 san miguel siguila	149	-916
@@ -562,7 +586,8 @@ santa-kruzo	-178	-632
 santana do itarare	-238	-496
 santiago de tolu	95	-756
 santo antônio da alegria	-211	-472
-santo cristo	-278	-547
+santo cristo	-278	-547	-12	-12
+santo cristo	153	1209	32	32
 sao gabriel da cachoeira	-1	-671
 saron	-332	190
 sarājīq	340	447
@@ -576,8 +601,10 @@ sha'biyyat al hiyar	246	557
 shakhun'ya	577	466
 shekou residential	225	1139
 shijonawate	347	1357
-shiloh	386	-899
-shirud	369	508
+shiloh	386	-899	-24	-20
+shiloh	398	-842	-20	-16
+shirud	369	508	14	14
+shirud	207	749	22	22
 shklov	542	303
 shovot	417	603
 si'ana	343	1089
@@ -594,7 +621,10 @@ slacks creek	-276	1532
 slany	502	141
 smith station	334	-1121
 smithers	548	-1272
-smithfield	419	-715
+smithfield	419	-715	-20	-16
+smithfield	-338	1509	44	40
+smithfield	418	-1118	-28	-24
+smithfield	-302	265	8	8
 soanindrariny	-199	472
 socopo	82	-708
 sokoni	-64	396
@@ -663,7 +693,8 @@ tô	114	-22
 tönisvorst	513	65
 ubon ratchathani	152	1048
 upper land	194	-814
-uptown	420	-877
+uptown	420	-877	-24	-20
+uptown	492	-1229	-32	-28
 urbs montis videi	-349	-562
 uricani	453	232
 usuki	331	1318
@@ -680,8 +711,10 @@ vellavādanparappu	112	778
 velykyy bereznyy	489	225
 venezuela	217	-788
 villa guerrero	190	-996
-villa juarez	271	-1098
-villalba	420	127
+villa juarez	271	-1098	-28	-28
+villa juarez	255	-1036	-24	-24
+villalba	420	127	4	8
+villalba	181	-665	-16	-16
 visakhapattanam	177	832
 vizagapatam	177	832
 vlăhiţa	463	255
@@ -802,7 +835,8 @@ zürich (kreis 2) / wollishofen	473	85
 ჰუე	165	1076
 ኢሎሪን	85	45
 ‘ar‘ara banegev	312	350
-ハイデラバード	174	785
+ハイデラバード	174	785	22	22
+ハイデラバード	254	684	20	20
 ヨコハマ	354	1396
 哈尔滨市	458	1266
 広島市	344	1324

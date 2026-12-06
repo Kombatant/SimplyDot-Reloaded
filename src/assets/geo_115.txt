@@ -16,12 +16,14 @@ al hitmi	253	515
 al muharraq	263	506
 al warqaa	252	554
 al-manakh	313	323
-ala	103	762
+ala	103	762	22	22
+ala	458	110	4	8
 albaida	388	-5
 alevūr	133	748
 alexandría	312	299
 algueirão	388	-93
-almeirim	-15	-526
+almeirim	-15	-526	-12	-12
+almeirim	392	-86	0	4
 altenkunstadt	501	113
 alushta	447	344
 amarpur	250	869
@@ -109,7 +111,9 @@ bunkyo	355	1394
 bureya	498	1298
 burgess hill	510	-1
 burglesum	532	87
-burnside	-435	1726
+burnside	-435	1726	52	48
+burnside	447	-636	-16	-12
+burnside	-377	1448	44	40
 busalla	446	89
 busangwang-yeogsi	351	1290
 byron bay	-286	1536
@@ -160,14 +164,18 @@ cojasca	447	258
 communications hill	373	-1219
 compton	339	-1182
 concepcion jolalpan	196	-988
-concord	380	-1220
+concord	380	-1220	-32	-28
+concord	354	-806	-20	-16
+concord	385	-904	-24	-20
+concord	-338	1511	44	40
 coronel pringles	-380	-614
 corrente	-104	-452
 coxim	-185	-548
 cristais	-209	-455
 croata	-44	-409
 crosby	542	-46
-cruzeiro do sul	-76	-727
+cruzeiro do sul	-76	-727	-20	-20
+cruzeiro do sul	-295	-520	-12	-12
 csurgó	463	171
 cubati	-69	-364
 cumbernauld	559	-40
@@ -184,7 +192,8 @@ dargeçit	375	417
 darmanesti	464	265
 dawaw	71	1256
 dayr samit	315	350
-deba	102	114
+deba	102	114	4	4
+deba	433	-24	4	8
 deodora	226	804
 devin	417	244
 deūlgaon rāja	200	760
@@ -361,11 +370,13 @@ lai tsui court	223	1142
 lambayong	65	1250
 lare	3	379
 lashkarabad	359	507
-launceston	-414	1471
+launceston	-414	1471	44	40
+launceston	506	-44	0	4
 laventille	106	-615
 le mesnil-le-roi	489	21
 leland	343	-780
-leninskiy	543	375
+leninskiy	543	375	12	12
+leninskiy	523	768	20	20
 liangxiang	397	1161
 libaspur	288	771
 lidiyivka	480	377
@@ -415,7 +426,8 @@ miami beach	258	-801
 mianwali	326	715
 milişăuţi	478	260
 miller place	410	-730
-millersville	400	-764
+millersville	400	-764	-20	-16
+millersville	364	-867	-24	-20
 min-hou-hsien-ch’eng	261	1193
 mirinzal	-21	-448
 misión de chichimecas	213	-1005
@@ -446,7 +458,8 @@ naxxar	359	144
 nebbi	25	311
 netphen	509	81
 nette	516	74
-newman	-234	1197
+newman	-234	1197	32	32
+newman	373	-1210	-32	-28
 nhamayabué	-174	351
 niederschoeneweide	525	135
 nkurenkuru	-176	186
@@ -458,7 +471,8 @@ north bel air	395	-764
 north madison	388	-854
 nouméa	-223	1664
 nova europa	-218	-486
-novi pazar	431	205
+novi pazar	431	205	4	8
+novi pazar	434	272	8	12
 nowy dwór gdański	542	191
 nueva concepcion	142	-913
 nueva italia de ruiz	190	-1021
@@ -539,7 +553,8 @@ rio-de-zhanejro	-229	-432
 riyo di jyaneriyo	-229	-432
 roermond	512	60
 roncade	456	124
-rosas	404	-36
+rosas	404	-36	4	8
+rosas	23	-767	-20	-20
 roschinskiy	531	505
 rosswein	511	132
 roteiro	-98	-360
@@ -575,7 +590,12 @@ sankt peitersbuerg	599	303
 santa adélia	-212	-488
 santa anita	206	-1034
 santa rita de minas	-199	-421
-santiago	-335	-706
+santiago	-335	-706	-12	-16
+santiago	167	1215	32	32
+santiago	-135	-720	-20	-20
+santiago	-292	-549	-12	-12
+santiago	254	-1002	-24	-24
+santiago	195	-707	-16	-16
 santo pipó	-271	-554
 santou	234	1167
 sao benedito do rio preto	-33	-435
@@ -628,7 +648,8 @@ são jorge d'oeste	-257	-529
 t'ai-pei-hsien	251	1215
 taburizu	381	463
 takaba	34	402
-taltal	-254	-705
+taltal	-254	-705	-12	-16
+taltal	156	1199	32	32
 tandur	172	776
 tanglin halt	13	1038
 tașkent	413	692
@@ -764,7 +785,8 @@ zāhed shahr	288	538
 هيوستن	298	-954
 ووھان	306	1143
 ژینگژو	348	1136
-گوانگ جو	231	1132
+گوانگ جو	231	1132	32	32
+گوانگ جو	352	1269	36	36
 क्योल्न	509	70
 जबलपुरम्	232	800
 त्यांजिन	391	1172

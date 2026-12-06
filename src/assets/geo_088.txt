@@ -34,7 +34,8 @@ araguacu	-129	-498
 ardabīl	382	483
 arempudi	173	824
 argo	195	304
-armenia	45	-757
+armenia	45	-757	-20	-20
+armenia	137	-895	-24	-24
 arochukwu	54	79
 artena	417	129
 asamankese	59	-7
@@ -61,7 +62,9 @@ bariri	-221	-487
 barra de carrasco	-349	-560
 barranco de loba	89	-741
 barāra	302	770
-bathurst	-334	1496
+bathurst	-334	1496	44	40
+bathurst	476	-657	-16	-12
+bathurst	-335	268	8	8
 bawāni khera	289	760
 bayburt	403	402
 bayt lid	323	351
@@ -78,7 +81,8 @@ bharthana kosad	213	729
 birnin kebbi	125	42
 bladensburg	389	-769
 blanca	382	-14
-boa vista	28	-607
+boa vista	28	-607	-16	-16
+boa vista	-73	-362	-12	-12
 bobosso-tiénigbé	85	-58
 bocas del toro	93	-822
 bokéda	64	-57
@@ -189,7 +193,8 @@ dornapal	182	815
 dourges	504	30
 drancy	489	24
 dunblane	562	-40
-dundonald	546	-58
+dundonald	546	-58	0	4
+dundonald	521	-1067	-24	-24
 durian tunggal	23	1023
 durmersheim	489	83
 dushi	292	1065
@@ -206,7 +211,8 @@ emmermeer	528	69
 emsdetten	522	75
 engenheiro beltrao	-238	-523
 entebbe	1	325
-erie	421	-801
+erie	421	-801	-20	-16
+erie	401	-1050	-28	-24
 erlensee	502	90
 ermineskin	535	-1135
 eschweiler	508	63
@@ -246,7 +252,8 @@ hanwella ihala	69	801
 hanzhong	331	1070
 harduāganj	279	782
 haringhāta	230	886
-harnai	301	679
+harnai	301	679	20	20
+harnai	178	731	22	22
 harringay	516	-1
 hattem	525	61
 haughton green	534	-21
@@ -362,7 +369,8 @@ lawton	346	-984
 laxmidevipally	176	806
 lazarevac	444	203
 le krib	363	91
-leeds	538	-15
+leeds	538	-15	0	4
+leeds	335	-865	-24	-20
 leng-na-chhi	251	1170
 leszczyny	498	191
 lewiston orchards	464	-1170
@@ -380,7 +388,8 @@ macleod	-377	1451
 maddur	126	770
 made	517	48
 madinat as sadat	304	305
-madison	431	-894
+madison	431	-894	-24	-20
+madison	413	-726	-20	-16
 maduráj	99	781
 makawao	209	-1563
 mangalapadi	127	749
@@ -445,7 +454,8 @@ ning bo shi	299	1215
 nongstoin	255	913
 north bay	463	-795
 northdale	281	-825
-northfield	445	-932
+northfield	445	-932	-24	-20
+northfield	394	-746	-20	-16
 nova redencao	-128	-411
 novyye cherëmushki	557	376
 nußloch	493	87
@@ -471,7 +481,8 @@ palari	215	822
 palimanan	-67	1084
 palmeira do piauí	-87	-442
 paloheinä	603	249
-panama city	90	-795
+panama city	90	-795	-20	-20
+panama city	302	-857	-24	-20
 panambí	-277	-549
 pandacaqui	152	1207
 paradies	477	92
@@ -573,7 +584,10 @@ sao lourenco do oeste	-264	-529
 sao petersburgo	599	303
 sarmasag	474	228
 satpayev	479	675
-scarborough	543	-4
+scarborough	543	-4	0	4
+scarborough	-319	1158	32	32
+scarborough	112	-607	-16	-16
+scarborough	-272	1531	40	40
 schlüchtern	503	95
 scorniceşti	446	246
 scorteni	451	258

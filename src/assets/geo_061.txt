@@ -62,7 +62,8 @@ basura	305	478
 batikent	400	327
 beageatta	46	-741
 beauport	469	-712
-beckenham	514	0
+beckenham	514	0	0	4
+beckenham	-320	1160	32	32
 behat	302	776
 beiroet	339	355
 belogorsk	509	1285
@@ -105,7 +106,8 @@ bāghamāra	252	906
 bājna	279	777
 cadorago-caslino al piano	457	90
 caerano di san marco	458	120
-caicara	98	-636
+caicara	98	-636	-16	-16
+caicara	-66	-355	-12	-12
 calhoun	345	-850
 cam xuyen	183	1060
 cambará	-230	-501
@@ -155,16 +157,20 @@ conchal	-223	-472
 confins	-196	-440
 copceac	458	287
 cortazar	205	-1010
-coventry	524	-15
+coventry	524	-15	0	4
+coventry	417	-717	-20	-16
 daira din panah	306	709
 damasek	335	363
 damaszek	335	363
 daniel flores	93	-837
 danmaxi	13	1039
-darlington	545	-16
+darlington	545	-16	0	4
+darlington	343	-799	-20	-16
 dazhww sychwan	312	1075
 debrecen	475	216
-delhi	287	772
+delhi	287	772	22	22
+delhi	374	-1208	-32	-28
+delhi	429	-805	-20	-16
 dhakka	237	904
 dikranakerd	379	402
 din daeng	138	1006
@@ -183,7 +189,8 @@ dublîn	533	-62
 dunhuang	402	947
 dunmore	414	-756
 duquesne	404	-799
-durango	432	-26
+durango	432	-26	4	8
+durango	373	-1079	-28	-24
 ebéjico	63	-758
 el viso del alcor	374	-57
 elizabethville	-117	275
@@ -214,7 +221,8 @@ gaoxin	225	1139
 gargždai	557	214
 gembu	67	113
 genas	457	50
-genoa	444	89
+genoa	444	89	4	8
+genoa	421	-887	-24	-20
 ghaxaq	358	145
 giaginskaya	449	401
 gizel’	430	446
@@ -253,7 +261,8 @@ heidberg	522	105
 helden	513	60
 hemel hempstead	518	-4
 heng-nan	269	1126
-herāt	343	622
+herāt	343	622	18	18
+herāt	301	544	14	14
 higashikagura	437	1425
 hilvarenbeek	515	51
 hindalgi	159	745
@@ -296,7 +305,8 @@ jinhu	244	1184
 jodopuru	263	730
 juba	49	316
 jubilee	484	-1233
-julfa	390	456
+julfa	390	456	16	16
+julfa	389	456	14	14
 jurong east	13	1037
 jāli	140	745
 kadapa	145	788
@@ -375,7 +385,9 @@ leichhardt	-339	1512
 leopoldshohe	520	87
 lercara friddi	377	136
 lesznowola	521	209
-lewisville	330	-970
+lewisville	330	-970	-24	-20
+lewisville	361	-804	-20	-16
+lewisville	461	-648	-16	-12
 lieu thanh	365	1160
 limbazi	575	247
 liu-sha-chen	233	1162
@@ -385,7 +397,8 @@ loevgaerdet	578	120
 lohr am main	500	96
 lomita	338	-1183
 los-anjelesi	341	-1182
-lázaro cárdenas	305	-1159
+lázaro cárdenas	305	-1159	-32	-28
+lázaro cárdenas	284	-1056	-24	-24
 lérida	49	-749
 líšeň	492	167
 mabutu	-260	326
@@ -461,7 +474,8 @@ nhã nam	214	1061
 nigrán	421	-88
 norland	259	-802
 north providence	419	-715
-nova uniao	-109	-626
+nova uniao	-109	-626	-16	-16
+nova uniao	-197	-436	-12	-12
 nova venécia	-187	-404
 novonikolayevsk	550	829
 novoselë	406	195
@@ -501,7 +515,8 @@ perushtitsa	420	246
 peŝto	475	191
 phumi kouk kong	117	1056
 piazza armerina	374	144
-picnic point	479	-1223
+picnic point	479	-1223	-32	-28
+picnic point	-340	1510	44	40
 pikku-huopalahti	602	249
 pintadas	-118	-399
 piro	253	844
@@ -509,7 +524,8 @@ plaque	119	-156
 plattsburgh	447	-735
 playarrica	41	-754
 pochampalli	173	788
-podgornoye	517	391
+podgornoye	517	391	12	12
+podgornoye	578	827	28	28
 polevskoy	564	602
 pont-évêque	455	49
 ponte serrada	-269	-520
@@ -524,7 +540,8 @@ pratapgarh	240	748
 prior velho	388	-91
 pudsey	538	-17
 puerto morazán	129	-872
-puno	-158	-700
+puno	-158	-700	-20	-20
+puno	185	739	22	22
 purna	192	770
 pyhäjärvi	671	272
 pécs	461	182
@@ -562,7 +579,8 @@ rákospalota	476	191
 rîşcani	479	276
 sabzevar	362	577
 sacueni	474	221
-saint-hubert	455	-734
+saint-hubert	455	-734	-20	-16
+saint-hubert	500	54	4	8
 saint-saulve	504	36
 sakib	323	358
 samah	183	1095
@@ -574,7 +592,8 @@ san joaquín coapango	195	-988
 san jose del valle	208	-1052
 san luis de la paz	213	-1005
 san michele salentino	406	176
-sandy hill	454	-757
+sandy hill	454	-757	-20	-16
+sandy hill	182	-630	-16	-16
 sang-zao	285	1179
 sannieshof	-265	258
 sant'agata de'goti	411	145
@@ -584,7 +603,8 @@ santiago de leon de caracas	105	-669
 santijago de keretaro	206	-1004
 sao benedito do sul	-88	-359
 sao felix do coribe	-134	-442
-sao pedro do sul	-296	-542
+sao pedro do sul	-296	-542	-12	-12
+sao pedro do sul	408	-81	0	4
 sao sepe	-302	-536
 saratov	515	460
 sarpang	269	903
@@ -616,7 +636,9 @@ sinchu balla	136	-150
 sirmione	455	106
 skadovsk	461	329
 sofiýa	427	233
-soma	392	276
+soma	392	276	12	12
+soma	378	1409	36	36
+soma	134	-155	0	0
 songwŏn	404	1259
 sotteville-lès-rouen	494	11
 spalt	492	109

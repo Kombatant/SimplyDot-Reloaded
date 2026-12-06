@@ -69,7 +69,8 @@ ban phaeo	136	1001
 ban samae dam	136	1004
 bannalec	479	-37
 banu	330	706
-bari	411	169
+bari	411	169	4	8
+bari	266	776	22	22
 bariz	489	23
 barsinghausen	523	94
 bassar	93	8
@@ -95,7 +96,8 @@ botevgrad	429	238
 botupora	-134	-425
 bouillon	498	51
 boukoumbé	102	11
-bradford	538	-18
+bradford	538	-18	0	4
+bradford	441	-796	-20	-16
 brejão	-90	-366
 briceni	484	277
 briuselis	509	43
@@ -133,7 +135,8 @@ chkhanvon	352	1287
 chu-hai-chhi	223	1136
 chuanwang	351	1062
 ch’ü-chiang	248	1136
-ciudad bolívar	81	-635
+ciudad bolívar	81	-635	-16	-16
+ciudad bolívar	59	-760	-20	-20
 ciudad mendoza	188	-972
 cobeña	406	-35
 cockermouth	547	-34
@@ -206,7 +209,8 @@ fallon	395	-1188
 fasham	359	515
 ferdows	340	582
 fergus falls	463	-961
-filadélfia	-107	-401
+filadélfia	-107	-401	-12	-12
+filadélfia	400	-752	-20	-16
 finiksos	334	-1121
 fishers	400	-860
 fort dix	400	-746
@@ -231,7 +235,8 @@ greenfields	-325	1158
 grogol	-76	1108
 grossheubach	497	92
 gruiu	447	262
-guajará	-75	-726
+guajará	-75	-726	-20	-20
+guajará	-30	-577	-16	-16
 guatapé	62	-752
 guilin shi	253	1103
 gus'-khrustal'nyy	556	407
@@ -251,12 +256,18 @@ hede	338	1203
 heleb	362	372
 hellin	385	-17
 helotes	296	-987
-henderson	360	-1150
+henderson	360	-1150	-32	-28
+henderson	378	-876	-24	-20
+henderson	-369	1746	52	48
+henderson	363	-784	-20	-16
+henderson	-363	-617	-12	-12
 heojjeo si	352	1155
 hermosillo	291	-1110
 herttoniemenranta	602	250
 hillandale	390	-770
-hillside	407	-738
+hillside	407	-738	-20	-16
+hillside	-377	1447	44	40
+hillside	419	-879	-24	-20
 hing wah estate (i & ii)	223	1142
 hino	357	1394
 hnidyn	503	307
@@ -296,7 +307,8 @@ jagdalpur	191	820
 jahanian	300	718
 jakiri	61	106
 jaljulya	322	350
-jalālābād	344	705
+jalālābād	344	705	18	18
+jalālābād	306	743	22	22
 jamaica	407	-738
 jamkhed	187	753
 janiopolis	-241	-528
@@ -311,7 +323,8 @@ joselandia	-50	-447
 joyabaj	150	-908
 jozsefvaros	475	191
 juniata park	400	-751
-juárez	176	-932
+juárez	176	-932	-24	-24
+juárez	317	-1065	-28	-24
 jynjw	411	1211
 jìnjiāng	248	1186
 ka-heng-chhī	308	1208
@@ -369,7 +382,8 @@ lecherias	102	-647
 lennox	339	-1184
 leopoldsburg	511	52
 les roquetes	414	22
-levittown	402	-748
+levittown	402	-748	-20	-16
+levittown	184	-662	-16	-16
 lidu	297	1073
 lincolnton	355	-813
 lioma	-120	-770
@@ -393,7 +407,8 @@ lwwsaka	-154	283
 lyublino	557	378
 maddela	163	1217
 madurajus	99	781
-magdalena	209	-1040
+magdalena	209	-1040	-24	-24
+magdalena	-351	-575	-12	-12
 magor	516	-28
 mahaban	274	777
 maholi	277	805
@@ -428,12 +443,14 @@ mogotio	0	360
 monroviya	63	-108
 monte san giusto	432	136
 morwell	-382	1464
-moscow	558	376
+moscow	558	376	12	12
+moscow	467	-1170	-32	-28
 moscó	558	376
 moskalenki	549	719
 mount dennis	437	-795
 mount martha	-383	1450
-mountain home	431	-1157
+mountain home	431	-1157	-28	-24
+mountain home	363	-924	-24	-20
 moḩammad yār	370	455
 mo‘ezzābād-e jāberī	295	534
 mudong	296	1068
@@ -527,7 +544,8 @@ pāthri	193	764
 pūkkōd	106	760
 qiryat bialik	328	351
 qo‘rg‘ontepa	407	728
-rampura	303	752
+rampura	303	752	22	22
+rampura	257	893	24	24
 rasunda	594	180
 rat burana	137	1005
 remedios de escalada de san martín	-347	-584
@@ -575,7 +593,9 @@ san pedro garza garcia	257	-1004
 san rafael del sur	118	-864
 sanao	154	442
 santa cruz de monte castelo	-230	-533
-santa lucía	279	-155
+santa lucía	279	-155	0	4
+santa lucía	-315	-685	-12	-12
+santa lucía	103	-750	-20	-20
 santa rosa del sara	-171	-636
 santo antonio do sudoeste	-261	-537
 santokhgarh	314	763
@@ -598,7 +618,9 @@ shangri-la	278	997
 shchemylivka	491	334
 sheremet'yevskiy	560	375
 shipston on stour	521	-16
-shirley	524	-18
+shirley	524	-18	0	4
+shirley	408	-729	-20	-16
+shirley	-435	1727	52	48
 shojihigashi	347	1356
 si maha phot	140	1015
 sidi khaled	344	50

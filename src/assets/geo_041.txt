@@ -14,7 +14,8 @@ al karāmah	320	356
 al khābūrah	240	571
 al kiremit al ‘arakiyyīn	143	329
 ala moana	213	-1578
-albertville	343	-862
+albertville	343	-862	-24	-20
+albertville	457	64	4	8
 alcantaras	-36	-405
 aljer	367	31
 allard	534	-1135
@@ -22,7 +23,8 @@ allawah	-340	1511
 amapa	20	-508
 andro	247	940
 andzhiyevskiy	442	431
-angora	399	-752
+angora	399	-752	-20	-16
+angora	399	329	12	12
 angra do heroismo	387	-272
 aniche	503	33
 anié	78	12
@@ -54,7 +56,8 @@ barlinek	530	152
 barquisimetum	101	-694
 barrio de peral	376	-10
 barun	241	906
-batna	356	62
+batna	356	62	4	4
+batna	256	851	22	22
 baua kalan	238	864
 bawshar	236	584
 bedwas	516	-32
@@ -87,7 +90,8 @@ boz-beshik	424	780
 brasileia	-110	-687
 braza	-43	153
 brocklehurst	507	-1204
-brookings	443	-968
+brookings	443	-968	-24	-20
+brookings	421	-1243	-32	-28
 bruchhausen-vilsen	528	90
 brvenica	420	210
 brzylyh	-158	-479
@@ -112,7 +116,8 @@ carmo do rio claro	-210	-461
 casale monferrato	451	85
 caslav	499	154
 castlegar	493	-1177
-catete	-229	-432
+catete	-229	-432	-12	-12
+catete	-91	137	4	4
 cavnic	476	238
 cekerek	401	355
 chahar dangeh	356	513
@@ -177,7 +182,8 @@ francisville	391	-847
 frecheirinha	-38	-408
 freren	525	75
 fundy albert	458	-647
-fundão	-199	-404
+fundão	-199	-404	-12	-12
+fundão	401	-75	0	4
 fót	476	192
 galena park	297	-952
 gamhāria	228	861
@@ -201,7 +207,8 @@ gürsu	402	292
 gālīkesh	373	554
 găeşti	447	253
 gōtsuchō	350	1322
-hajderabad	174	785
+hajderabad	174	785	22	22
+hajderabad	254	684	20	20
 hajeb el aïoun	354	95
 hajfongo	209	1067
 hall in tirol	473	115
@@ -213,7 +220,8 @@ haysyn	488	294
 hebburn	550	-15
 hegeng	291	1059
 hejiang	288	1058
-heliopolis	365	74
+heliopolis	365	74	4	4
+heliopolis	-107	-383	-12	-12
 henley beach	-349	1385
 hillarys	-318	1157
 hingham	422	-709
@@ -297,7 +305,12 @@ l'etang-sale	-212	554
 la granja	104	1230
 la grita	81	-720
 la mira	180	-1023
-la union	45	-761
+la union	45	-761	-20	-20
+la union	133	-878	-24	-24
+la union	-403	-731	-12	-16
+la union	-349	-585	-12	-12
+la union	376	-9	4	8
+la union	67	1261	32	32
 lagoa seca	-72	-359
 lahad datu	50	1183
 lake los angeles	346	-1178
@@ -308,7 +321,8 @@ le puy-sainte-réparade	437	54
 le taillan-médoc	449	-7
 leningeuladeu	599	303
 lenningen	486	95
-leominster	425	-718
+leominster	425	-718	-20	-16
+leominster	522	-27	0	4
 leonforte	376	144
 leposaviq	431	208
 leppaevaara	602	248
@@ -317,7 +331,9 @@ liborina	67	-758
 liutang	299	1083
 liège	506	56
 lonate pozzolo	456	88
-louisville	383	-858
+louisville	383	-858	-20	-16
+louisville	400	-1051	-28	-24
+louisville	331	-891	-24	-20
 lower prince’s quarter	180	-630
 lu an	362	1131
 ludijana	309	759
@@ -359,7 +375,8 @@ mmbyy	191	729
 mo er ben	-378	1450
 mohali	307	767
 monreal	455	-736
-morley	537	-16
+morley	537	-16	0	4
+morley	-319	1159	32	32
 morris heights	408	-739
 mosta	359	144
 mota del cuervo	395	-29
@@ -417,7 +434,9 @@ nunspeet	524	58
 nyírbátor	478	221
 nümbrecht	509	75
 o-zanuki	362	1395
-oak grove	454	-1226
+oak grove	454	-1226	-32	-28
+oak grove	340	-811	-20	-16
+oak grove	453	-933	-24	-20
 oak hill	389	-774
 obra	244	830
 odlabari	268	886
@@ -432,9 +451,11 @@ ongallur-i	108	762
 osório	-299	-503
 ou krasar	106	1043
 oudewater	520	49
-ozersk	558	607
+ozersk	558	607	20	20
+ozersk	544	220	8	8
 palmetto bay	256	-803
-palo alto	374	-1221
+palo alto	374	-1221	-32	-28
+palo alto	219	-1020	-24	-24
 pambujan	126	1249
 pamuru	151	794
 parakād	105	762
@@ -497,7 +518,8 @@ rivesaltes	428	29
 riyāḑ al khabrā’	261	436
 rochefort	459	-10
 rockwood	359	-847
-roselle	420	-881
+roselle	420	-881	-24	-20
+roselle	407	-743	-20	-16
 ross-bétio	163	-161
 rostov don	472	397
 rosário oeste	-148	-564
@@ -515,7 +537,12 @@ saint-jean-de-braye	479	20
 saint-just-saint-rambert	455	42
 sakaki	365	1382
 sake	-16	290
-salem	117	782
+salem	117	782	22	22
+salem	449	-1230	-32	-28
+salem	425	-709	-20	-16
+salem	426	-881	-24	-20
+salem	478	93	4	8
+salem	401	-1117	-28	-24
 salkhad	325	367
 salvador do mundo	155	738
 san bartolo del llano	196	-997
@@ -554,7 +581,8 @@ shangchong	263	1087
 shangi	-24	290
 shanling	297	1086
 shaosing	300	1206
-shatsk	540	417
+shatsk	540	417	12	12
+shatsk	515	239	8	12
 sheopur	257	767
 shāhjānpur	279	799
 shāntipur	232	884
@@ -574,7 +602,8 @@ songnan	314	1215
 starominskaya	465	391
 steilacoom	472	-1226
 stickney	418	-878
-stirling	561	-39
+stirling	561	-39	0	4
+stirling	-319	1158	32	32
 subotica	461	197
 sukhuj	312	1214
 sung-chiang-hsien	310	1212
@@ -582,7 +611,8 @@ surgères	461	-8
 suruc	370	384
 szeghalom	470	212
 szucsou	313	1206
-são tomé	3	67
+são tomé	3	67	0	0
+são tomé	-60	-361	-12	-12
 sèvres	488	22
 sūrappattu	131	802
 tacambaro de codallos	192	-1015
@@ -603,7 +633,8 @@ tecate	326	-1166
 teherana	357	514
 teixeiras	-207	-429
 teluk dalam	6	978
-terrace heights	407	-738
+terrace heights	407	-738	-20	-16
+terrace heights	466	-1204	-32	-28
 terrebonne	457	-736
 texas city	294	-949
 thalheim	507	128
@@ -661,7 +692,8 @@ wakasugi	336	1305
 waki	342	1322
 wallisellen / wallisellen-ost	474	86
 wauwatosa	430	-880
-we	-209	1673
+we	-209	1673	44	44
+we	165	1076	28	28
 west ridge	420	-877
 wilnsdorf	508	81
 wisch	519	64
@@ -685,7 +717,8 @@ zainsk	553	521
 zarkesh	364	595
 zaṟah sharan	331	688
 zlotoryja	511	159
-znamenskoye	571	738
+znamenskoye	571	738	24	24
+znamenskoye	437	451	12	12
 zofío	404	-37
 zürich (kreis 3) / alt-wiedikon	474	85
 ābbar	369	490

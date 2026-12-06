@@ -46,7 +46,8 @@ ballenstedt	517	112
 bandar nabawan	50	1164
 bang bon nuea	137	1004
 banguie i	59	-42
-banjar	-72	1074
+banjar	-72	1074	28	28
+banjar	-82	1150	32	32
 banshō	360	1393
 bao loc	115	1078
 bao shan	314	1215
@@ -235,7 +236,8 @@ gwangju kong-hek-chhi	352	1269
 gyeongsan-si	358	1287
 gynyng	354	1166
 gämi	379	585
-haddington	400	-752
+haddington	400	-752	-20	-16
+haddington	560	-28	0	4
 haimabaraga	536	100
 haimen	232	1166
 hajduhadhaz	477	217
@@ -259,7 +261,8 @@ huetor vega	371	-36
 hulikal	113	768
 huliyar	136	765
 hung hom estate	223	1142
-huntsville	347	-866
+huntsville	347	-866	-24	-20
+huntsville	453	-792	-20	-16
 hutchins	326	-967
 hwayby	340	1168
 hydr abad dkn	174	785
@@ -275,17 +278,23 @@ ionia	430	-851
 irapuru	-216	-513
 itagibá	-143	-398
 i̇zkent	385	271
-jaen	378	-38
+jaen	378	-38	4	8
+jaen	-57	-788	-20	-20
+jaen	153	1209	32	32
 jagnair	269	776
 jaitāran	262	739
 jalilabad	392	485
-jamestown	421	-792
+jamestown	421	-792	-20	-16
+jamestown	469	-987	-24	-20
+jamestown	-159	-57	0	0
 jancjou	324	1194
 jang-tiang	219	1120
 jangaon	177	792
 janja	447	192
 jertih	57	1025
-jesus maria	-121	-770
+jesus maria	-121	-770	-20	-20
+jesus maria	220	-1023	-24	-24
+jesus maria	-310	-641	-12	-12
 jilādiguda	173	785
 jing’an	312	1214
 jitauna	-140	-399
@@ -315,7 +324,8 @@ kibiti	-77	389
 kideksha	564	405
 kirchberg in tirol	474	123
 kirk sandall	536	-11
-kirkwood	386	-904
+kirkwood	386	-904	-24	-20
+kirkwood	-334	254	8	8
 kishangarh	266	749
 klarenthal	501	82
 kokpekty	488	824
@@ -345,13 +355,16 @@ le hocq	492	-21
 lengshuijiang	277	1114
 librazhd-qender	412	203
 lichfield	527	-18
-linden	60	-583
+linden	60	-583	-16	-16
+linden	406	-742	-20	-16
+linden	524	97	4	8
 linden-mitte	524	97
 llíria	396	-6
 loches	471	10
 lollar	506	87
 longpont-sur-orge	486	23
-lontra	-159	-443
+lontra	-159	-443	-12	-12
+lontra	515	-1	0	4
 lorraine	457	-738
 lujan	-346	-591
 lupon	69	1260
@@ -359,7 +372,8 @@ lüdenscheid	512	76
 madaoua	141	60
 madinah	245	396
 magureni	451	257
-mahmudabad	273	811
+mahmudabad	273	811	22	22
+mahmudabad	366	523	14	14
 makiv	488	267
 mamanguape	-68	-351
 manakara	-221	480
@@ -478,7 +492,8 @@ port area	146	1210
 porto alegrė	-300	-512
 porto ferreira	-219	-475
 porto viro	450	122
-prado	-173	-392
+prado	-173	-392	-12	-12
+prado	38	-749	-20	-20
 praga południe	522	211
 prazeres	387	-92
 pu yang jie dao	295	1199
@@ -515,7 +530,8 @@ saddat al hindīyah	327	443
 saint augustine shores	298	-813
 saint-antoine	434	54
 saint-honoré	485	-711
-sainte-rose	163	-617
+sainte-rose	163	-617	-16	-16
+sainte-rose	-211	558	16	16
 salina cruz	162	-952
 salqīn	361	365
 san adrián	423	-19
@@ -529,7 +545,10 @@ san-tchou	234	1167
 sangpaollo	-235	-466
 sanheba	331	1057
 sant cristòfol de les fonts	422	25
-santa elena	-22	-809
+santa elena	-22	-809	-20	-20
+santa elena	-309	-598	-12	-12
+santa elena	142	1224	32	32
+santa elena	172	-891	-24	-24
 santyoku	374	1292
 sao miguel do tocantins	-56	-476
 sarila	258	797
@@ -569,7 +588,8 @@ spassk-dal'niy	446	1328
 sprockhövel	513	72
 stanthorpe	-287	1519
 staromyshastovskaya	453	391
-staunton	381	-791
+staunton	381	-791	-20	-16
+staunton	390	-898	-24	-20
 strathalbyn	-353	1389
 sudak	448	350
 suixi	339	1168
@@ -614,7 +634,8 @@ tlapacoyan	200	-972
 tng-soa-chhi	282	1130
 tonbridge	512	3
 tor lupara	420	126
-toro	46	-761
+toro	46	-761	-20	-20
+toro	415	-54	4	8
 tottori-shi	355	1342
 toumanguie	53	-33
 tshung-khin	296	1066

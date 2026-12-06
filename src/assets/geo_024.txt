@@ -3,7 +3,8 @@ a wa	230	726
 abobo	54	-40
 abrīsham	326	516
 abu kabir	307	317
-adelaide	-349	1386
+adelaide	-349	1386	42	38
+adelaide	-327	263	8	8
 agbossou	69	-41
 agriá	393	230
 aguada	184	-672
@@ -14,7 +15,8 @@ akhmim	266	317
 aksehir	384	314
 al ahmadi	291	481
 al ghayzah	162	522
-al maḩmūdīyah	331	444
+al maḩmūdīyah	331	444	12	12
+al maḩmūdīyah	312	305	8	12
 albany creek	-274	1530
 alto salaverry	-82	-790
 ambivali t. tungartan	189	732
@@ -37,7 +39,8 @@ arzew	359	-3
 ash shafa	211	403
 ashmūn	303	310
 assai	-234	-508
-athlone	-340	185
+athlone	-340	185	8	8
+athlone	534	-79	0	4
 atotonilco de tula	200	-992
 aulnay-sous-bois	489	25
 avenal	360	-1201
@@ -72,11 +75,15 @@ başverimli	372	425
 bedarieux	436	32
 behren-les-forbach	492	69
 beicang	392	1171
-bel air	146	1210
+bel air	146	1210	32	32
+bel air	395	-763	-20	-16
+bel air	341	-1184	-32	-28
 bella union	-303	-576
 belohrod	448	205
 benipur	261	861
-berea	414	-819
+berea	414	-819	-20	-16
+berea	-299	310	8	8
+berea	362	372	12	12
 bereza	535	501
 bhiloda	238	732
 bhoom	185	757
@@ -93,7 +100,8 @@ boqueirao do leao	-293	-524
 borgaro torinese	452	77
 bou chemma	339	101
 bouenos aires	-346	-584
-bremen	531	88
+bremen	531	88	4	8
+bremen	337	-851	-20	-16
 brixton hill	515	-1
 brussel·les	509	43
 bujaru	-15	-480
@@ -208,7 +216,8 @@ fosan	230	1131
 fosanas	230	1131
 frei miguelinho	-79	-359
 frýdlant nad ostravicí	496	184
-fullerton	339	-1179
+fullerton	339	-1179	-32	-28
+fullerton	406	-755	-20	-16
 fylí	381	237
 gadhra	227	862
 ghazy	287	774
@@ -218,10 +227,12 @@ goianésia	-153	-491
 gojōnome	399	1401
 goose creek	330	-800
 gouré	140	103
-greenfield park	455	-735
+greenfield park	455	-735	-20	-16
+greenfield park	-339	1509	44	40
 gresik	-72	1127
 groby	527	-12
-grove	516	-14
+grove	516	-14	0	4
+grove	366	-948	-24	-20
 guangpu	293	1061
 guanzate	457	90
 guaratingueta	-228	-452
@@ -368,7 +379,8 @@ lékoni	-16	143
 lüderitz	-266	152
 maceió	-97	-357
 macejo	-97	-357
-madrid	404	-37
+madrid	404	-37	4	8
+madrid	47	-743	-20	-20
 madridas	404	-37
 madrîd	404	-37
 magarlor	207	819
@@ -435,7 +447,8 @@ narellan vale	-340	1507
 narharpur	204	816
 naruto	356	1404
 naters	463	80
-nazare	-130	-390
+nazare	-130	-390	-12	-12
+nazare	396	-91	0	4
 neede	521	66
 new gloucester	440	-703
 new lynn	-369	1747
@@ -469,15 +482,18 @@ ora-dong	335	1265
 oriximiná	-18	-559
 oshawa	439	-788
 ourinhos	-230	-499
-ourém	-16	-471
+ourém	-16	-471	-12	-12
+ourém	396	-86	0	4
 oxon hill-glassmanor	388	-770
 oyrat	419	599
 ozd	482	203
 oğuzeli	370	375
-pacific	385	-907
+pacific	385	-907	-24	-20
+pacific	473	-1223	-32	-28
 panachikkad	95	765
 pankovka	585	312
-paola	394	160
+paola	394	160	4	8
+paola	386	-949	-24	-20
 parakou	93	26
 pariižu	489	23
 parijs	489	23
@@ -530,7 +546,8 @@ rennes	481	-17
 ribeira do amparo	-110	-384
 riedenberg	487	92
 rikuzen-takata	390	1417
-rio claro	-224	-476
+rio claro	-224	-476	-12	-12
+rio claro	103	-612	-16	-16
 rittman	410	-818
 robertsonpet	130	783
 roebel	534	126
@@ -547,7 +564,8 @@ samboang-ga	69	1221
 samobor	458	157
 san andrés ahuashuatepec	194	-981
 san miguel de salinas	380	-8
-san paolo	411	168
+san paolo	411	168	4	8
+san paolo	-235	-466	-12	-12
 san ġwann	359	145
 sancraiu de mures	466	245
 sandersdorf	516	123
@@ -611,7 +629,8 @@ sudnā	241	841
 sulaymaniyah	356	454
 sundance	509	-1140
 suyuan	337	1055
-suzu	374	1373
+suzu	374	1373	36	36
+suzu	313	1206	32	32
 svetogorsk	611	289
 syen-yang si	343	1087
 söhlde	522	102
@@ -720,7 +739,8 @@ zürich (kreis 7) / witikon	474	86
 çüngüş	382	393
 éguilles	436	54
 čelarevo	453	195
-đại đồng	159	1080
+đại đồng	159	1080	28	28
+đại đồng	401	1133	32	32
 łondra	515	-1
 ŝimkento	423	696
 ŝiĝjaĝŭango	380	1145

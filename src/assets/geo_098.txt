@@ -59,7 +59,9 @@ barsilona	414	22
 bayt al ‘awābī	233	575
 bayt ḩānūn	315	345
 bei luo ao li cang te	-199	-439
-belfast	546	-59
+belfast	546	-59	0	4
+belfast	-257	300	8	8
+belfast	444	-690	-20	-16
 benissa	387	0
 berhida	471	181
 beruta	339	355
@@ -131,7 +133,9 @@ chuaj-an	336	1190
 chueenju shehiri	249	1186
 ciudad ojeda	102	-713
 cocal dos alves	-36	-414
-commerce	340	-1182
+commerce	340	-1182	-32	-28
+commerce	332	-959	-24	-20
+commerce	342	-835	-20	-16
 concepción del bermejo	-266	-609
 cong-ngie	277	1069
 congonhal	-222	-460
@@ -145,7 +149,10 @@ dabrowa gornicza	503	192
 dafengdong	267	1078
 dagu	401	1133
 dairen	389	1216
-dallas	328	-968
+dallas	328	-968	-24	-20
+dallas	449	-1233	-32	-28
+dallas	339	-848	-20	-16
+dallas	-377	1449	44	40
 darüsselam	-68	393
 datas	-184	-437
 dau'ala	40	97
@@ -210,10 +217,12 @@ glen carbon	387	-900
 goianesia do para	-38	-491
 goias	-159	-501
 gokavaram	173	818
-gonzales	302	-909
+gonzales	302	-909	-24	-20
+gonzales	365	-1214	-32	-28
 goryachiy klyuch	446	391
 goudomp	126	-159
-graneros	-341	-707
+graneros	-341	-707	-12	-16
+graneros	-276	-654	-12	-12
 graytown	327	-1172
 greenbank	-277	1530
 grevenmacher	497	64
@@ -284,7 +293,8 @@ karivali	193	730
 karjan	220	731
 karnapara	238	903
 kasinagar	189	839
-kati	127	-81
+kati	127	-81	0	0
+kati	180	759	22	22
 katra	330	749
 kattrivedu	131	802
 kayabağlar	380	417
@@ -296,7 +306,9 @@ khombole	148	-167
 khān neshīn	305	638
 kichmengskiy gorodok	600	458
 kigonsera	-108	350
-kita	358	1397
+kita	358	1397	36	36
+kita	130	-95	0	0
+kita	-2	-785	-20	-20
 kleinschwabhausen	484	114
 kobanya	475	191
 kobuleti	418	418
@@ -356,7 +368,8 @@ maracineni	452	268
 marataizes	-210	-408
 marcoussis	486	22
 mario campos	-201	-442
-markham	439	-793
+markham	439	-793	-20	-16
+markham	416	-877	-24	-20
 matipó	-203	-423
 matsumae	414	1401
 mayor buratovich	-393	-626
@@ -433,7 +446,8 @@ nūkābād	285	608
 obligado	-271	-556
 ocotito	172	-995
 olho d'agua	-72	-378
-oliveira	-207	-448
+oliveira	-207	-448	-12	-12
+oliveira	415	-85	0	4
 olsztyn	538	205
 oluta	179	-949
 omamacho-omama	364	1393
@@ -454,7 +468,8 @@ palwal	281	773
 pandhana	217	762
 panshi	429	1261
 paranavai	-231	-525
-park ridge	420	-878
+park ridge	420	-878	-24	-20
+park ridge	410	-740	-20	-16
 parnarama	-57	-431
 pattukkottai	104	793
 paulsstadt	536	114
@@ -474,7 +489,8 @@ pir bazar	373	495
 piraciliya	-158	-479
 pirae	-175	-1496
 piçarra	-64	-489
-plainview	408	-735
+plainview	408	-735	-20	-16
+plainview	342	-1017	-24	-20
 plesetsk	627	403
 pocoes	-145	-404
 podhum	437	170
@@ -517,10 +533,12 @@ ribeirão pires	-237	-464
 rittō	350	1360
 roches noire	-201	577
 rohrmoos	483	114
-roshchino	603	296
+roshchino	603	296	12	12
+roshchino	553	613	20	20
 rotselaar	510	47
 rukban	333	387
-ruma	450	198
+ruma	450	198	4	8
+ruma	129	72	4	4
 rwsٹww-na-ڈwnw	472	397
 río bravo	144	-913
 rājāpur	254	811
@@ -533,7 +551,8 @@ saint-jean-d'angély	459	-5
 saint-remy-les-chevreuse	487	21
 salfīt	321	352
 salvaterra de magos	390	-88
-san agustin	205	-1035
+san agustin	205	-1035	-24	-24
+san agustin	19	-763	-20	-20
 san andrés de giles	-344	-594
 san andrés del rabanedo	426	-56
 san casciano in val di pesa	437	112
@@ -603,7 +622,8 @@ south clearbrook	490	-1223
 south gastonia	352	-812
 south haven	415	-871
 southbury	415	-732
-strasburg	390	-784
+strasburg	390	-784	-20	-16
+strasburg	535	137	4	8
 strömstad	589	112
 subulia	209	842
 sudna	241	841
@@ -615,7 +635,8 @@ sutsjou	313	1206
 suwon-si	373	1270
 suwoni	373	1270
 svalyava	485	230
-sydenham	-377	1448
+sydenham	-377	1448	44	40
+sydenham	-435	1726	52	48
 são gabriel do oeste	-194	-546
 são miguel de taipu	-72	-352
 são vicente de minas	-217	-444
@@ -644,7 +665,9 @@ tomika	355	1370
 tongchuanshi	351	1091
 topolovgrad	421	263
 torata	-171	-708
-torquay	505	-35
+torquay	505	-35	0	4
+torquay	-383	1443	44	40
+torquay	-253	1529	40	40
 tricase	399	184
 trukhil'jo	-81	-790
 três passos	-275	-539
@@ -670,7 +693,8 @@ vasind	194	733
 velike lašče	458	146
 verkhnodniprovsk	487	343
 ves’yegonsk	587	373
-vienna	482	164
+vienna	482	164	4	8
+vienna	389	-773	-20	-16
 vijajaŭada	165	806
 vil' sibirkar	550	829
 vilappil	85	770

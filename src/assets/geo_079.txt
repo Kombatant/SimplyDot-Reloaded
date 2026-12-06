@@ -19,7 +19,9 @@ al khawaneej 1	252	555
 al manaqil	142	330
 al ‘alamayn	308	290
 al-hamdaniya	363	434
-alamo	209	-977
+alamo	209	-977	-24	-24
+alamo	262	-981	-24	-20
+alamo	379	-1220	-32	-28
 aldridge	526	-19
 alesandria degito	312	299
 allemansdrif	-251	289
@@ -87,7 +89,8 @@ bingham	529	-10
 binji	132	49
 bisbee	314	-1099
 biscarrosse	444	-12
-bochum	515	72
+bochum	515	72	4	8
+bochum	-233	291	8	8
 boevinghausen	515	73
 bohmenkirch	487	99
 bojnurd	375	573
@@ -104,10 +107,15 @@ bruksel	509	43
 brzozów	497	220
 bu`eina	328	354
 budapeseuteu	475	190
-buenavista	196	-992
+buenavista	196	-992	-24	-24
+buenavista	90	1254	32	32
+buenavista	404	-37	4	8
+buenavista	90	-760	-20	-20
 bundaberg	-249	1523
-burton	430	-836
-burwood	-339	1511
+burton	430	-836	-20	-16
+burton	-347	1386	42	38
+burwood	-339	1511	44	40
+burwood	-435	1727	52	48
 butiá	-301	-520
 buxwaha	243	793
 buyenosa a'iresa	-346	-584
@@ -118,7 +126,8 @@ cabeceira grande	-160	-471
 cabeceiras	-158	-469
 calinesti	448	250
 camp diable	-205	576
-canning	223	887
+canning	223	887	22	22
+canning	-349	-585	-12	-12
 canubing no 2	134	1211
 capanne-prato-cinquale	440	102
 carapebus	-222	-417
@@ -181,7 +190,8 @@ dimawso	195	972
 diourbel	146	-162
 djidja	73	19
 doese	539	87
-doha	253	515
+doha	253	515	12	12
+doha	277	769	22	22
 dong’an	318	1091
 dothan	312	-854
 dube	251	553
@@ -195,14 +205,17 @@ eklahra	222	787
 el crucero	120	-863
 el malah	354	-11
 el mgarsa	338	110
-epe	66	40
+epe	66	40	4	4
+epe	523	60	4	8
 ereğli	375	340
 ergoldsbach	487	122
-estancia	-113	-374
+estancia	-113	-374	-12	-12
+estancia	115	1232	32	32
 ettlingen	489	84
 etāwa	242	782
 faches-thumesnil	506	31
-fair oaks	386	-1213
+fair oaks	386	-1213	-32	-28
+fair oaks	339	-845	-20	-16
 fairdale	381	-858
 falun	606	156
 fischeln	513	66
@@ -284,7 +297,8 @@ istaravshan	399	690
 itabira	-196	-432
 itabuna	-148	-393
 jafarabad	287	773
-jalalabad	344	705
+jalalabad	344	705	18	18
+jalalabad	306	743	22	22
 jalladiampet	129	802
 japoata	-103	-368
 jardim botânico	-159	-478
@@ -298,7 +312,8 @@ jerseyville	391	-903
 jiangzhuang	365	1198
 jiasi	291	1064
 jokhanezburg	-262	280
-jordan	223	1142
+jordan	223	1142	32	32
+jordan	447	-936	-24	-20
 jyangmn	226	1131
 k'ola diba	124	373
 kadaň	504	133
@@ -359,7 +374,8 @@ la verpilliere	456	51
 la voulte-sur-rhone	448	48
 labasa	-164	1794
 lafleche	455	-735
-lake shore	391	-765
+lake shore	391	-765	-20	-16
+lake shore	457	-1227	-32	-28
 laknaú	268	809
 layang layang	18	1035
 lazy	504	194
@@ -418,7 +434,10 @@ mianyang shi	315	1047
 mifune	327	1308
 minatomirai	355	1396
 mineiros	-176	-526
-miranda	32	-762
+miranda	32	-762	-20	-20
+miranda	102	-684	-16	-16
+miranda	-340	1511	44	40
+miranda	103	1229	32	32
 mishkino	553	639
 mississippi mills	452	-762
 mlowo	-90	330
@@ -457,7 +476,8 @@ ngouri	85	160
 niscemi	371	144
 nizampur	211	743
 north richland hills	328	-972
-northport	332	-876
+northport	332	-876	-24	-20
+northport	409	-733	-20	-16
 novoaleksandrovsk	455	412
 novy bydzov	502	155
 nowy dwor mazowiecki	524	207
@@ -545,7 +565,8 @@ ramacca	374	147
 ras el oued	359	50
 rasshevatskaya	456	410
 raybag	165	748
-redhill	512	-2
+redhill	512	-2	0	4
+redhill	-263	308	8	8
 renningen	488	89
 restrepo	43	-736
 rezekne	565	273
@@ -610,7 +631,8 @@ soeul	376	1270
 soka	358	1398
 solt	468	190
 south hadley	423	-726
-south pasadena	341	-1182
+south pasadena	341	-1182	-32	-28
+south pasadena	278	-827	-20	-16
 spreydon	-436	1726
 sunchales	-309	-616
 sunākhala	202	853
@@ -631,13 +653,15 @@ tai-ciu	325	1199
 tak bai	63	1021
 tamala	525	433
 taman oug	31	1017
-tanda	265	827
+tanda	265	827	22	22
+tanda	78	-32	0	0
 tangerango	-62	1066
 tanjung pinang	9	1045
 tanumah	271	441
 tarnobrzeg	506	217
 tecomán	189	-1039
-tecumseh	423	-829
+tecumseh	423	-829	-20	-16
+tecumseh	353	-969	-24	-20
 tejupilco de hidalgo	189	-1002
 tempio pausania	409	91
 tennodai	359	1400

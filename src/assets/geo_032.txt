@@ -20,7 +20,8 @@ alakak	477	875
 alangayam	126	788
 alaplı	412	314
 albion park	-346	1508
-alcantara	387	-92
+alcantara	387	-92	0	4
+alcantara	-24	-444	-12	-12
 allapuram	129	791
 alnwick	554	-17
 altona-altstadt	536	99
@@ -32,7 +33,8 @@ ammāpettai	108	793
 amqui	485	-674
 amudalavalasa	184	839
 andijon	408	724
-anse la raye	-200	576
+anse la raye	-200	576	16	16
+anse la raye	139	-610	-16	-16
 antonina do norte	-68	-400
 antália	369	307
 aparecida de goiânia	-168	-492
@@ -64,7 +66,8 @@ barankija	110	-748
 barberaz	456	59
 barghat	220	797
 barão de grajaú	-68	-430
-batesville	358	-916
+batesville	358	-916	-24	-20
+batesville	393	-852	-20	-16
 bathinda	302	749
 bazmān	279	602
 bebeji	117	83
@@ -72,7 +75,8 @@ beising	399	1164
 bela vista de goias	-170	-490
 beolgyo	348	1273
 berezne	510	267
-berlín	135	-885
+berlín	135	-885	-24	-24
+berlín	525	134	4	8
 besigheim	490	91
 bhālswa jahangirpur	287	772
 białe błota	531	179
@@ -80,14 +84,16 @@ bidiouan	66	-62
 bijapur	188	808
 bitetto	410	167
 blaye	451	-7
-bloomfield	408	-742
+bloomfield	408	-742	-20	-16
+bloomfield	367	-1080	-28	-24
 boa vista do buricá	-277	-541
 bocaue	148	1209
 boeng kak pir	116	1049
 bokākhāt	266	936
 botany	-339	1512
 bou ficha	363	105
-bowling green	370	-864
+bowling green	370	-864	-24	-20
+bowling green	414	-837	-20	-16
 boyalik	413	286
 braúna	-215	-503
 brechin	567	-27
@@ -111,12 +117,16 @@ bəsrə	305	478
 bảo lộc	115	1078
 ca' savio	455	125
 cabul	345	692
-cadiz	109	1233
+cadiz	109	1233	32	32
+cadiz	365	-63	4	8
 calimesa	340	-1171
 camacupa	-120	175
 camayenne	95	-137
-cardenas	230	-812
-carlisle	549	-29
+cardenas	230	-812	-20	-16
+cardenas	180	-934	-24	-24
+carlisle	549	-29	0	4
+carlisle	402	-772	-20	-16
+carlisle	-320	1159	32	32
 carmopolis	-106	-370
 castellar del valles	416	21
 castrocaro terme e terra del sole	442	120
@@ -155,11 +165,14 @@ dahegam	232	728
 dakar	147	-174
 dalli rājhara	206	811
 damboya	73	380
-danbury	414	-735
+danbury	414	-735	-20	-16
+danbury	517	6	0	4
 dangriga	170	-882
 danmamu	264	501
 darab kola	366	533
-darien	418	-880
+darien	418	-880	-24	-20
+darien	411	-735	-20	-16
+darien	39	-765	-20	-20
 detroit lakes	468	-958
 dhahaban	181	416
 dhanwar	244	860
@@ -221,8 +234,10 @@ gnipi	57	-66
 goalpara	262	906
 gol'yanovo	558	378
 gola bāzār	263	834
-gravesend	406	-740
-green bay	445	-880
+gravesend	406	-740	-20	-16
+gravesend	514	4	0	4
+green bay	445	-880	-24	-20
+green bay	-369	1747	52	48
 großkrotzenburg	501	90
 grădiştea	442	272
 gu'angazu	231	1132
@@ -240,7 +255,9 @@ hayden	478	-1168
 haymā’	200	563
 ha’ergai dadui	373	1004
 he nei shi	210	1058
-heidelberg	494	87
+heidelberg	494	87	4	8
+heidelberg	-265	284	8	8
+heidelberg	-378	1451	44	40
 helong	425	1290
 hengshui	377	1157
 highwood	422	-878
@@ -310,7 +327,8 @@ khunh ming	250	1027
 kigari	-19	301
 kijów	505	305
 kinigi	-14	296
-kinna	575	127
+kinna	575	127	4	8
+kinna	3	382	12	12
 kishaba	263	1278
 kodarma	245	856
 kompalli	175	785
@@ -461,15 +479,21 @@ panipat	294	770
 pano aqil	279	691
 paraguarí	-256	-571
 paraipaba	-34	-391
-paraiso	184	-932
-paris	489	23
+paraiso	184	-932	-24	-24
+paraiso	109	1234	32	32
+paraiso	180	-712	-16	-16
+paraiso	-236	-467	-12	-12
+paris	489	23	4	8
+paris	337	-956	-24	-20
+paris	432	-804	-20	-16
 parshadepur	261	815
 patarra	99	-840
 patrocínio	-189	-470
 pelezi	73	-68
 perdões	-211	-451
 petrila	454	234
-petropolis	-225	-432
+petropolis	-225	-432	-12	-12
+petropolis	599	303	12	12
 petrovice	500	145
 pihani	276	802
 pismo beach	351	-1206
@@ -487,8 +511,10 @@ prestonpans	560	-30
 pretória	-257	282
 pribram	497	140
 primero de mayo	222	-978
-prosperidad	86	1259
-prymorskyi	471	375
+prosperidad	86	1259	32	32
+prosperidad	404	-37	4	8
+prymorskyi	471	375	8	12
+prymorskyi	451	355	12	12
 pta	-257	282
 puerto alegre	-300	-512
 purt	-320	1159
@@ -611,7 +637,8 @@ terrier rouge	196	-720
 thanh pho new york	407	-740
 thannhausen	483	105
 thuraiyur	111	786
-tia juana	103	-714
+tia juana	103	-714	-16	-16
+tia juana	325	-1170	-32	-28
 tiko	41	94
 timberlane	299	-900
 timra	625	173
@@ -636,7 +663,8 @@ uvel'skiy	544	614
 uzhhorod	486	223
 vadlamuru	171	822
 valea lui mihai	475	222
-valga	578	260
+valga	578	260	8	12
+valga	427	-86	4	8
 varam	119	754
 vatra dornei	474	254
 vaudreuil-dorion	454	-740
@@ -654,7 +682,8 @@ várzea do poço	-115	-403
 waghäusel	492	85
 waltherson	393	-766
 wanewa	58	-61
-ware	518	0
+ware	518	0	0	4
+ware	423	-722	-20	-16
 warradale	-350	1385
 waseda-tsurumakicho	357	1397
 watermael-boitsfort	508	44
@@ -668,7 +697,8 @@ wu-ch'ang-sheng	305	1143
 xifeng	427	1247
 yan nawa	137	1005
 yanfolila	112	-82
-yao	346	1356
+yao	346	1356	36	36
+yao	128	176	4	4
 yasynuvata	481	379
 yayladağı	359	361
 yenifakili	392	350
@@ -688,7 +718,8 @@ zoukouboué	71	-68
 zwönitz	506	128
 åsane	605	53
 éragny	490	21
-óbidos	-19	-555
+óbidos	-19	-555	-12	-12
+óbidos	394	-92	0	4
 ōshū	391	1412
 şehitler	406	431
 šanghaj	312	1215

@@ -63,7 +63,8 @@ batāla	318	752
 baulkham hills	-338	1510
 bauska	564	242
 bağcılar	410	289
-beacon hill	424	-711
+beacon hill	424	-711	-20	-16
+beacon hill	-338	1513	44	40
 bee ridge	273	-825
 berani	258	688
 berdyaush	552	591
@@ -83,7 +84,8 @@ borrowash	529	-14
 bougado	413	-86
 braunlage	517	106
 bretigny-sur-orge	486	23
-bristol	515	-26
+bristol	515	-26	0	4
+bristol	417	-729	-20	-16
 brlyn	525	134
 brusa	402	291
 brusel	509	43
@@ -112,8 +114,11 @@ castelvetrano	377	128
 caza	558	491
 cebuano	64	1250
 cedartown	340	-853
-centerville	396	-842
-centralia	467	-1230
+centerville	396	-842	-20	-16
+centerville	409	-1119	-28	-24
+centerville	421	-939	-24	-20
+centralia	467	-1230	-32	-28
+centralia	385	-891	-24	-20
 ceska skalice	504	160
 chak one hundred eighty-six nine left	306	730
 chakghat	250	817
@@ -149,7 +154,8 @@ constantinoble	410	289
 cuddalore	118	798
 cujubim	-94	-626
 cullar-vega	372	-37
-cumberland	420	-714
+cumberland	420	-714	-20	-16
+cumberland	536	-1136	-28	-24
 cēsis	573	253
 cẩm lệ	160	1082
 dahanu	200	727
@@ -207,7 +213,8 @@ filothéi	380	238
 flémalle-haute	506	54
 fonseca	109	-728
 forest hill north	437	-794
-forest park	336	-844
+forest park	336	-844	-20	-16
+forest park	419	-878	-24	-20
 franco da rocha	-233	-467
 frumuşiţa	457	281
 fuenlabrada	403	-38
@@ -377,7 +384,8 @@ maragogi	-90	-352
 marin	424	-87
 marroquina	404	-36
 martínez de la torre	201	-971
-massy	487	23
+massy	487	23	4	8
+massy	411	726	24	24
 mawson lakes	-348	1386
 maya-maya	-43	153
 maślice małe	511	169
@@ -428,7 +436,8 @@ nangbw	299	1215
 nanjing si	321	1188
 narail	232	895
 narasapur	164	817
-nasirabad	263	747
+nasirabad	263	747	22	22
+nasirabad	274	679	20	20
 nea peramos	380	234
 neman	550	220
 ngunut	-81	1120
@@ -446,7 +455,8 @@ nurmijärvi	605	248
 oaklands	484	-1233
 ofaqim	313	346
 okaya	361	1380
-oleiros	433	-83
+oleiros	433	-83	4	8
+oleiros	399	-79	0	4
 omduleuman	156	325
 ondangwa	-179	160
 orahovac	424	207
@@ -462,7 +472,8 @@ paracatu	-172	-469
 paran’ga	567	494
 parets del valles	416	22
 paris 09 opera	489	23
-parkland	472	-1224
+parkland	472	-1224	-32	-28
+parkland	263	-802	-20	-16
 patia	21	-771
 paulista	-79	-349
 paulo frontin	-260	-508
@@ -533,11 +544,22 @@ samarskoye	469	397
 san josé el verde	206	-1033
 san lucas ( pueblo nuevo de colan)	-49	-811
 san paulu	-235	-466
-san ramon	378	-1220
+san ramon	378	-1220	-32	-28
+san ramon	-111	-754	-20	-20
+san ramon	101	-845	-24	-24
+san ramon	-343	-560	-12	-12
 san vicente pacaya	144	-906
 sanghai	312	1215
 sankt-peterburgo	599	303
-santa cruz	146	1210
+santa cruz	146	1210	32	32
+santa cruz	370	-1220	-32	-28
+santa cruz	-62	-360	-12	-12
+santa cruz	-346	-714	-12	-16
+santa cruz	125	-700	-16	-16
+santa cruz	103	-856	-24	-24
+santa cruz	151	-236	-4	-4
+santa cruz	181	-777	-20	-20
+santa cruz	327	-168	0	4
 santa cruz de el seibo	188	-690
 santa maria maior	326	-169
 sao joao dos inhamuns	-60	-403
@@ -571,7 +593,8 @@ shāpūr jān	295	525
 silsbee	303	-942
 siluko	65	52
 silvan	381	410
-silver heights	434	-803
+silver heights	434	-803	-20	-16
+silver heights	499	-973	-24	-20
 silver lakes	347	-1173
 sinegorskiy	480	408
 siong-chiu-chhi	318	1200
@@ -652,9 +675,11 @@ verkhotur'ye	589	608
 vilavur	83	773
 villa de maria	-299	-637
 villa guardia	458	90
-villa union	232	-1062
+villa union	232	-1062	-28	-28
+villa union	240	-1040	-24	-24
 villaseta	373	136
-villeta	-255	-576
+villeta	-255	-576	-12	-12
+villeta	50	-745	-20	-20
 villupuram	119	795
 vinhedo	-230	-470
 visby	576	183
@@ -667,10 +692,13 @@ walwadi	209	748
 wang tau hom	223	1142
 waraseoni	218	800
 wardamah	328	218
-warrington	534	-26
+warrington	534	-26	0	4
+warrington	304	-873	-24	-20
 wegberg	511	63
 wiefelstede	533	81
-wildwood	386	-907
+wildwood	386	-907	-24	-20
+wildwood	521	-1066	-24	-24
+wildwood	289	-820	-20	-16
 willingdon heights	493	-1230
 wofo	299	1058
 woking	513	-6

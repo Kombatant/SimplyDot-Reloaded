@@ -72,7 +72,10 @@ beaufays	506	56
 bel air north	396	-764
 belgorod	506	366
 belrose	-337	1512
-belvedere	515	2
+belvedere	515	2	0	4
+belvedere	457	118	4	8
+belvedere	335	-819	-20	-16
+belvedere	536	-1134	-28	-24
 benfeld	484	76
 beni tamou	365	28
 beniዝ siti	63	56
@@ -118,7 +121,8 @@ castroville	368	-1218
 catandica	-181	332
 cefalu	380	140
 celaliye	411	284
-celina	333	-968
+celina	333	-968	-24	-20
+celina	405	-846	-20	-16
 cellino san marco	405	180
 ch'ang-sha-shih	282	1130
 chabua	275	952
@@ -137,7 +141,8 @@ chintalavalasa	181	834
 chioh-ka-chng-chhi	380	1145
 chivasso	452	79
 chodavaram	178	829
-christchurch	-435	1726
+christchurch	-435	1726	52	48
+christchurch	507	-18	0	4
 ciocanesti	446	258
 cirebon	-67	1086
 cisternino	407	174
@@ -150,7 +155,10 @@ colinas del roble	205	-1034
 concepcion chiquirichapa	149	-916
 concepción tutuapa	152	-918
 congonhas	-205	-439
-cordoba	-314	-642
+cordoba	-314	-642	-12	-12
+cordoba	379	-48	4	8
+cordoba	189	-969	-24	-24
+cordoba	96	-748	-20	-20
 cottogram	223	918
 cové	72	23
 cuautitlan	197	-992
@@ -205,7 +213,8 @@ fonyód	467	176
 fort liberte	197	-718
 fort valley	326	-839
 frattaminore	410	143
-fredonia	59	-757
+fredonia	59	-757	-20	-20
+fredonia	424	-793	-20	-16
 friedrichroda	509	106
 frisco	332	-968
 fu-sun	419	1239
@@ -250,7 +259,8 @@ henry farm	438	-794
 heroica ciudad de juchitan de zaragoza	164	-950
 heverlee	509	47
 hiderábád	254	684
-hoboken	407	-740
+hoboken	407	-740	-20	-16
+hoboken	512	43	4	8
 hollogne-aux-pierres	506	55
 holtsville	408	-730
 holytown	558	-40
@@ -274,14 +284,16 @@ irecê	-113	-419
 iruma	358	1394
 iselin	406	-743
 iskandariyah	312	299
-islamabad	337	730
+islamabad	337	730	20	20
+islamabad	223	918	24	24
 ispas	483	253
 istasyon	406	431
 itirapuã	-206	-472
 ivanhoe	-378	1450
 jaguarari	-103	-402
 jasim	330	361
-jati	244	683
+jati	244	683	20	20
+jati	-77	-390	-12	-12
 jen-ccheng	334	1202
 jequitiba	-192	-440
 jesús de otoro	145	-880
@@ -310,7 +322,8 @@ karukkalvādi	117	780
 karīmganj	249	924
 kasaali	-6	316
 kasamatsucho	354	1368
-katoro	-30	319
+katoro	-30	319	12	12
+katoro	101	-61	0	0
 katsushika	357	1398
 kawnpur	240	927
 kazablanko	336	-76
@@ -355,7 +368,8 @@ leţcani	472	274
 limanowa	497	204
 lindenhorst	515	75
 lingotto	450	76
-little falls	409	-742
+little falls	409	-742	-20	-16
+little falls	460	-944	-24	-20
 liu-sha-hsu	233	1162
 ljuchzhou	243	1094
 loacan	166	1207
@@ -367,7 +381,8 @@ luming	294	1081
 lungsod ng dabaw	71	1256
 lungsod ng paris	489	23
 luokhe	336	1140
-lyneham	515	-20
+lyneham	515	-20	0	4
+lyneham	-352	1491	44	40
 lāla	246	926
 lāwar khās	291	778
 l’vovskiy	553	375
@@ -451,7 +466,11 @@ olbernhau	507	133
 olivença	-95	-372
 omskas	550	734
 open door	-345	-591
-orange	338	-1179
+orange	338	-1179	-32	-28
+orange	-333	1491	44	40
+orange	408	-742	-20	-16
+orange	441	48	4	8
+orange	301	-937	-24	-20
 oroso	430	-84
 orsova	447	224
 osprey	272	-825
@@ -475,7 +494,8 @@ pensilvania	54	-752
 perm	580	563
 perryville	377	-899
 petroupolis	380	237
-petrovsk	523	454
+petrovsk	523	454	16	16
+petrovsk	570	393	12	12
 phamong	-302	278
 phulpur	255	821
 piduguralla	165	799
@@ -493,7 +513,8 @@ polykastro	410	226
 popesti	472	224
 porreres	395	30
 portmarnock	534	-61
-porto	411	-86
+porto	411	-86	0	4
+porto	-39	-427	-12	-12
 postojna	458	142
 potiretama	-57	-382
 povolzhskiy	536	498
@@ -541,7 +562,11 @@ san juan tepa	202	-991
 san luis acatlán	168	-987
 san martin de la vega	402	-36
 san vendemiano	459	124
-san vicente	-350	-584
+san vicente	-350	-584	-12	-12
+san vicente	136	-888	-24	-24
+san vicente	-344	-711	-12	-16
+san vicente	63	-753	-20	-20
+san vicente	153	1207	32	32
 sana diyago	327	-1172
 sandpoint	483	-1166
 sandwīp	225	915
@@ -585,7 +610,9 @@ sogod	104	1250
 solomyanka	504	305
 solone	482	349
 sonegaon	206	787
-spring valley	361	-1152
+spring valley	361	-1152	-32	-28
+spring valley	411	-740	-20	-16
+spring valley	413	-892	-24	-20
 sran-bélakro	74	-56
 starokostyantyniv	498	272
 stavroupoli	407	229
@@ -614,7 +641,8 @@ tanaina	616	-1494
 tangancicuaro de arista	199	-1022
 tangyan	225	984
 tapanila	603	250
-taradale	511	-1139
+taradale	511	-1139	-28	-24
+taradale	-395	1768	52	48
 tarub	-69	1092
 tecolutilla	183	-933
 tenente laurentino cruz	-61	-367
@@ -657,8 +685,13 @@ vadakkēkkād	107	760
 vaduz	471	95
 valabhipur	219	719
 valentín alsina	-347	-584
-valladolid	417	-47
-valparaiso	-330	-716
+valladolid	417	-47	4	8
+valladolid	207	-882	-24	-24
+valparaiso	-330	-716	-12	-16
+valparaiso	415	-871	-24	-20
+valparaiso	-212	-509	-12	-12
+valparaiso	228	-1036	-24	-24
+valparaiso	12	-757	-20	-20
 varsóvia	522	210
 vathirairuppu	96	776
 velen	519	70

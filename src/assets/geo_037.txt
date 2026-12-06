@@ -66,7 +66,9 @@ beijing	399	1164
 bekondo	47	93
 bel-air	488	24
 belle vue maurel	-201	577
-bellevue	476	-1222
+bellevue	476	-1222	-32	-28
+bellevue	411	-959	-24	-20
+bellevue	388	-770	-20	-16
 belu orizonti	-199	-439
 berkel en rodenrijs	520	45
 bernal	-54	-808
@@ -99,7 +101,8 @@ büyükdere	412	290
 cafayate	-261	-660
 calarcá	45	-756
 camanongue	-114	202
-campo maior	-48	-422
+campo maior	-48	-422	-12	-12
+campo maior	390	-71	0	4
 cappelle-la-grande	510	24
 capão bonito	-240	-483
 carhaix-plouguer	483	-36
@@ -116,7 +119,8 @@ chhibramau	271	795
 chiang-men-ch’eng	226	1131
 chiang-yin-ch’eng	319	1203
 chihuahua	286	-1061
-chiquinquirá	56	-738
+chiquinquirá	56	-738	-20	-20
+chiquinquirá	104	-716	-16	-16
 chitapur	171	771
 chon daen	162	1009
 chulym	551	810
@@ -134,9 +138,11 @@ conia	379	325
 cowra	-338	1487
 cross country	394	-767
 culiacan	248	-1074
-côn sơn	87	1066
+côn sơn	87	1066	28	28
+côn sơn	314	1210	32	32
 da qing shi	466	1250
-dalhousie	511	-1142
+dalhousie	511	-1142	-28	-24
+dalhousie	326	759	22	22
 daporijo	280	942
 dapperbuurt	524	49
 dara esa salama	-68	393
@@ -213,7 +219,8 @@ goiânia	-167	-493
 goldach	475	95
 grijó	410	-86
 gryfino	533	145
-guang zhou shi	231	1132
+guang zhou shi	231	1132	32	32
+guang zhou shi	352	1269	36	36
 guebwiller	479	72
 gueifães	412	-86
 gui yang	266	1067
@@ -240,7 +247,9 @@ holmesburg	400	-750
 honjo	362	1392
 horwich	536	-25
 hukuoka si	336	1304
-huron	444	-982
+huron	444	-982	-24	-20
+huron	414	-826	-20	-16
+huron	362	-1201	-32	-28
 ibiraçu	-198	-404
 ichinoseki	389	1411
 idar-oberstein	497	73
@@ -365,7 +374,8 @@ mappano	451	77
 mariakerke	511	37
 mariveles	144	1205
 marl	517	71
-masaya	120	-861
+masaya	120	-861	-24	-24
+masaya	142	1213	32	32
 mashad	363	596
 mathadahatti	142	764
 mawlamyine	165	976
@@ -425,7 +435,9 @@ olhão	370	-78
 olulung'a	-10	357
 olupona	76	42
 opopeo	194	-1016
-orleans	455	-755
+orleans	455	-755	-20	-16
+orleans	479	19	4	8
+orleans	-284	-493	-12	-12
 ortenberg	504	91
 orăştie	458	232
 osmania university	174	785
@@ -435,7 +447,8 @@ paco de arcos	387	-93
 padang endau	27	1036
 pajaros	184	-662
 paltan	237	904
-palu	-9	1199
+palu	-9	1199	32	32
+palu	387	399	12	12
 panipat taraf rajputan	294	769
 parit	45	1009
 parmain	491	22
@@ -453,7 +466,8 @@ peñafiel	416	-41
 pfedelbach	492	95
 pianura	409	142
 pilisvörösvár	476	189
-pineville	313	-924
+pineville	313	-924	-24	-20
+pineville	351	-809	-20	-16
 ping rang	390	1258
 pingshan	230	1147
 pingwu county	324	1045
@@ -467,7 +481,9 @@ podebrady	501	151
 pontes e lacerda	-152	-593
 popondetta	-88	1482
 porthcawl	515	-37
-potosi	-196	-658
+potosi	-196	-658	-16	-16
+potosi	8	-776	-20	-20
+potosi	115	-859	-24	-24
 poyang	290	1167
 priego de córdoba	374	-42
 ptolemaida	405	217
@@ -497,10 +513,12 @@ rotthalmunster	484	132
 ryonggang-up	389	1254
 río colorado	-390	-641
 saarwellingen	494	68
-saint ives	-337	1512
+saint ives	-337	1512	44	40
+saint ives	523	-1	0	4
 saint-andre-les-vergers	483	41
 saint-constant	454	-736
-saint-henri	455	-736
+saint-henri	455	-736	-20	-16
+saint-henri	434	53	4	8
 samalkot	171	822
 san cipriano d'aversa	410	141
 san giuseppe	408	143
@@ -525,7 +543,8 @@ sao francisco do piaui	-73	-425
 sao gabriel da palha	-190	-405
 sao jose do xingu	-108	-527
 sao jose dos basilios	-51	-446
-sao tome	3	67
+sao tome	3	67	0	0
+sao tome	-60	-361	-12	-12
 saposoa	-69	-768
 sapu padidu	59	1253
 saraiya	248	841
@@ -534,9 +553,13 @@ sarkār periyapālaiyam	111	774
 saruk	306	516
 sayat	388	639
 sayula de aleman	179	-950
-se	222	1135
+se	222	1135	32	32
+se	65	18	4	4
+se	-235	-466	-12	-12
 sea pea lu	-235	-466
-seaford	508	1
+seaford	508	1	0	4
+seaford	-381	1451	44	40
+seaford	407	-735	-20	-16
 sedgefield	-340	228
 sedrata	361	75
 sein cein	225	1141
@@ -636,7 +659,9 @@ vayilathūr	106	760
 vedano olona	458	89
 vellakkovil	109	777
 velyka verhunka	486	394
-venice	454	123
+venice	454	123	4	8
+venice	340	-1185	-32	-28
+venice	271	-825	-20	-16
 vere	-259	-529
 vi kaupunginosa	605	223
 viera west	282	-807
@@ -659,9 +684,11 @@ wangu	297	1059
 wendouree	-375	1438
 wenhua	308	1078
 west gate	388	-775
-white city	424	-1228
+white city	424	-1228	-32	-28
+white city	406	-1119	-28	-24
 white hill	132	-596
-whittlesea	-322	268
+whittlesea	-322	268	8	8
+whittlesea	-375	1451	44	40
 wittmund	536	78
 wormer	525	48
 wu-wei-hsien	379	1026

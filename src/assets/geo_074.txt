@@ -21,7 +21,8 @@ ala-malmi	602	250
 alcala del valle	369	-52
 alcala la real	375	-39
 alfredton	-376	1438
-alipur	294	709
+alipur	294	709	20	20
+alipur	288	771	22	22
 alpnach	469	83
 altinho	-85	-361
 alubarén	138	-875
@@ -71,7 +72,10 @@ barsylwna	414	22
 barus	20	984
 bataypora	-223	-533
 başmakçı	379	300
-beaconsfield	454	-739
+beaconsfield	454	-739	-20	-16
+beaconsfield	516	-6	0	4
+beaconsfield	-380	1454	44	40
+beaconsfield	-211	1492	40	40
 beinamar	87	154
 bek'oji	75	392
 bellas vistas	405	-37
@@ -100,7 +104,8 @@ bosque de saloya	180	-930
 botuverá	-272	-491
 bramhapuri	206	799
 branca	408	-85
-brent	516	-3
+brent	516	-3	0	4
+brent	305	-872	-24	-20
 brisben	-275	1530
 broadbeach	-280	1534
 brockley	515	0
@@ -154,7 +159,8 @@ copalnic mănăştur	475	237
 copenaguen	557	126
 corby	525	-7
 cosenza	393	163
-cranbrook	495	-1158
+cranbrook	495	-1158	-28	-24
+cranbrook	-193	1468	40	40
 cremona	451	100
 crestline	342	-1173
 cuemba	-122	181
@@ -204,7 +210,8 @@ fucecchio	437	108
 fuhlsbuettel	536	100
 fukuoka-shi	336	1304
 fyyna	482	164
-gainesville	297	-823
+gainesville	297	-823	-20	-16
+gainesville	336	-971	-24	-20
 ganda	-130	146
 gantiadi	434	401
 gaolou	348	1047
@@ -220,7 +227,8 @@ gorji mahalleh	367	534
 gorodok	555	300
 grangwav	184	-728
 green point	-334	1514
-greenhithe	-368	1747
+greenhithe	-368	1747	52	48
+greenhithe	515	3	0	4
 gresham	455	-1224
 gross borstel	536	100
 gross-enzersdorf	482	166
@@ -306,7 +314,8 @@ kertih	45	1034
 khardah	227	884
 khartoem	156	325
 khiok-cheng-chhi	255	1038
-kingsford	-339	1512
+kingsford	-339	1512	44	40
+kingsford	458	-881	-24	-20
 kizhake chālakudi	103	763
 kladanj	442	187
 koch bihār	263	894
@@ -370,14 +379,16 @@ machhiwara	309	762
 madattukkulam	106	774
 madras a	-250	311
 maebaru-chuo	336	1302
-mafra	-261	-498
+mafra	-261	-498	-12	-12
+mafra	389	-93	0	4
 malanville	119	34
 malard	357	510
 mallet	-259	-508
 mana'usa	-31	-600
 mangbang	249	987
 mannahattan	408	-740
-manor park	515	0
+manor park	515	0	0	4
+manor park	447	-635	-16	-12
 manorville	409	-728
 manyl	146	1210
 mapinga	-66	391
@@ -385,7 +396,8 @@ mapoteng	-291	280
 marcolândia	-74	-407
 marostica	457	117
 martindale	511	-1140
-maryville	358	-840
+maryville	358	-840	-20	-16
+maryville	403	-949	-24	-20
 masaki-cho	338	1327
 mashava	-200	305
 mauganj	247	819
@@ -473,7 +485,8 @@ ostseebad kuehlungsborn	541	117
 ouro preto	-204	-435
 ouroumtchi	438	876
 padada	66	1253
-padre las casas	-388	-726
+padre las casas	-388	-726	-12	-16
+padre las casas	187	-709	-16	-16
 pallattur	101	788
 palmanova	395	25
 palmeirais	-60	-431
@@ -536,7 +549,9 @@ riviersonderend	-341	199
 robbio	453	86
 rocky mount	359	-778
 rodino	525	802
-rosedale	407	-737
+rosedale	407	-737	-20	-16
+rosedale	354	-1191	-32	-28
+rosedale	-464	1684	52	48
 rosice	492	164
 roxborough park	395	-1051
 rueil-malmaison	489	22
@@ -552,8 +567,11 @@ saint-affrique	440	29
 saint-cyr-sur-loire	474	7
 saint-georges-sur-meuse	506	54
 saint-pol-sur-mer	510	23
-sainte-marie	-209	556
-samara	532	501
+sainte-marie	-209	556	16	16
+sainte-marie	148	-610	-16	-16
+sainte-marie	464	-710	-20	-16
+samara	532	501	16	16
+samara	118	410	12	12
 samayapuram	109	787
 san andres tuxtla	184	-952
 san andrés calpan	191	-985
@@ -706,7 +724,11 @@ zalau	472	230
 zamosc	507	233
 zanesville	399	-820
 zaouiet azmour	369	110
-zaragoza	417	-9
+zaragoza	417	-9	4	8
+zaragoza	154	1208	32	32
+zaragoza	75	-749	-20	-20
+zaragoza	146	-909	-24	-24
+zaragoza	325	-1170	-32	-28
 zhuzilin	225	1140
 zupanja	451	187
 āyask	339	584

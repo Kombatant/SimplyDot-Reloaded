@@ -12,13 +12,15 @@ al 'amarah	318	471
 al machouar - stinia	339	-56
 al maraghah	267	316
 al mazar al janubi	311	357
-al qusayr	345	366
+al qusayr	345	366	12	12
+al qusayr	261	343	8	12
 al-rabat	340	-68
 alejandría	312	299
 alekseyevskoye	553	501
 altamira do maranhão	-42	-455
 alto hospicio	-203	-701
-amherst	430	-788
+amherst	430	-788	-20	-16
+amherst	458	-642	-16	-12
 amplepuis	460	43
 anacleto canabal 2da. seccion	180	-930
 andalgalá	-276	-663
@@ -53,7 +55,8 @@ bassenge	508	56
 batroûn	343	357
 batsari	128	72
 begūn	250	750
-beja	367	92
+beja	367	92	4	4
+beja	380	-79	0	4
 berrechid	333	-76
 bhikkiwind uttār	313	747
 biaokou	393	1176
@@ -92,7 +95,8 @@ canas	104	-851
 canley vale	-339	1509
 carira	-104	-377
 carlow	528	-69
-carrara	441	101
+carrara	441	101	4	8
+carrara	-280	1534	40	40
 castellane	433	54
 caturité	-74	-360
 centrale	455	92
@@ -116,7 +120,8 @@ chubek	376	697
 cikaga	419	-877
 ciudad bolivia	84	-706
 clarence-rockland	456	-753
-condado	219	-798
+condado	219	-798	-20	-16
+condado	-76	-351	-12	-12
 constantí	412	12
 copenaghen	557	126
 coronel moldes	-336	-646
@@ -130,7 +135,8 @@ dassel	518	97
 dausa	269	763
 dehli	287	772
 del aire	339	-1184
-delmas	185	-723
+delmas	185	-723	-20	-16
+delmas	-261	287	8	8
 delmiro gouveia	-94	-380
 dengtalu	361	1144
 desoto	326	-969
@@ -197,7 +203,8 @@ ghazieh	335	354
 gimbi	92	358
 ginsheim-gustavsburg	500	83
 glogow malopolski	502	220
-gloria	-93	-383
+gloria	-93	-383	-12	-12
+gloria	130	1215	32	32
 gongba	335	1045
 got	289	788
 gołdap	543	223
@@ -252,7 +259,8 @@ inta	660	602
 iohanesburgi	-262	280
 iokogama	354	1396
 iseo	457	101
-istok	428	205
+istok	428	205	4	8
+istok	568	608	20	20
 itapevi	-235	-469
 itapirapua	-158	-506
 itaquiraí	-235	-542
@@ -331,11 +339,14 @@ lichtenstein	508	126
 liege	506	56
 linji	351	1183
 linton	390	-872
-linwood	558	-45
+linwood	558	-45	0	4
+linwood	393	-746	-20	-16
 little bay	180	-631
-liverpool	534	-30
+liverpool	534	-30	0	4
+liverpool	-339	1509	44	40
 lochau	475	98
-lockport	416	-881
+lockport	416	-881	-24	-20
+lockport	432	-787	-20	-16
 lomme	506	30
 los olivos	204	-1032
 lu da	389	1216
@@ -419,7 +430,8 @@ offumpo	60	-45
 oklenda	-368	1748
 olofstroem	563	145
 ono	348	1349
-ota	356	1397
+ota	356	1397	36	36
+ota	67	32	4	4
 otelu rosu	455	224
 otra banda	187	-687
 ozumba de alzate	190	-988
@@ -460,8 +472,10 @@ péycing	399	1164
 qasr bin ghashir	327	132
 qu jing shi	255	1038
 quankou	374	1017
-queluz	388	-93
-quesada	103	-844
+queluz	388	-93	0	4
+queluz	-225	-448	-12	-12
+quesada	103	-844	-24	-24
+quesada	378	-31	4	8
 quinta de santo antonio	387	-92
 rasak	262	614
 ratchathewi	138	1005
@@ -499,12 +513,22 @@ san cristóbal ecatepec de morelos	196	-990
 san giovanni rotondo	417	157
 san martín de las pirámides	197	-988
 san martín de valdeiglesias	404	-44
-san roque	362	-54
-san salvador	137	-892
-sandringham	-369	1747
+san roque	362	-54	4	8
+san roque	-330	-686	-12	-12
+san roque	65	-750	-20	-20
+san roque	206	-1013	-24	-24
+san salvador	137	-892	-24	-24
+san salvador	-316	-585	-12	-12
+sandringham	-369	1747	52	48
+sandringham	-380	1450	44	40
 sangod	249	763
 santo antônio do jacinto	-165	-402
-santo domingo	185	-699
+santo domingo	185	-699	-16	-16
+santo domingo	226	-802	-20	-16
+santo domingo	65	-752	-20	-20
+santo domingo	-336	-716	-12	-16
+santo domingo	123	-851	-24	-24
+santo domingo	150	1207	32	32
 sao bento do una	-85	-364
 sao cristovao do sul	-273	-504
 sao jose do cedro	-265	-535
@@ -575,7 +599,9 @@ tekstil'shchiki	557	377
 temse	511	42
 thiadiaye	144	-167
 thiruvarur	108	796
-thompson	492	-1232
+thompson	492	-1232	-32	-28
+thompson	557	-979	-24	-20
+thompson	420	-719	-20	-16
 thonotosassa	281	-823
 tifrā	221	821
 tir pul	346	613
@@ -587,7 +613,8 @@ torslanda	577	118
 toungo	81	120
 trial farm	181	-886
 três barras do paraná	-254	-532
-trípoli	375	224
+trípoli	375	224	8	12
+trípoli	329	132	8	8
 tsowhsien	354	1170
 tuparetama	-76	-373
 tupi	63	1250
@@ -633,7 +660,8 @@ west freehold	402	-743
 whitianga	-368	1757
 wierden	524	66
 wiltz	500	59
-woodend	-374	1445
+woodend	-374	1445	44	40
+woodend	-433	1727	52	48
 woods creek	479	-1219
 woolgoolga	-301	1532
 wushipai	225	1139
@@ -655,7 +683,8 @@ zacharo	375	216
 zafarābād	257	827
 zaouiet ed debarh	297	7
 zawyat ech cheikh	326	-59
-zelenodolsk	558	485
+zelenodolsk	558	485	12	12
+zelenodolsk	476	337	8	12
 zhabari i ulte	429	208
 zhyangmn	226	1131
 zlotniki	511	169
@@ -688,7 +717,8 @@ zyuzino	557	376
 אלמאטיע	433	769
 פרת'	-320	1159
 بېرلىن	525	134
-حیدرآباد	174	785
+حیدرآباد	174	785	22	22
+حیدرآباد	254	684	20	20
 سويتو	-263	279
 قيصرية	387	355
 كان ثو	100	1058

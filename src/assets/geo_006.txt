@@ -63,7 +63,12 @@ bavaniste	448	209
 beaupréau	472	-10
 bektemir	412	693
 bell gardens	340	-1182
-bella vista	185	-699
+bella vista	185	-699	-16	-16
+bella vista	-346	-587	-12	-12
+bella vista	365	-943	-24	-20
+bella vista	-337	1510	44	40
+bella vista	165	-885	-24	-24
+bella vista	399	-752	-20	-16
 bellshill	558	-40
 beloozyorskiy	555	384
 bemerode	524	98
@@ -108,7 +113,8 @@ camaiore	439	103
 cambará do sul	-290	-501
 cambria heights	407	-737
 campos de julio	-139	-591
-canta	26	-606
+canta	26	-606	-16	-16
+canta	411	281	12	12
 canzo	458	93
 carlentini	373	150
 carlet	392	-5
@@ -126,13 +132,15 @@ cesson-sévigné	481	-16
 chainterampant	254	684
 chala	-76	313
 champagne-au-mont-d'or	458	48
-chandpur	232	907
+chandpur	232	907	24	24
+chandpur	291	783	22	22
 changsja	282	1130
 chapeltown	535	-15
 charbin	458	1266
 chateau-renault	476	9
 chemini	366	46
-cherëmushki	557	376
+cherëmushki	557	376	12	12
+cherëmushki	529	914	28	28
 chhāpi	240	724
 chi linh	211	1063
 chirilagua	132	-881
@@ -148,7 +156,8 @@ ciddä	215	392
 city of isabela	67	1220
 ciu san	234	1167
 claiborne	325	-922
-clifton	409	-742
+clifton	409	-742	-20	-16
+clifton	391	-1084	-28	-24
 cohviya	427	233
 colatina	-195	-406
 conde-sur-l'escaut	505	36
@@ -230,7 +239,8 @@ gotongouiné	72	-77
 goulmima	317	-50
 gragnano	407	145
 great wyrley	527	-20
-griffith	-343	1461
+griffith	-343	1461	44	40
+griffith	415	-874	-24	-20
 groesbeck	392	-846
 großostheim	499	91
 gruenau	524	136
@@ -290,7 +300,8 @@ jirkov	505	134
 jitwarpur chauth	258	858
 jjaojwang si	349	1176
 joenkoeping	578	142
-johnston	418	-715
+johnston	418	-715	-20	-16
+johnston	417	-937	-24	-20
 juigalpa	121	-854
 kadiyivka	486	386
 kailasagiri	128	787
@@ -304,7 +315,8 @@ kantagi	435	686
 kappelrodeck	486	81
 karahrūd	341	496
 karliova	393	410
-kas	125	243
+kas	125	243	8	8
+kas	362	296	12	12
 kasakh	402	445
 katerini	403	225
 kathlal	229	730
@@ -388,7 +400,8 @@ marabella	103	-614
 marigat	5	360
 marinilla	62	-753
 marsa alam	251	349
-martin	491	189
+martin	491	189	4	8
+martin	363	-889	-24	-20
 matosinhos	412	-87
 mattru jong	76	-122
 mays chapel	394	-766
@@ -456,10 +469,12 @@ obispos	86	-701
 oleshky	466	327
 omium	550	734
 ongjin	379	1254
-orono	449	-687
+orono	449	-687	-20	-16
+orono	450	-936	-24	-20
 otsu	350	1359
 pallipalayam	114	778
-palmeira	-254	-500
+palmeira	-254	-500	-12	-12
+palmeira	416	-84	0	4
 palmópolis	-167	-404
 pangkalan brandan	40	983
 pan’an	348	1051
@@ -494,11 +509,15 @@ pottuvil	69	818
 puerto concordia	26	-728
 puerto yuca	29	-732
 pulampatti	117	778
-pulaski	370	-808
+pulaski	370	-808	-20	-16
+pulaski	352	-870	-24	-20
 punta umbría	372	-70
-pushkino	560	378
+pushkino	560	378	12	12
+pushkino	395	485	16	16
 qarah	342	367
-queenstown	-319	269
+queenstown	-319	269	8	8
+queenstown	515	-1	0	4
+queenstown	-450	1687	52	48
 queenstown estate	13	1038
 queseria	194	-1036
 quiruvilca	-80	-782
@@ -530,10 +549,12 @@ san rafael oriente	134	-884
 sandtown-winchester	393	-766
 sandy bay	-429	1473
 sanhe	400	1171
-santa brigida	280	-155
+santa brigida	280	-155	0	4
+santa brigida	-97	-381	-12	-12
 santa coloma de cervello	414	20
 santa maria de belem do grao para	-15	-485
-santa rosalía	273	-1123
+santa rosalía	273	-1123	-28	-28
+santa rosalía	181	-934	-24	-24
 santana de parnaiba	-234	-469
 santiago de veraguas	81	-810
 santo amaro	-236	-467
@@ -561,7 +582,8 @@ shyan	343	1089
 shāmgarh	242	756
 sidi bel abbes	352	-6
 sikkarayapuram	130	801
-silvania	-167	-486
+silvania	-167	-486	-12	-12
+silvania	44	-744	-20	-20
 silvânia	-167	-486
 sinduria	244	836
 sing-du	307	1041
@@ -584,7 +606,8 @@ stambula	410	289
 stantsiya novyy afon	431	408
 stara zagora	424	256
 starobesheve	478	380
-staryi krym	450	351
+staryi krym	450	351	12	12
+staryi krym	472	375	8	12
 starše	465	158
 strellc i eperm	426	203
 stryi	493	238

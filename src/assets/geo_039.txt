@@ -13,11 +13,14 @@ akademicheskoe	600	304
 al 'ubaydiyah	317	353
 al khafjī	284	485
 al manamah	253	560
-al mansurah	310	314
+al mansurah	310	314	8	12
+al mansurah	253	515	12	12
 al matlīn	372	100
 al-riad	247	467
 alguazas	381	-13
-allen	331	-967
+allen	331	-967	-24	-20
+allen	-390	-678	-12	-12
+allen	125	1243	32	32
 alpinopolis	-209	-464
 alur	82	774
 ambara	222	787
@@ -34,7 +37,9 @@ ascheberg	518	76
 assago	454	91
 atenas	100	-844
 atlixco	189	-984
-augusta	335	-820
+augusta	335	-820	-20	-16
+augusta	372	152	4	8
+augusta	377	-970	-24	-20
 azacualpa	147	-881
 bad hoenningen	505	73
 bad reichenhall	477	129
@@ -43,7 +48,8 @@ bakarwāla	287	770
 balatonfuered	470	179
 balta	479	296
 ban thatèng	154	1064
-bandeirantes	-231	-504
+bandeirantes	-231	-504	-12	-12
+bandeirantes	-199	-544	-16	-16
 bang phae	137	999
 banská bystrica	487	191
 baotou	407	1098
@@ -60,7 +66,8 @@ belgrada	448	205
 belo orizonte	-199	-439
 bemmel	519	59
 bensekrane	351	-12
-bermejo	-227	-643
+bermejo	-227	-643	-16	-16
+bermejo	-329	-688	-12	-12
 bibo	265	1076
 bihtā	256	849
 binyamina-giv'at 'ada	325	349
@@ -138,7 +145,8 @@ cosmorama	-205	-498
 coín	367	-48
 cołogna	509	70
 crewe	531	-24
-cromer	529	13
+cromer	529	13	0	4
+cromer	-337	1513	44	40
 crook	547	-17
 cruz bay	183	-648
 cuco	313	1206
@@ -194,7 +202,9 @@ filadelfiye	400	-752
 fili	557	375
 flowery branch	342	-839
 fort bliss	318	-1064
-freetown	85	-132
+freetown	85	-132	0	0
+freetown	418	-710	-20	-16
+freetown	170	-617	-16	-16
 freha	368	43
 french rocks	125	767
 frielendorf	510	93
@@ -236,7 +246,8 @@ hoogland	522	54
 hoseynabad-e qorqi	364	597
 hrom	419	125
 huchuan	349	1061
-hyderabad	174	785
+hyderabad	174	785	22	22
+hyderabad	254	684	20	20
 hyw	165	1076
 hörbranz	476	98
 hạ môn	245	1181
@@ -245,7 +256,8 @@ inayagan	102	1238
 inchzhou	329	1158
 inwood	409	-739
 ipiguá	-207	-494
-irondale	335	-867
+irondale	335	-867	-24	-20
+irondale	335	-844	-20	-16
 island harbour	183	-630
 isle of arran	556	-52
 itubera	-137	-391
@@ -257,7 +269,8 @@ jalalgarh	260	875
 jalu	290	216
 jataí	-179	-517
 jensen beach	273	-802
-jerico	58	-758
+jerico	58	-758	-20	-20
+jerico	-66	-378	-12	-12
 jhinkpani	224	857
 jhūsi	254	819
 jiading	314	1212
@@ -269,7 +282,8 @@ jnyng	354	1166
 jurmala	570	238
 jwdھpwr	263	730
 ka lok	167	959
-kabala	125	-80
+kabala	125	-80	0	0
+kabala	374	408	12	12
 kabaty	521	211
 kadaparai	110	781
 kadūr	136	760
@@ -279,7 +293,8 @@ kakamege	3	348
 kalamansig	66	1241
 kalgaris	511	-1141
 kallang	13	1039
-kami	335	1308
+kami	335	1308	36	36
+kami	69	-53	0	0
 kamppi	602	249
 kanakpur i	248	928
 kanash	555	475
@@ -329,17 +344,20 @@ kunnatnad	100	764
 kuriyazawa	389	1402
 kurman	455	343
 kurmur	188	829
-kushk	333	620
+kushk	333	620	18	18
+kushk	326	515	14	14
 kyauktaga	175	970
 kyauktan	166	963
 kyoto	350	1358
 kéiténably	73	-73
 köngen	487	94
 la chapelle-saint-luc	483	40
-la joya	324	-1170
+la joya	324	-1170	-32	-28
+la joya	189	-991	-24	-24
 la penne-sur-huveaune	433	55
 la salud	229	-824
-la vega	192	-705
+la vega	192	-705	-16	-16
+la vega	50	-743	-20	-20
 la-pas	-165	-682
 lady frere	-317	272
 lafollette	364	-841
@@ -370,7 +388,9 @@ long mỹ	97	1056
 longhua	292	1062
 los gatos	372	-1220
 louanta	-88	132
-lucena	139	1216
+lucena	139	1216	32	32
+lucena	374	-45	4	8
+lucena	-69	-349	-12	-12
 ludenberg	513	69
 ludweiler-warndt	492	68
 luhansk	486	393
@@ -385,7 +405,8 @@ lys-lez-lannoy	507	32
 lûn-tun	515	-1
 maalot tarshiha	330	353
 macewan	534	-1135
-mahala	483	260
+mahala	483	260	8	12
+mahala	440	183	4	8
 maheshtala	225	883
 mairehau	-435	1726
 makhu	311	750
@@ -398,7 +419,8 @@ manjeri	111	761
 mansfield city	418	-722
 manurewa	-370	1749
 manyama	-123	258
-manzanares	390	-34
+manzanares	390	-34	4	8
+manzanares	53	-752	-20	-20
 maoming si	217	1109
 maputu	-260	326
 maracaju	-216	-552
@@ -453,9 +475,11 @@ nimes	438	44
 non sung	152	1023
 north port	270	-822
 north st.james town	437	-794
-northridge	342	-1185
+northridge	342	-1185	-32	-28
+northridge	398	-842	-20	-16
 nova esperanca	-232	-522
-novaci	443	260
+novaci	443	260	8	12
+novaci	410	215	4	8
 novovelichkovskaya	453	388
 nyzhnodniprovsk	485	351
 nävakjut	181	-160
@@ -470,7 +494,8 @@ osire	-211	174
 oyón	-107	-768
 ozieri	406	90
 paal	510	52
-palm springs	338	-1165
+palm springs	338	-1165	-32	-28
+palm springs	266	-801	-20	-16
 pampierstad	-278	247
 pan jin shi	411	1221
 pantin	489	24
@@ -529,7 +554,8 @@ raynham	419	-711
 rayong	127	1013
 rebrikha	531	823
 recifo	-81	-349
-red hill	340	-793
+red hill	340	-793	-20	-16
+red hill	-203	1485	40	40
 red wing	446	-925
 riasi	331	748
 ribnica	457	147
@@ -537,7 +563,8 @@ rich	323	-45
 riehl	510	70
 riyado	247	467
 roccella ionica	383	164
-roseland	384	-1227
+roseland	384	-1227	-32	-28
+roseland	408	-743	-20	-16
 roslavl'	540	329
 ruesselsheim am main	500	84
 ruiselede	510	34
@@ -561,7 +588,8 @@ san'ah	154	442
 sanmu	356	1404
 sant vicenc de montalt	416	25
 santa maría magdalena ocotitlán	192	-996
-santa rosa de viterbo	-215	-474
+santa rosa de viterbo	-215	-474	-12	-12
+santa rosa de viterbo	59	-730	-20	-20
 santa terezinha de itaipu	-254	-544
 santa-krus-de-la-s'erra	-178	-632
 santana do manhuaçu	-201	-419
@@ -581,14 +609,16 @@ sawyerpuram	87	780
 schoonhoven	519	48
 schübelbach	472	89
 scorze	456	121
-seaside	366	-1219
+seaside	366	-1219	-32	-28
+seaside	406	-738	-20	-16
 sebeta	89	386
 sehwan	264	679
 semenovskoye	557	376
 severnoye	564	784
 shakhbout city	244	546
 shangqiu	344	1157
-sheffield	534	-15
+sheffield	534	-15	0	4
+sheffield	348	-877	-24	-20
 shikago	419	-877
 shining shehiri	366	1018
 shipley	538	-18
@@ -626,7 +656,8 @@ sītāmau	240	754
 taman permas jaya	15	1038
 tamluk	223	879
 tanakpur	291	801
-tara	569	744
+tara	569	744	24	24
+tara	330	1302	36	36
 tarecuato	198	-1025
 tashkent	413	692
 tattayyangarpettai	111	784
@@ -652,7 +683,8 @@ timmendorfer strand	540	108
 tinnevelly	87	777
 tirkadavūr	89	766
 tiruppalaikudi	95	789
-tokai	350	1369
+tokai	350	1369	36	36
+tokai	60	1004	32	32
 toliara	-234	437
 townline	491	-1224
 tpʻgis	417	448
@@ -718,8 +750,10 @@ yuryuzan'	549	584
 yuvacik	407	300
 zafra	384	-64
 zakharivka	473	298
-zavety il'icha	560	379
-zavodskoy	435	1323
+zavety il'icha	560	379	12	12
+zavety il'icha	490	1403	40	40
+zavodskoy	435	1323	40	40
+zavodskoy	525	720	20	20
 zemio	50	251
 zgornje jezersko	464	145
 zhanjiang	212	1104

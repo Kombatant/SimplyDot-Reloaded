@@ -1,7 +1,8 @@
 abinsk	449	382
 abu zaby	245	544
 abū z̧abī	245	544
-ada	348	-967
+ada	348	-967	-24	-20
+ada	408	-838	-20	-16
 adamstown heights	-329	1517
 adămuş	463	242
 aenew	379	585
@@ -17,7 +18,8 @@ akpessekro	67	-53
 al karama	252	553
 al mithnab	259	442
 al musayfirah	326	363
-al ‘azīzīyah	325	130
+al ‘azīzīyah	325	130	8	8
+al ‘azīzīyah	329	451	12	12
 al ‘āshir min ramaḑān	303	317
 alamelumangapuram	129	792
 alessano	399	183
@@ -28,7 +30,8 @@ am'mana	320	359
 amaliada	378	214
 ambato	-12	-786
 ampelákia	380	235
-amsterdam	524	49
+amsterdam	524	49	4	8
+amsterdam	429	-742	-20	-16
 anbu	234	1167
 andéranboukan	154	30
 anekal	127	777
@@ -86,7 +89,8 @@ bovril	-313	-594
 brackel	515	75
 brandenburg an der havel	524	126
 brizbejn	-275	1530
-bronte	378	148
+bronte	378	148	4	8
+bronte	-339	1513	44	40
 brookshire	298	-960
 brouagui	57	-68
 brqysymtw	101	-694
@@ -101,7 +105,8 @@ bwgwta	46	-741
 byakabanda	-7	314
 bənarəs	253	830
 cabixi	-135	-606
-cairo	301	312
+cairo	301	312	8	12
+cairo	309	-842	-20	-16
 cajueiro da praia	-29	-413
 calamonte	389	-64
 calolbon	136	1241
@@ -141,7 +146,8 @@ cirkulane	463	160
 citagongas	223	918
 cità dû mèssicu	194	-991
 ciudad de cuetzalan	200	-975
-clarendon hills	423	-711
+clarendon hills	423	-711	-20	-16
+clarendon hills	418	-880	-24	-20
 cobija	-110	-688
 colesberg	-307	251
 contramaestre	203	-762
@@ -189,7 +195,8 @@ frankfurt (oder)	523	146
 frostburg	397	-789
 fruitville	273	-825
 füzesgyarmat	471	212
-gama	-160	-481
+gama	-160	-481	-12	-12
+gama	-86	135	4	4
 ganjia	354	1025
 geisenheim	500	80
 gengqing	318	986
@@ -201,7 +208,9 @@ golden grove	-348	1387
 gopalpur	193	849
 gostyn	519	170
 grappenhall	534	-25
-greenwich	515	0
+greenwich	515	0	0	4
+greenwich	410	-736	-20	-16
+greenwich	-338	1512	44	40
 guadalupe y calvo	261	-1070
 guged	335	504
 guider	99	139
@@ -281,8 +290,10 @@ kamloops	507	-1203
 kampung pulai	57	1009
 kan pa la	3	326
 kanpinasu	-229	-471
-karabulak	433	449
-kasama	-102	312
+karabulak	433	449	12	12
+karabulak	449	785	20	20
+kasama	-102	312	8	8
+kasama	364	1403	36	36
 kasumigaura	362	1402
 katwa	1	293
 kemi	657	246
@@ -326,7 +337,8 @@ lavandevil	383	489
 leipzig	513	124
 lengshuiguan	294	1071
 leonovo	558	376
-lesnoy	576	631
+lesnoy	576	631	20	20
+lesnoy	561	379	12	12
 liao cheng	365	1160
 lidkoeping	585	132
 ligao	132	1235
@@ -335,7 +347,8 @@ lincoln square	420	-877
 lindoia	-225	-466
 linstead	181	-770
 lishui	285	1199
-lockhart	299	-977
+lockhart	299	-977	-24	-20
+lockhart	286	-814	-20	-16
 lokot'	526	346
 long bien	210	1059
 luxor	257	326
@@ -363,16 +376,19 @@ matino	400	181
 mauren	472	95
 maâtkas	366	40
 meadow lake	541	-1084
-meadowbrook	374	-775
+meadowbrook	374	-775	-20	-16
+meadowbrook	334	-867	-24	-20
 mebane	361	-793
 medellín y madero segunda sección	181	-929
 mekla	367	43
 melborns	-378	1450
-melville	408	-734
+melville	408	-734	-20	-16
+melville	-320	1158	32	32
 merritt island	284	-807
 metairie terrace	300	-902
 milagros	122	1235
-mill creek	479	-1222
+mill creek	479	-1222	-32	-28
+mill creek	400	-752	-20	-16
 minari	352	1330
 minche	481	116
 miunkheni	481	116
@@ -429,7 +445,8 @@ oroco	-86	-396
 oromocto	458	-665
 otoka	450	162
 ouaouizeght	322	-64
-ourem	-16	-471
+ourem	-16	-471	-12	-12
+ourem	396	-86	0	4
 owani	405	1406
 ozerki	600	303
 paelkaene	613	243
@@ -465,7 +482,8 @@ pokeno	-372	1750
 pollenca	399	30
 pombas	172	-250
 pompey	488	61
-pottsville	407	-762
+pottsville	407	-762	-20	-16
+pottsville	-284	1536	44	40
 poço fundo	-218	-460
 poşta câlnău	452	268
 princeton meadows	403	-746
@@ -520,7 +538,8 @@ saint-louis du nord	199	-727
 salto grande	-229	-500
 samaná	192	-693
 samarga	532	501
-same	-41	377
+same	-41	377	12	12
+same	-90	1256	36	36
 san buenaventura	193	-989
 san giorgio di piano	446	114
 san jerónimo amanalco	195	-988
@@ -570,7 +589,8 @@ smyrne	384	271
 soave	454	112
 soccavo	408	142
 sojitra	225	727
-soure	-7	-485
+soure	-7	-485	-12	-12
+soure	401	-86	0	4
 st. georgen im schwarzwald	481	83
 stare bielsko	498	190
 steffisburg	468	76
@@ -590,7 +610,8 @@ sék-nà̤	-339	1512
 săveni	480	269
 tabu	99	1227
 taibei shih	251	1215
-takeo	110	1048
+takeo	110	1048	28	28
+takeo	332	1300	36	36
 tanque verde	323	-1107
 tarrant	336	-868
 taungup	189	942
@@ -674,7 +695,8 @@ zala	-78	141
 zalun	175	956
 zalţan	329	119
 zaural'skiy	548	612
-zavety il’icha	560	379
+zavety il’icha	560	379	12	12
+zavety il’icha	490	1403	40	40
 zea	84	-718
 zele	511	40
 zhanhe	269	1009

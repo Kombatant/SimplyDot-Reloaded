@@ -26,7 +26,8 @@ altepetl juarez	317	-1065
 am dam	128	205
 amaravati	165	805
 ambalavao	-218	469
-amersfoort	522	54
+amersfoort	522	54	4	8
+amersfoort	-270	299	8	8
 an-najaylah	314	266
 andoung thma	107	1038
 annecy-le-vieux	459	61
@@ -36,7 +37,9 @@ apeldoorn	522	60
 araci	-113	-390
 ararenda	-48	-408
 arcata	409	-1241
-arcos	-203	-455
+arcos	-203	-455	-12	-12
+arcos	404	-36	4	8
+arcos	415	-84	0	4
 aristóbulo del valle	-271	-549
 arthur’s town	246	-757
 ashabad	380	584
@@ -114,7 +117,8 @@ char bhadrāsan	233	902
 chartumas	156	325
 chateauneuf-les-martigues	434	52
 chaupimarca	-104	-765
-chaves	-2	-500
+chaves	-2	-500	-12	-12
+chaves	417	-75	0	4
 chelles	489	26
 chetwayi	105	760
 chiknayakanhalli	134	766
@@ -123,7 +127,10 @@ chinna āndānkovil	110	781
 chupinguaia	-126	-609
 cidade universitaria	388	-92
 citluk	432	177
-clayton	357	-785
+clayton	357	-785	-20	-16
+clayton	-379	1451	44	40
+clayton	386	-903	-24	-20
+clayton	379	-1219	-32	-28
 collie	-334	1162
 collombey	463	69
 consolación del sur	225	-835
@@ -139,13 +146,17 @@ dar ould zidouh	323	-69
 de doorns	-335	197
 de heeg	508	57
 denzlingen	481	79
-derby	529	-15
+derby	529	-15	0	4
+derby	375	-973	-24	-20
+derby	413	-731	-20	-16
+derby	398	-1049	-28	-24
 dettelbach	498	102
 dhekiajuli	267	925
 dimishiq	335	363
 divjake	410	195
 dohazāri	222	921
-donetsk	480	378
+donetsk	480	378	8	12
+donetsk	483	400	12	12
 donovans	475	-528
 doornkop	-256	294
 downsview-roding-cfb	437	-795
@@ -189,14 +200,18 @@ ghlin	505	39
 gi-chhun-chhi	278	1144
 gilmer	327	-949
 girga	263	319
-glasgow	559	-43
+glasgow	559	-43	0	4
+glasgow	370	-859	-24	-20
+glasgow	396	-757	-20	-16
 glenolden	399	-753
 god	477	191
 goekcebey	413	321
 gold river	386	-1212
 gomez plata	67	-752
 gorzów wielkopolski	527	152
-granada	372	-36
+granada	372	-36	4	8
+granada	119	-860	-24	-24
+granada	35	-737	-20	-20
 grand-couronne	494	10
 grenade	438	13
 grybow	496	209
@@ -207,7 +222,8 @@ gursahaiganj	271	797
 gushikawa	264	1279
 gwangjugwang-yeogsi	352	1269
 ha'iphanga	209	1067
-haidarabada	174	785
+haidarabada	174	785	22	22
+haidarabada	254	684	20	20
 halstead	519	6
 halwāra	307	756
 haukilahti	602	248
@@ -295,10 +311,12 @@ las cortes	404	-37
 laurelwood	435	-806
 le hochet	-201	575
 lede	510	40
-leer	532	75
+leer	532	75	4	8
+leer	83	301	8	8
 lei tung estate	222	1142
 lempdes	458	32
-lewisburg	354	-868
+lewisburg	354	-868	-24	-20
+lewisburg	410	-769	-20	-16
 lexington park	383	-765
 lichtenvoorde	520	66
 lienz	468	128
@@ -564,7 +582,10 @@ st ives	502	-55
 starokozache	463	300
 stavrovo	561	400
 steinen	476	77
-sterling	390	-774
+sterling	390	-774	-20	-16
+sterling	418	-897	-24	-20
+sterling	406	-1032	-28	-24
+sterling	605	-1508	-36	-32
 sturtevant	427	-879
 suchindram	82	775
 sugarmill woods	287	-825
@@ -601,14 +622,16 @@ tolland	419	-724
 tonantins	-29	-678
 torrejon de ardoz	405	-35
 totowa	409	-742
-trento	461	111
+trento	461	111	4	8
+trento	80	1261	32	32
 trudivskyi	479	376
 tsingyünhsien	237	1130
 tsushima	352	1367
 tumasik	13	1039
 tuong mai	210	1059
 turgutreis	370	273
-tuxpan	196	-1034
+tuxpan	196	-1034	-24	-24
+tuxpan	219	-1053	-28	-28
 tây đằng	212	1054
 ténenkou	145	-49
 tûng-kón-sṳ	230	1137
@@ -628,13 +651,15 @@ uttiramerur	126	798
 uusikaupunki	608	214
 uzda	535	272
 vadnagar	238	726
-vail	320	-1107
+vail	320	-1107	-28	-28
+vail	396	-1064	-28	-24
 varsó	522	210
 vicentinopolis	-177	-498
 vikhorevka	561	1012
 vila maria	-235	-466
 villa de el carmen tequexquitla	193	-977
-villa mercedes	-374	-720
+villa mercedes	-374	-720	-12	-16
+villa mercedes	-337	-655	-12	-12
 villa sarmiento	-346	-586
 vinarborg	482	164
 vinica	419	225
@@ -649,7 +674,9 @@ wilderness	-340	226
 winter garden	286	-816
 wintzenheim	481	73
 wo che	224	1142
-woodbridge	337	-1178
+woodbridge	337	-1178	-32	-28
+woodbridge	406	-743	-20	-16
+woodbridge	521	13	0	4
 wrocław	511	170
 wurtulla	-268	1531
 wŏnju	374	1279

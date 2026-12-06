@@ -23,10 +23,13 @@ amānpur	277	787
 an hà	156	1085
 ang-sang	411	1230
 anniston	337	-858
-anta	252	763
+anta	252	763	22	22
+anta	413	-86	0	4
+anta	-135	-721	-20	-20
 antalia	369	307
 antananalibo	-189	475
-antioch	380	-1218
+antioch	380	-1218	-32	-28
+antioch	425	-881	-24	-20
 apollo beach	278	-824
 ar riyadh	247	467
 ar riyādh	247	467
@@ -84,7 +87,8 @@ borūjen	320	513
 bourbonnais	412	-879
 brazilija shaary	-158	-479
 broitzem	522	105
-brunswick	412	-818
+brunswick	412	-818	-20	-16
+brunswick	-378	1450	44	40
 bugana	80	76
 bukureshta	444	261
 bulanash	573	620
@@ -198,7 +202,11 @@ ferencvaros	475	191
 finchley	516	-2
 finkenwerder	535	99
 floral park	407	-737
-florence	438	112
+florence	438	112	4	8
+florence	348	-877	-24	-20
+florence	342	-798	-20	-16
+florence	330	-1114	-28	-28
+florence	440	-1241	-32	-28
 flores de goiás	-145	-470
 fontaine-lès-dijon	473	50
 františkovy lázně	501	124
@@ -316,7 +324,8 @@ korchuvate	504	306
 kotapārh	191	823
 kovai	110	770
 kranshoek	-341	233
-krasnogorskiy	546	612
+krasnogorskiy	546	612	20	20
+krasnogorskiy	562	483	12	12
 krasnozavodsk	564	382
 krya vrysi	407	223
 kuluncak	389	377
@@ -339,7 +348,8 @@ lamorlaye	492	24
 lanyang	195	1097
 lapu'i	298	527
 las matas	406	-39
-laval	456	-737
+laval	456	-737	-20	-16
+laval	481	-8	4	8
 lavena ponte tresa	460	89
 le camas	433	54
 le pont-de-claix	451	57
@@ -379,7 +389,8 @@ marum	531	63
 masal	374	491
 mata grande	-91	-377
 matiguás	128	-855
-matina	-139	-428
+matina	-139	-428	-12	-12
+matina	245	396	12	12
 matsutō	365	1366
 mattoon	395	-884
 mavoor	113	759
@@ -396,7 +407,8 @@ merauke	-85	1404
 mercerville	402	-747
 mettmann	513	70
 mezobereny	468	210
-mikhaylovsk	451	420
+mikhaylovsk	451	420	12	12
+mikhaylovsk	564	591	20	20
 mila doce	262	-980
 milicz	515	173
 mios	446	-9
@@ -407,7 +419,9 @@ mishkovo-pohorilove	470	321
 mitraon	286	769
 mo'ili'ili	213	-1578
 moneteau	478	36
-monroe	325	-921
+monroe	325	-921	-24	-20
+monroe	350	-805	-20	-16
+monroe	479	-1220	-32	-28
 monterrey i nuevo león	257	-1003
 montesson	489	21
 montoro superiore	408	148
@@ -444,7 +458,8 @@ nishino	342	1354
 noeykkioe	602	247
 north ferriby	537	-5
 nova esperança do sudoeste	-259	-533
-nova olímpia	-148	-573
+nova olímpia	-148	-573	-16	-16
+nova olímpia	-235	-531	-12	-12
 novogornyy	556	608
 novovorontsovka	475	339
 ntui	44	116
@@ -477,7 +492,8 @@ perumpāvūr	101	765
 petalcingo	172	-924
 pfutsero	256	943
 picayune	305	-897
-picos	-71	-415
+picos	-71	-415	-12	-12
+picos	151	-236	-4	-4
 piniks	334	-1121
 pipar	264	735
 piravam	99	765
@@ -514,13 +530,18 @@ red bluff	402	-1222
 reforma	179	-932
 ridgeland	324	-901
 rincon de romos	222	-1023
-ripon	541	-15
-riverdale	336	-844
+ripon	541	-15	0	4
+ripon	377	-1211	-32	-28
+ripon	438	-888	-24	-20
+riverdale	336	-844	-20	-16
+riverdale	416	-876	-24	-20
+riverdale	412	-1120	-28	-24
 robstown	278	-977
 rock forest	454	-720
 rodi	-6	345
 romaniv	501	279
-rondon	-234	-528
+rondon	-234	-528	-12	-12
+rondon	515	-1	0	4
 rosate	453	90
 rosstal	494	109
 rostov-donyl	472	397
@@ -590,8 +611,10 @@ soeda	336	1309
 sofiyivska borschagivka	504	304
 soldato-aleksandrovskoye	443	438
 srīvardhan	180	730
-stamford	411	-735
-strelka	581	930
+stamford	411	-735	-20	-16
+stamford	526	-5	0	4
+strelka	581	930	28	28
+strelka	452	373	12	12
 sullana	-49	-807
 sultandagi	385	312
 sulzbach	493	71
@@ -610,7 +633,8 @@ taman desa	31	1017
 tangeri	358	-58
 taourirt	344	-29
 tapioszentmarton	473	197
-tata	477	183
+tata	477	183	4	8
+tata	297	-80	4	4
 tatsugō	284	1296
 tendūkheda	234	795
 terzigno	408	145
@@ -645,7 +669,8 @@ udel'naya	556	380
 ugleural'skiy	589	576
 ulianópolis	-37	-475
 uncha sawana	296	770
-university heights	521	-1066
+university heights	521	-1066	-24	-24
+university heights	409	-739	-20	-16
 urangan	-253	1529
 urucuca	-146	-393
 uryupinsk	508	420
@@ -685,7 +710,8 @@ west palm beach	267	-801
 weston-pellam park	437	-795
 westphalia	388	-768
 winschoten	531	70
-woodburn	451	-1229
+woodburn	451	-1229	-32	-28
+woodburn	388	-772	-20	-16
 woodfin	356	-826
 wu-lu-mu-ch’i-shih	438	876
 wuhing	309	1201

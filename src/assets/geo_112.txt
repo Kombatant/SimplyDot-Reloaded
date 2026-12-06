@@ -35,7 +35,8 @@ arekusandoria	312	299
 aricagua	102	-639
 artem	434	1322
 asakusa	357	1398
-ascension	-157	-631
+ascension	-157	-631	-16	-16
+ascension	311	-1080	-28	-24
 asfarvarin	359	497
 asjchabat	380	584
 atamaría	376	-8
@@ -94,7 +95,8 @@ budipuram	100	774
 buehnos ajres	-346	-584
 buende	522	86
 bumpe	79	-119
-burbank	342	-1183
+burbank	342	-1183	-32	-28
+burbank	417	-878	-24	-20
 buthidaung town	209	925
 béguédo	118	-7
 bāqa el gharbīya	324	350
@@ -130,7 +132,8 @@ cucujaes	409	-85
 cuorgne	454	77
 curtea de arges	451	247
 czjadin	314	1212
-cáceres	395	-64
+cáceres	395	-64	4	8
+cáceres	-161	-577	-16	-16
 cármenes	404	-37
 córdoba i argentina	-314	-642
 daejeon-si	364	1274
@@ -152,7 +155,8 @@ diyarıbakır	379	402
 docklands	-378	1450
 doftana	452	258
 donji miholjac	458	182
-dordrecht	518	47
+dordrecht	518	47	4	8
+dordrecht	-314	270	8	8
 drogichin	522	252
 dumbrăveni	462	246
 dylym	431	466
@@ -209,7 +213,8 @@ glen burnie	392	-766
 gohānd	257	795
 gokwe	-182	289
 gospic	445	154
-grabo	49	-75
+grabo	49	-75	0	0
+grabo	578	123	4	8
 grass valley	392	-1211
 great wakering	516	8
 grevená	401	214
@@ -217,7 +222,8 @@ grottammare	430	139
 guaranésia	-213	-468
 guitiriz	432	-79
 guledagudda	161	758
-gwang jw	231	1132
+gwang jw	231	1132	32	32
+gwang jw	352	1269	36	36
 gwangzhw	231	1132
 gwayakil	-22	-799
 gwwʼlywr	262	782
@@ -292,7 +298,8 @@ keirao bitra	247	940
 kemecse	481	218
 kencong	-83	1134
 kfar saba	322	349
-khalilabad	268	831
+khalilabad	268	831	22	22
+khalilabad	353	583	14	14
 khambhāliya	222	697
 khurja	283	779
 khuy	386	450
@@ -309,7 +316,8 @@ kollo	133	23
 konakli mahallesi	399	441
 korosten	510	286
 korsun-shevchenkivskyi	494	313
-kota	252	758
+kota	252	758	22	22
+kota	349	1372	36	36
 kotel	429	264
 kottavalasa	179	832
 koyamputtur	110	770
@@ -345,7 +353,9 @@ leopoldo de bulhoes	-166	-487
 lezoux	458	34
 liberation	437	73
 liffré	482	-15
-lima	-120	-770
+lima	-120	-770	-20	-20
+lima	407	-841	-20	-16
+lima	-340	-592	-12	-12
 lin yi shi	351	1183
 linda-a-velha	387	-92
 lisen	492	167
@@ -354,7 +364,8 @@ loehne	522	87
 longsight	535	-22
 longton	530	-21
 lorquí	381	-13
-loveland	404	-1051
+loveland	404	-1051	-28	-24
+loveland	393	-843	-20	-16
 ludwigslust	533	115
 luo he shi	336	1140
 luohuang	293	1064
@@ -432,7 +443,8 @@ nokha	276	735
 norbury	514	-1
 norfolk county	428	-804
 notre-dame du mont	433	54
-nova união	-109	-626
+nova união	-109	-626	-16	-16
+nova união	-197	-436	-12	-12
 novate milanese	455	91
 novobureyskiy	498	1299
 nuuanu - punchbowl	213	-1578
@@ -465,7 +477,8 @@ pert	-320	1159
 phumi anhchaeum	118	1057
 piaçabuçu	-104	-364
 pingyang	390	1258
-pleasanton	377	-1219
+pleasanton	377	-1219	-32	-28
+pleasanton	290	-985	-24	-20
 poladpur	180	735
 porangaba	-232	-481
 poretskoye	552	463
@@ -476,7 +489,8 @@ prág	501	144
 pskov	578	283
 pu'an	320	1055
 pudunagaram	107	767
-pueblo	383	-1046
+pueblo	383	-1046	-28	-24
+pueblo	190	-982	-24	-24
 puehbla-de-saragosa	190	-982
 puerto asis	5	-765
 pui o	222	1140
@@ -493,7 +507,8 @@ radviliskis	558	235
 rajgangpur	222	846
 rajpipla	219	735
 raková	494	187
-rath	256	796
+rath	256	796	22	22
+rath	509	71	4	8
 recreio	-215	-425
 redencao	-80	-500
 retalhuleu	145	-917
@@ -529,7 +544,8 @@ san martin de los andes	-402	-714
 san pawlo	-235	-466
 san sebastiano	457	103
 san sebastiano al vesuvio	408	144
-sandur	151	765
+sandur	151	765	22	22
+sandur	618	-68	0	4
 santa cruz xoxocotlán	170	-967
 santa margherita ligure	443	92
 santiago de león de caracas	105	-669
@@ -543,7 +559,8 @@ saw palw	-235	-466
 schlitz	507	96
 sebastiao laranjeiras	-146	-429
 sedeh lanjān	324	513
-selkirk	501	-969
+selkirk	501	-969	-24	-20
+selkirk	555	-28	0	4
 semporna	45	1186
 sendamangalam	113	782
 sendzenas	225	1141
@@ -575,7 +592,8 @@ souma	365	29
 south holland	416	-876
 southeast arcadia	272	-819
 souto soares	-121	-416
-springdale	362	-941
+springdale	362	-941	-24	-20
+springdale	399	-750	-20	-16
 srinagar	341	748
 stadskanaal	530	70
 stara vyzhivka	514	244
@@ -599,7 +617,8 @@ sông cầu	135	1092
 sōsa	357	1406
 t'ai-hsien	325	1199
 tabreze	381	463
-tabuk	284	366
+tabuk	284	366	12	12
+tabuk	174	1214	32	32
 taguatinga	-158	-481
 takalghat	209	789
 talaigua viejo	93	-746
@@ -660,7 +679,8 @@ warichaphum	173	1036
 wattignies	506	30
 wesley hills	412	-741
 west covina	341	-1179
-westmont	339	-1183
+westmont	339	-1183	-32	-28
+westmont	418	-880	-24	-20
 whitchurch	515	-32
 willington	547	-17
 willows	395	-1222

@@ -81,7 +81,11 @@ belágua	-32	-435
 benalmadena	366	-46
 benátky nad jizerou	503	148
 berut	339	355
-bethlehem	-282	283
+bethlehem	-282	283	8	8
+bethlehem	406	-754	-20	-16
+bethlehem	317	352	8	12
+bethlehem	-377	1761	52	48
+bethlehem	-15	-485	-12	-12
 beulwisel	509	43
 bhander	257	787
 bharweli	218	802
@@ -96,14 +100,16 @@ boekel	516	57
 boké	109	-143
 bolānīkhodān	221	853
 bopfingen	489	104
-bori	209	790
+bori	209	790	22	22
+bori	47	74	4	4
 borj mejen bel abbès	348	85
 borkheri	209	790
 borough of queens	407	-738
 boughton	532	-10
 boujdour	261	-145
 brandermill	374	-776
-brest	521	237
+brest	521	237	12	12
+brest	484	-45	4	8
 brooke	-3	353
 bryzbyn	-275	1530
 brønderslev	573	99
@@ -122,7 +128,8 @@ būdipuram	100	774
 bỉm sơn	201	1059
 cabinteely	533	-62
 calasparra	382	-17
-california	383	-765
+california	383	-765	-20	-16
+california	-237	-514	-12	-12
 cambre	433	-83
 campo mourão	-240	-524
 capitol gateway	389	-769
@@ -188,7 +195,8 @@ devizes	514	-20
 dhali	105	772
 dibrugarh	275	949
 dimishku	335	363
-dimitrovgrad	542	496
+dimitrovgrad	542	496	16	16
+dimitrovgrad	420	256	8	12
 disina	115	99
 djelfa	347	33
 djidjikro	53	-49
@@ -255,7 +263,8 @@ golshahr	335	505
 gorgān	368	544
 gose	344	1357
 gotokuji	357	1396
-graca	387	-91
+graca	387	-91	0	4
+graca	-40	-408	-12	-12
 grândola	382	-86
 guangdžov	231	1132
 guangshun	294	1055
@@ -270,7 +279,8 @@ gwayakywl	-22	-799
 gyula	466	213
 güzelçamlı	377	272
 hagatna	135	1447
-haiderabado	174	785
+haiderabado	174	785	22	22
+haiderabado	254	684	20	20
 hajdúszoboszló	474	214
 hamburg-nord	536	100
 hangcsou	303	1202
@@ -309,7 +319,8 @@ jacarezinho	-232	-500
 jafarpur kalan	286	769
 jarny	492	59
 jawala mukhi	319	763
-jebel	396	542
+jebel	396	542	20	20
+jebel	456	212	8	12
 jendouba	365	88
 jequiá da praia	-100	-360
 jeronimos	404	-37
@@ -359,7 +370,8 @@ kiryu	364	1393
 kishni	270	793
 knarvik	605	53
 knittelfeld	472	148
-koge	555	122
+koge	555	122	4	8
+koge	354	1343	36	36
 koimbatur	110	770
 konstantinapoly	410	289
 koraput	188	827
@@ -380,7 +392,8 @@ kédougou	126	-122
 kālānwāli	298	750
 kōta	349	1372
 kūrūnī	295	525
-laguna	384	-1214
+laguna	384	-1214	-32	-28
+laguna	-285	-488	-12	-12
 lake sebu	62	1247
 lakes	616	-1493
 lang bu er shi	257	893
@@ -560,7 +573,8 @@ rum	473	114
 rybnoye	547	395
 ryhill	536	-14
 ráckeve	472	189
-sabang	59	953
+sabang	59	953	28	28
+sabang	147	1203	32	32
 sabiñánigo	425	-4
 sagpon	132	1237
 saint ann's bay	184	-772
@@ -619,7 +633,8 @@ sint-pieters-leeuw	508	42
 slupca	523	179
 smirna	384	271
 so uk estate	223	1142
-sobrado	-93	-408
+sobrado	-93	-408	-12	-12
+sobrado	412	-85	0	4
 sonseca	397	-40
 soresina	453	99
 sorokino	538	849
@@ -675,7 +690,8 @@ tsuyama	351	1340
 ts’khinvali	422	440
 tunceli	391	395
 turlock	375	-1208
-tuzla	445	187
+tuzla	445	187	4	8
+tuzla	440	286	8	12
 tynda	551	1247
 tzu-kung-shih	293	1048
 uffa	547	560
@@ -705,7 +721,12 @@ walferdange	497	61
 wambel	515	75
 wausau	450	-896
 weida	508	121
-west end	493	-1231
+west end	493	-1231	-32	-28
+west end	475	-528	-14	-10
+west end	267	-790	-20	-16
+west end	515	-1	0	4
+west end	-275	1530	40	40
+west end	-404	1756	52	48
 west plains	367	-919
 west sayville	407	-731
 white center	475	-1224
@@ -714,7 +735,8 @@ wickliffe	416	-815
 wieden	482	164
 wiesbaden	501	82
 wingerworth	532	-14
-winston	280	-820
+winston	280	-820	-20	-16
+winston	431	-1234	-32	-28
 wnzhw	280	1207
 wolgograd	487	445
 wujing	364	1184

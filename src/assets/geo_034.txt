@@ -24,7 +24,8 @@ alandur	130	802
 aleksandryja	312	299
 aleksandrów kujawski	529	187
 aleksinac	435	217
-algeciras	361	-55
+algeciras	361	-55	4	8
+algeciras	25	-753	-20	-20
 algir	367	31
 allendorf	510	87
 almyros	392	228
@@ -34,7 +35,8 @@ alziir	367	31
 an nu‘mānīyah	326	454
 anandpar	223	708
 andrychow	499	193
-angelopolis	341	-1182
+angelopolis	341	-1182	-32	-28
+angelopolis	190	-982	-24	-24
 angermuende	530	140
 anka	121	59
 antonio cardoso	-124	-391
@@ -71,7 +73,8 @@ balma	436	15
 bamendjou	54	103
 ban siphom	196	1008
 banī suwayf al jadīdah	290	311
-barcarena	-15	-486
+barcarena	-15	-486	-12	-12
+barcarena	387	-93	0	4
 barili	101	1235
 barkelone	414	22
 bautouo	407	1098
@@ -213,10 +216,13 @@ eremankono	59	-50
 erskine	559	-45
 everton park	-274	1530
 eynesil	411	391
-faridpur	236	898
+faridpur	236	898	24	24
+faridpur	282	795	22	22
 federal heights	399	-1050
 fiche	98	387
-fontana	341	-1174
+fontana	341	-1174	-32	-28
+fontana	-274	-590	-12	-12
+fontana	360	142	4	8
 forked river	398	-742
 formiga	-205	-454
 frouard	488	61
@@ -241,7 +247,8 @@ gohand	257	795
 goi-geng	231	1096
 golden glades	259	-802
 golpāyegān	335	503
-gopālganj	265	844
+gopālganj	265	844	22	22
+gopālganj	232	901	24	24
 gornopravdinsk	600	699
 gotemba	353	1389
 governador celso ramos	-273	-486
@@ -322,7 +329,9 @@ kangding	300	1020
 kangdong-up	391	1261
 kannur	119	754
 karaaul	489	793
-kenton	-337	266
+kenton	-337	266	8	8
+kenton	406	-836	-20	-16
+kenton	456	-1227	-32	-28
 keur médoune	148	-159
 khabarābād	355	511
 khurin	354	516
@@ -430,7 +439,8 @@ moelnlycke	577	121
 moirans	453	56
 mokwa	93	51
 molinella	446	117
-mombaça	-57	-396
+mombaça	-57	-396	-12	-12
+mombaça	-41	397	12	12
 mondaí	-271	-534
 monselice	452	117
 montignies-sur-sambre	504	45
@@ -486,7 +496,8 @@ nāngloi jāt	287	771
 nīmāj	261	740
 oderzo	458	125
 oedheim	492	93
-ogden	412	-1120
+ogden	412	-1120	-28	-24
+ogden	343	-778	-20	-16
 olho d’água das cunhãs	-41	-451
 olvera	369	-53
 orai	260	795
@@ -510,7 +521,8 @@ pomezia	417	125
 port louis	-202	575
 potiraguá	-156	-399
 puerto cabello	105	-680
-puerto escondido	159	-971
+puerto escondido	159	-971	-24	-24
+puerto escondido	92	-801	-20	-20
 pushun	305	1076
 qalansuwa	323	350
 qaşabeh-e karaj	358	510
@@ -526,7 +538,8 @@ rawatsar	293	744
 rawtenstall	537	-23
 razgrad	435	265
 rechytsa	524	304
-rehoboth	-233	171
+rehoboth	-233	171	8	8
+rehoboth	418	-712	-20	-16
 reserva do iguacu	-258	-520
 riacho dos cavalos	-64	-377
 ried im innkreis	482	135
@@ -551,7 +564,8 @@ salah bey	359	53
 san antonio acahualco	193	-998
 san diego country estates	330	-1168
 san gaspar tlahuelilpan	192	-995
-san jorge	-319	-619
+san jorge	-319	-619	-12	-12
+san jorge	115	-858	-24	-24
 san juan tuxco	193	-985
 san pedro de la paz	-368	-731
 sanayi	396	441
@@ -659,7 +673,11 @@ uren’	575	458
 urumchy	438	876
 uzunköprü	413	267
 vadakarai kil pidagai	90	773
-valencia	102	-680
+valencia	102	-680	-16	-16
+valencia	395	-4	4	8
+valencia	344	-1186	-32	-28
+valencia	-10	-794	-20	-20
+valencia	101	1236	32	32
 van	385	434
 vazzola	458	124
 velky saris	490	212
@@ -684,8 +702,10 @@ wesselsbron	-279	264
 west hoxton	-339	1508
 westerly	414	-718
 wetter	514	74
-wharton	399	-752
-white house	365	-867
+wharton	399	-752	-20	-16
+wharton	293	-961	-24	-20
+white house	365	-867	-24	-20
+white house	336	-76	4	4
 white meadow lake	409	-745
 whitefield	536	-23
 wiedeń	482	164

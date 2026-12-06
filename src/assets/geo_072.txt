@@ -115,7 +115,8 @@ cambara	-230	-501
 canteleu	494	10
 carencro	303	-920
 caririacu	-70	-393
-cary	358	-788
+cary	358	-788	-20	-16
+cary	422	-882	-24	-20
 casal di principe	410	141
 casgyn	378	615
 cassolnovo	454	88
@@ -142,9 +143,11 @@ chitungwiza	-180	311
 choudwar	205	859
 ch’eng-tu-shih	307	1041
 cixi shi	302	1212
-columbia city	476	-1223
+columbia city	476	-1223	-32	-28
+columbia city	412	-855	-20	-16
 comana	442	261
-compostela	77	1261
+compostela	77	1261	32	32
+compostela	212	-1049	-28	-28
 conde	-118	-376
 converse	295	-983
 coscomatepec de bravo	191	-970
@@ -159,7 +162,8 @@ daegu kóng-he̍k-chhī	359	1286
 damyang	353	1270
 dapoli	178	732
 darling	-334	184
-daye	301	1150
+daye	301	1150	32	32
+daye	99	383	12	12
 dayr dibwan	319	353
 debak	16	1114
 dechy	504	31
@@ -188,7 +192,8 @@ eagle ridge	493	-1228
 east porterville	361	-1190
 elizabethton	363	-822
 engen	479	88
-epping	-376	1450
+epping	-376	1450	44	40
+epping	517	1	0	4
 eqlid	309	527
 erkner	524	138
 ermont	490	23
@@ -234,7 +239,8 @@ hakunila	603	251
 hanjia	293	1082
 hanoi	210	1058
 hatcho-muta	332	1304
-heritage park	435	-804
+heritage park	435	-804	-20	-16
+heritage park	499	-973	-24	-20
 hiong-geng	223	1142
 hohoe	72	5
 hollis	407	-738
@@ -267,7 +273,8 @@ iúna	-203	-415
 johannisthal	524	135
 jumla	293	822
 jūjīl	326	515
-kabul	345	692
+kabul	345	692	18	18
+kabul	329	352	8	12
 kafin hausa	122	99
 kahama	-38	326
 kahrīz	344	471
@@ -304,7 +311,8 @@ kolomna	551	388
 kope	347	1352
 kopengagen	557	126
 korntal	488	91
-kotah	302	670
+kotah	302	670	20	20
+kotah	252	758	22	22
 kotra	258	793
 kottāram	81	775
 kotār	247	810
@@ -324,7 +332,8 @@ káhira	301	312
 kütsing	255	1038
 kōttayam	118	755
 la bassée	505	28
-labuan	53	1152
+labuan	53	1152	32	32
+labuan	-64	1058	28	28
 lady grey	-307	272
 laensi-pakila	602	249
 lahorium	316	744
@@ -337,7 +346,8 @@ leca da palmeira	412	-87
 leesburg	391	-776
 leisure world	391	-771
 letohrad	500	165
-lewiston	441	-702
+lewiston	441	-702	-20	-16
+lewiston	464	-1170	-32	-28
 lexiu	347	1031
 liberte	223	1141
 licab	155	1208
@@ -358,7 +368,8 @@ mabama	-51	325
 macas	-23	-781
 macka	408	396
 madrit	404	-37
-magadi	130	772
+magadi	130	772	22	22
+magadi	-19	363	12	12
 maguan	351	1060
 maharajgani	261	845
 maidenbower	511	-2
@@ -367,7 +378,10 @@ malakaibo	106	-716
 mambore	-243	-525
 manacapuru	-33	-606
 mangatarem	158	1203
-mansfield	531	-12
+mansfield	531	-12	0	4
+mansfield	326	-971	-24	-20
+mansfield	408	-825	-20	-16
+mansfield	-275	1531	40	40
 mansidão	-107	-440
 marasesti	459	272
 markaz-e woluswalī-ye āchīn	341	707
@@ -378,7 +392,8 @@ maur	301	752
 mawmng	217	1109
 maykop	446	401
 mayydwgry	118	132
-meda	457	92
+meda	457	92	4	8
+meda	410	-73	0	4
 medinipur	224	873
 mehndāwal	270	831
 melchendorf	510	111
@@ -386,8 +401,11 @@ mendon	421	-716
 meng'a	222	1004
 mery-sur-oise	491	22
 mexico d.f.	194	-991
-miami	258	-802
-middelburg	-258	295
+miami	258	-802	-20	-16
+miami	369	-949	-24	-20
+miami	-281	1534	40	40
+middelburg	-258	295	8	8
+middelburg	515	36	4	8
 midnapore	509	-1141
 miguel calmon	-114	-406
 mile	114	408
@@ -419,7 +437,8 @@ nalbari	264	914
 namīn	384	485
 nancin	321	1188
 nanya	311	1081
-napier	-395	1769
+napier	-395	1769	52	48
+napier	-345	199	8	8
 navapur	212	738
 navlya	528	345
 nayroobi	-13	368
@@ -431,7 +450,8 @@ new york	407	-740
 ngiu̍k-lìm-sṳ	226	1101
 nicoya	102	-855
 niederkruchten	512	62
-nikel	694	302
+nikel	694	302	12	12
+nikel	414	197	4	8
 ningsia-hsien	385	1063
 ninohe	403	1413
 nishihara	263	1277
@@ -473,7 +493,10 @@ palm city	272	-803
 palmetto estates	256	-804
 panchla	225	881
 pandino	454	96
-paradise	361	-1151
+paradise	361	-1151	-32	-28
+paradise	475	-529	-14	-10
+paradise	107	-614	-16	-16
+paradise	-349	1387	42	38
 pardés ẖanna karkur	325	350
 pareo	256	848
 pariaguán	88	-647
@@ -481,7 +504,9 @@ pativilca	-107	-778
 paula freitas	-262	-509
 pedro gomes	-181	-546
 penonome	85	-804
-perth	-320	1159
+perth	-320	1159	32	32
+perth	564	-34	0	4
+perth	449	-762	-20	-16
 perugorría	-293	-586
 pesta	475	191
 pethāpur	233	727
@@ -530,7 +555,8 @@ reynosa	261	-983
 richmond hill	439	-794
 riedenburg	490	117
 rio nte tzaneiro	-229	-432
-rockdale	-340	1511
+rockdale	-340	1511	44	40
+rockdale	307	-970	-24	-20
 roeland park	390	-946
 rogoźno	528	170
 romford	516	2
@@ -542,7 +568,8 @@ rájpur	212	816
 río cauto	206	-769
 sa-erh-t'u	466	1250
 safaga	267	339
-saint andrews	340	-811
+saint andrews	340	-811	-20	-16
+saint andrews	563	-28	0	4
 saint-pourçain-sur-sioule	463	33
 saint-rémy-de-provence	438	48
 saint-étienne	454	44
@@ -557,11 +584,16 @@ san pablo huixtepec	168	-968
 san sebastián el grande	205	-1034
 sangonera la verde	379	-12
 santa eulalia de roncana	416	22
-santa lucia	279	-155
+santa lucia	279	-155	0	4
+santa lucia	-315	-685	-12	-12
+santa lucia	103	-750	-20	-20
+santa lucia	154	1205	32	32
+santa lucia	420	127	4	8
 santa maría xonacatepec	191	-981
 santiago de guayaquil	-22	-799
 sao joao del rei	-211	-443
-sao romao	-164	-451
+sao romao	-164	-451	-12	-12
+sao romao	404	-77	0	4
 saraburi	145	1009
 saraikela	227	859
 satalia	369	307
@@ -584,7 +616,8 @@ sharingol	492	1064
 shar’ya	584	455
 shchëkino	540	375
 sherpur	250	900
-shikarpur	280	686
+shikarpur	280	686	20	20
+shikarpur	283	780	22	22
 shimanovsk	520	1277
 shyamnagar	228	884
 siegfriedviertel	523	105
@@ -689,7 +722,8 @@ xexeu	-88	-356
 xintian	307	1084
 yai-hsien	183	1095
 yardimli	389	482
-yaroslavskiy	559	377
+yaroslavskiy	559	377	12	12
+yaroslavskiy	442	1322	40	40
 yeravana pranta	402	445
 yida	215	392
 yildizeli	399	366

@@ -6,7 +6,8 @@ afurada de baixo	411	-86
 aguas de lindoia	-225	-466
 al fūlah	117	284
 alcañiz	410	-1
-alcobaca	-175	-392
+alcobaca	-175	-392	-12	-12
+alcobaca	396	-90	0	4
 aleshtar	339	483
 allouez	445	-880
 almdynt almnwrh	245	396
@@ -21,7 +22,9 @@ amboli	213	730
 amrtasarah	316	749
 anjan	361	1144
 anjur	106	762
-annandale	388	-772
+annandale	388	-772	-20	-16
+annandale	-339	1512	44	40
+annandale	-193	1468	40	40
 anqrt	399	329
 antratsyt	481	391
 apetatitlán antonio carbajal	193	-982
@@ -51,7 +54,8 @@ bangangté	51	105
 banjul nding	134	-167
 baranaku'ila	110	-748
 barigarh	252	800
-barsana	276	774
+barsana	276	774	22	22
+barsana	478	241	8	12
 beaune	470	48
 bech	482	164
 behror	279	763
@@ -99,7 +103,13 @@ caluquembe	-139	144
 campestre do maranhao	-62	-474
 campia turzii	466	239
 canary wharf	515	0
-candelaria	139	1214
+candelaria	139	1214	32	32
+candelaria	-297	-528	-12	-12
+candelaria	284	-164	0	4
+candelaria	34	-763	-20	-20
+candelaria	184	-662	-16	-16
+candelaria	227	-830	-20	-16
+candelaria	182	-910	-24	-24
 canet de mar	416	26
 cantley	456	-758
 capiatá	-254	-574
@@ -108,7 +118,8 @@ carrazeda de anciaes	412	-73
 cataraqui north	443	-766
 caxingó	-34	-419
 ceniግdu	307	1041
-centenario	-388	-681
+centenario	-388	-681	-12	-12
+centenario	-95	-775	-20	-20
 cerro de san antonio	103	-749
 ch'ang-te	290	1117
 chandarun	269	743
@@ -130,9 +141,14 @@ clarksdale	342	-906
 coconut grove	257	-803
 cohasset	422	-708
 coishco	-90	-786
-colón	94	-799
+colón	94	-799	-20	-20
+colón	227	-809	-20	-16
+colón	80	-723	-16	-16
+colón	-322	-581	-12	-12
+colón	99	-842	-24	-24
 comber	545	-57
-como	458	91
+como	458	91	4	8
+como	-320	1159	32	32
 conceicao	-76	-385
 conceição do coité	-116	-393
 coronel marcelino maridueña	-22	-794
@@ -163,7 +179,8 @@ doda	331	755
 dokshytsy	549	278
 domsod	471	190
 donaghmede	534	-62
-dondo	-196	347
+dondo	-196	347	8	8
+dondo	-97	144	4	4
 drapetsóna	379	236
 drexel heights	321	-1110
 dunda	-81	342
@@ -192,17 +209,23 @@ fan-yü	231	1132
 fawkner	-377	1450
 fiorano	445	108
 firuraq	386	448
-flagstaff	352	-1117
+flagstaff	352	-1117	-28	-28
+flagstaff	-311	295	8	8
 florestal	-199	-444
 floriano	-68	-430
-folsom	387	-1212
+folsom	387	-1212	-32	-28
+folsom	399	-753	-20	-16
 fort saskatchewan	537	-1132
 francisco badaró	-170	-424
 fujieda	349	1383
 galesong	-53	1194
 gallneukirchen	484	144
 ganh hao	90	1054
-garden city	380	-1009
+garden city	380	-1009	-24	-20
+garden city	423	-833	-20	-16
+garden city	436	-1162	-28	-24
+garden city	492	-1231	-32	-28
+garden city	13	1039	32	32
 garupa	-275	-558
 ghanaur	303	766
 gignac-la-nerthe	434	52
@@ -303,7 +326,8 @@ kohtla-järve	594	273
 koira	219	852
 kolhāpur	167	742
 koscian	521	166
-koshu	357	1388
+koshu	357	1388	36	36
+koshu	231	1132	32	32
 kotturu	148	762
 koutiala	124	-55
 kouto	99	-64
@@ -430,7 +454,8 @@ nogoyá	-324	-598
 noi-geng	296	1051
 nokou	146	148
 north springfield	388	-772
-northgate	393	-846
+northgate	393	-846	-20	-16
+northgate	-349	1386	42	38
 northwest one	389	-770
 nouadhibou	209	-170
 nouvelle yorck	407	-740
@@ -524,7 +549,8 @@ raucesti	472	264
 reggiolo	449	108
 richland center	433	-904
 riesa	513	133
-rio tinto	412	-86
+rio tinto	412	-86	0	4
+rio tinto	-68	-351	-12	-12
 rio vermelho	-183	-430
 riposto	377	152
 rngpwr	257	893
@@ -550,7 +576,9 @@ sangāreddi	176	781
 sanmenxia	348	1112
 santa maria de belém do grão pará	-15	-485
 santa maria maddalena	449	116
-santa monica	340	-1185
+santa monica	340	-1185	-32	-28
+santa monica	154	1207	32	32
+santa monica	-276	-485	-12	-12
 santiago juxtlahuaca	173	-980
 sapperton	492	-1229
 saranap	379	-1221
@@ -564,7 +592,8 @@ saujon	457	-9
 schwabach	493	110
 semi	64	26
 serang	-61	1062
-sergeyevka	539	674
+sergeyevka	539	674	20	20
+sergeyevka	434	1334	40	40
 serranópolis	-183	-520
 serrita	-79	-393
 seye	208	-894
@@ -651,7 +680,9 @@ tyup	427	784
 uhingen	487	96
 ui-lam-chhi	345	1095
 ulladulla	-354	1505
-union city	376	-1220
+union city	376	-1220	-32	-28
+union city	408	-740	-20	-16
+union city	364	-891	-24	-20
 unzen	328	1302
 uriangato	201	-1012
 vadakku valliyūr	84	776
@@ -672,7 +703,10 @@ wading river	410	-728
 wangba	337	1050
 wanparti	164	781
 warendorf	520	80
-warrenton	-281	248
+warrenton	-281	248	8	8
+warrenton	387	-778	-20	-16
+warrenton	388	-911	-24	-20
+warrenton	462	-1239	-32	-28
 wejherowo	546	182
 wen zhou shi	280	1207
 west hillhurst	511	-1141
@@ -682,7 +716,10 @@ willisau	471	80
 winsford	532	-25
 wong sawang	138	1005
 woodcrest	339	-1174
-woodside	407	-739
+woodside	407	-739	-20	-16
+woodside	447	-635	-16	-12
+woodside	517	-4	0	4
+woodside	374	-1223	-32	-28
 wîhkwêntôwin	535	-1135
 xangai	312	1215
 xiaochangshan	392	1227
@@ -702,7 +739,8 @@ zhuangyuan	373	1208
 ābdān	281	518
 ĉangĉuno	439	1253
 īzad shahr	366	521
-şirvan	399	489
+şirvan	399	489	16	16
+şirvan	381	420	12	12
 štrpce	422	210
 ανταναναρίβο	-189	475
 бухарест	444	261

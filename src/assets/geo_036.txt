@@ -17,7 +17,8 @@ al jazīrah al ḩamrā’	257	558
 al manqaf	291	481
 al markhiyah	253	515
 al waheda	253	553
-alcântara	387	-92
+alcântara	387	-92	0	4
+alcântara	-24	-444	-12	-12
 alekipa	-164	-715
 ales	441	41
 alfredo v. bonfil	211	-868
@@ -35,7 +36,8 @@ anjartī	171	542
 ankan	223	1142
 anklesvar ina	216	730
 apizaco	194	-981
-ararat	399	447
+ararat	399	447	16	16
+ararat	-373	1429	44	40
 aravaca	405	-38
 areeiro	387	-91
 arehkipa	-164	-715
@@ -84,7 +86,8 @@ belém de são francisco	-88	-390
 bengalour	130	776
 besni	377	379
 bhan	266	677
-bharatpur	277	844
+bharatpur	277	844	23	23
+bharatpur	272	775	22	22
 bhit shah	258	685
 bhuj	233	697
 bible hill	454	-632
@@ -94,9 +97,12 @@ bleanianda	63	-57
 boghni	365	40
 bonaeropolis	-346	-584
 boquete	88	-824
-bor	564	441
+bor	564	441	12	12
+bor	441	221	4	8
+bor	62	316	8	8
 boradigah	389	487
-boston	424	-711
+boston	424	-711	-20	-16
+boston	530	0	0	4
 bozhou	339	1158
 brightlingsea	518	10
 brignais	457	48
@@ -113,7 +119,8 @@ caoqiao	343	1181
 caranavi	-158	-676
 cardano al campo	456	88
 carleton place	451	-761
-carmona	143	1211
+carmona	143	1211	32	32
+carmona	375	-56	4	8
 carnaxide	387	-92
 carshalton	514	-2
 carupano	107	-633
@@ -180,7 +187,8 @@ dongta	381	1063
 drăgăneşti-olt	442	245
 drăgăşani	446	243
 dumjor	226	882
-dumont	409	-740
+dumont	409	-740	-20	-16
+dumont	-212	-480	-12	-12
 dumra	266	855
 dusti	373	687
 dzaipuras	269	758
@@ -238,7 +246,9 @@ hadim	370	325
 haire lao	164	-143
 hakenfelde	526	132
 haleba	362	372
-hampton	370	-763
+hampton	370	-763	-20	-16
+hampton	514	-4	0	4
+hampton	-380	1450	44	40
 harduli	229	799
 harrai	226	792
 hasir	238	858
@@ -281,7 +291,8 @@ jalandhar	313	756
 jatoba	-92	-383
 jawad	246	749
 jayuya	182	-666
-jefferson city	386	-922
+jefferson city	386	-922	-24	-20
+jefferson city	361	-835	-20	-16
 jhol	260	689
 jinjang si	248	1186
 joaquin v. gonzalez	-251	-641
@@ -348,7 +359,8 @@ lan-cou	361	1038
 laneuveville-devant-nancy	487	62
 lat phrao	138	1006
 latehar	237	845
-lebrija	369	-61
+lebrija	369	-61	4	8
+lebrija	71	-732	-20	-20
 lençóis	-126	-414
 leobersdorf	479	162
 les abymes	163	-615
@@ -360,7 +372,8 @@ lillestrom	600	110
 limbe	40	92
 lintan chengguanzhen	347	1034
 liu-chou-shih	243	1094
-loanda	-229	-531
+loanda	-229	-531	-12	-12
+loanda	-88	132	4	4
 loc binh	218	1069
 lolodorf	32	107
 lonato	455	105
@@ -419,9 +432,11 @@ monreale	381	133
 monròvia	63	-108
 montalbano jonico	403	166
 montebello	340	-1181
-morales	28	-766
+morales	28	-766	-20	-20
+morales	155	-888	-24	-24
 moravče	461	147
-morden	514	-2
+morden	514	-2	0	4
+morden	492	-981	-24	-20
 morro agudo	-207	-481
 moszkva	558	376
 mounana	-14	132
@@ -461,7 +476,8 @@ noisiel	488	26
 nong truong tran phu	215	1047
 north bondi	-339	1513
 north east valley	-458	1705
-north sydney	-338	1512
+north sydney	-338	1512	44	40
+north sydney	462	-603	-16	-12
 novo oriente de minas	-174	-412
 ntungamo	-9	303
 nueva palmira	-339	-584
@@ -544,7 +560,9 @@ rreshen	418	199
 rudnya	549	311
 ruhuha	-23	301
 rumyantsevo	560	365
-ruse	438	260
+ruse	438	260	8	12
+ruse	-341	1508	44	40
+ruse	465	155	4	8
 rāwatbhāta	249	756
 saddlebrooke	325	-1109
 safadasht	357	508
@@ -553,7 +571,8 @@ saint stephens	358	-813
 saint-genis-les-ollieres	458	47
 salami	347	600
 san agustin de las juntas	170	-967
-san bernardo	-336	-707
+san bernardo	-336	-707	-12	-16
+san bernardo	-273	-607	-12	-12
 san gabriel tetzoyocán	188	-977
 san nicolas guadalupe	196	-1000
 san sebastian de aparicio	191	-982
@@ -562,7 +581,10 @@ sangay	312	1215
 sanri	237	855
 santa cruz del monte	198	-992
 santafé de bogotá	46	-741
-santo antonio	222	1135
+santo antonio	222	1135	32	32
+santo antonio	327	-169	0	4
+santo antonio	-63	-355	-12	-12
+santo antonio	16	74	0	0
 sao cristovao	-110	-372
 sao fidelis	-216	-417
 sapli	81	-30
@@ -671,7 +693,8 @@ uherske hradiste	491	175
 uirauna	-65	-384
 ujhani	280	790
 unhost	501	141
-university city	387	-903
+university city	387	-903	-24	-20
+university city	400	-752	-20	-16
 urdinarrain	-327	-589
 usti nad labem	507	140
 valkenswaard	514	55

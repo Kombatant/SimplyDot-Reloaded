@@ -4,13 +4,14 @@
 Inputs (download them first, see tools/README.md):
   ne_50m_land.geojson   Natural Earth 1:50m land polygons (public domain)
   cities5000.txt        GeoNames cities with population >= 5000 (CC BY 4.0)
+  timeZones.txt         GeoNames time zones with their January and July UTC offsets (CC BY 4.0)
 
 Outputs:
   src/assets/gl_*.png        globe images in Zepp's palette TGA format
-  src/assets/geo_NNN.txt     city -> latitude/longitude lookup, split into buckets
+  src/assets/geo_NNN.txt     city -> latitude/longitude (+ time zone offsets) lookup, split into buckets
   src/watchface/index.js     the GEO_MASK line is replaced with the 1-degree land mask
 
-Usage: python3 tools/build_globe.py ne_50m_land.geojson cities5000.txt
+Usage: python3 tools/build_globe.py ne_50m_land.geojson cities5000.txt timeZones.txt
 """
 import base64
 import json
@@ -182,43 +183,61 @@ def norm(s):
     return re.sub(r'\s+', ' ', s.strip()).lower()
 
 
-def build_geo(cities):
-    best = {}
+def build_geo(cities, timezones):
+    """Per name, the most populous place in each distinct time zone (by its January and July UTC
+    offsets, in quarter hours), most populous first. The watch takes the first one whose offset
+    matches its own, else the first one. Names with a single place leave the offsets out."""
+    tz = {}
+    for line in open(timezones, encoding='utf-8'):
+        f = line.rstrip('\n').split('\t')
+        if len(f) >= 4 and f[0] != 'CountryCode':
+            tz[f[1]] = (round(float(f[2]) * 4), round(float(f[3]) * 4))   # quarter hours
+    places = {}                       # name -> {(jan, jul): (key, lat, lon)}
 
-    def add(name, key, lat, lon):
+    def add(name, key, lat, lon, zone):
         n = norm(name)
         if not n or len(n) > 60 or '\t' in n:
             return
-        if n not in best or key > best[n][0]:
-            best[n] = (key, lat, lon)
+        d = places.setdefault(n, {})
+        if zone not in d or key > d[zone][0]:
+            d[zone] = (key, lat, lon)
 
     for line in open(cities, encoding='utf-8'):
         f = line.rstrip('\n').split('\t')
         name, ascii_name, alt = f[1], f[2], f[3]
         lat, lon, pop = float(f[4]), float(f[5]), int(f[14] or 0)
-        add(name, (2, pop), lat, lon)
-        add(ascii_name, (2, pop), lat, lon)
+        zone = tz.get(f[17], (99, 99))
+        add(name, (2, pop), lat, lon, zone)
+        add(ascii_name, (2, pop), lat, lon, zone)
         if pop >= ALT_NAME_MIN_POP:
             for a in alt.split(','):
                 if not a or (a.isupper() and len(a) <= 4) or 'http' in a or any(ch.isdigit() for ch in a):
                     continue
-                add(a, (1, pop), lat, lon)
+                add(a, (1, pop), lat, lon, zone)
 
     buckets = [[] for _ in range(GEO_BUCKETS)]
-    for n, (_, lat, lon) in best.items():
+    rows = 0
+    for n in sorted(places):
         b = n.encode('utf-8')
-        buckets[fnv1a(b) % GEO_BUCKETS].append(b'%s\t%d\t%d' % (b, round(lat * 10), round(lon * 10)))
+        bk = buckets[fnv1a(b) % GEO_BUCKETS]
+        entries = sorted(places[n].items(), key=lambda kv: kv[1][0], reverse=True)
+        for zone, (_, lat, lon) in entries:
+            if len(entries) == 1:        # unique name: no time zone needed
+                bk.append(b'%s\t%d\t%d' % (b, round(lat * 10), round(lon * 10)))
+            else:
+                bk.append(b'%s\t%d\t%d\t%d\t%d' % (b, round(lat * 10), round(lon * 10), zone[0], zone[1]))
+            rows += 1
     for old in os.listdir(ASSETS):
         if re.fullmatch(r'geo_\d{3}\.txt', old):
             os.remove(os.path.join(ASSETS, old))
     for i, bk in enumerate(buckets):
         with open(os.path.join(ASSETS, 'geo_%03d.txt' % i), 'wb') as f:
-            f.write(b'\n'.join(sorted(bk)) + b'\n')
-    return len(best), max(sum(len(x) + 1 for x in bk) for bk in buckets)
+            f.write(b'\n'.join(bk) + b'\n')
+    return len(places), rows, max(sum(len(x) + 1 for x in bk) for bk in buckets), sum(sum(len(x) + 1 for x in bk) for bk in buckets)
 
 
 def main():
-    if len(sys.argv) != 3:
+    if len(sys.argv) != 4:
         raise SystemExit(__doc__)
     build_images()
     mask, land = build_mask(sys.argv[1])
@@ -227,9 +246,9 @@ def main():
     if n != 1:
         raise SystemExit('GEO_MASK line not found in index.js')
     open(INDEX_JS, 'w', encoding='utf-8').write(src)
-    names, biggest = build_geo(sys.argv[2])
-    print('land cells: %.1f%%, mask %d chars, %d city names, largest bucket %d bytes'
-          % (land.mean() * 100, len(mask), names, biggest))
+    names, rows, biggest, total = build_geo(sys.argv[2], sys.argv[3])
+    print('land cells: %.1f%%, mask %d chars, %d city names in %d time-zone entries, %d bytes, largest bucket %d bytes'
+          % (land.mean() * 100, len(mask), names, rows, total, biggest))
 
 
 if __name__ == '__main__':

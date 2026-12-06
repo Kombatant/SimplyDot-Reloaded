@@ -17,7 +17,8 @@ alibag	186	729
 aliquippa	406	-802
 aljyzt	300	312
 ancient oaks	405	-756
-anna	515	404
+anna	515	404	12	12
+anna	333	-965	-24	-20
 annonay	452	47
 anyang	361	1144
 asbury park	402	-740
@@ -89,7 +90,8 @@ canyon meadows	509	-1141
 capinzal	-273	-516
 capulhuac de mirafuentes	192	-995
 carapicuiba	-235	-468
-carnegie	-379	1451
+carnegie	-379	1451	44	40
+carnegie	404	-801	-20	-16
 carpenedolo	454	104
 carrieres-sur-seine	489	22
 cartaxo	392	-88
@@ -109,10 +111,12 @@ chhapera	239	765
 chhatak	250	917
 chia-ting	314	1212
 chieti scalo	424	141
-chima	91	-756
+chima	91	-756	-20	-20
+chima	307	761	22	22
 chipeni	-134	339
 chon'nk kon'nk	223	1142
-christiana	-279	252
+christiana	-279	252	8	8
+christiana	357	-864	-24	-20
 cidade ademar	-237	-467
 cisnadie	457	242
 city of sammamish	476	-1220
@@ -165,7 +169,8 @@ el colorado	-263	-594
 el matama	167	334
 el paraiso	139	-866
 elizabeth	407	-742
-elmina	32	1015
+elmina	32	1015	32	32
+elmina	51	-14	0	0
 encamp	425	16
 eral	86	780
 eruvadi	84	776
@@ -190,7 +195,9 @@ gboko	73	90
 genappe	506	45
 gentio do ouro	-114	-425
 ghogardīha	263	865
-glastonbury	417	-726
+glastonbury	417	-726	-20	-16
+glastonbury	511	-27	0	4
+glastonbury	535	-1137	-28	-24
 glowno	520	197
 gnesta	590	173
 gombi	102	127
@@ -198,7 +205,9 @@ goménébéri	54	-55
 gomīshān	371	541
 gorebridge	558	-30
 gouloure	122	-19
-graham	471	-1223
+graham	471	-1223	-32	-28
+graham	361	-794	-20	-16
+graham	331	-986	-24	-20
 gratiesti	471	288
 gravatal	-283	-490
 grevenbroich	511	66
@@ -247,9 +256,11 @@ itarsi	226	778
 itarumã	-188	-513
 ivanovskaya	453	385
 jaicós	-74	-411
-jam	278	523
+jam	278	523	14	14
+jam	192	783	22	22
 janze	480	-15
-japurá	-18	-666
+japurá	-18	-666	-16	-16
+japurá	-235	-526	-12	-12
 jarosław	500	227
 jasaan	87	1248
 jatoi shimali	295	708
@@ -283,7 +294,11 @@ keeramangalam	103	791
 kekri	260	751
 kelejar	381	580
 kendari	-40	1225
-kensington	406	-740
+kensington	406	-740	-20	-16
+kensington	534	-30	0	4
+kensington	-339	1512	44	40
+kensington	521	-1068	-24	-24
+kensington	379	-1223	-32	-28
 ketsch	494	85
 khangarh	299	712
 khorramabad	335	484
@@ -307,7 +322,8 @@ kyela	-96	338
 köbenhavn	557	126
 köse	402	396
 kńg-chiu-chhī	231	1132
-kōshū	357	1388
+kōshū	357	1388	36	36
+kōshū	231	1132	32	32
 la aguada	113	-675
 labateu	340	-68
 ladenburg	495	86
@@ -348,16 +364,19 @@ madrida	404	-37
 magnitka	553	597
 mahabad	368	457
 mahishadal	222	880
-maidstone	513	5
+maidstone	513	5	0	4
+maidstone	-378	1449	44	40
 maijdi	229	911
 mailaram	175	781
 maisí	202	-742
 maki	378	1389
 mallapuram	120	782
 malsīsar	284	753
-manas	409	730
+manas	409	730	24	24
+manas	427	477	12	12
 mandai	232	800
-manga	117	-11
+manga	117	-11	0	0
+manga	-148	-439	-12	-12
 maoli	248	740
 marakaaya	106	-716
 marion oaks	290	-822
@@ -477,7 +496,8 @@ pompéia	-221	-502
 ponedera	106	-748
 pontian besar	15	1034
 port-vila	-177	1683
-porterville	361	-1190
+porterville	361	-1190	-32	-28
+porterville	-330	190	8	8
 pote	-178	-418
 prokop'yevsk	539	867
 prunedale	368	-1217
@@ -499,7 +519,8 @@ ramon castilla	-43	-700
 ramotswa station/taung	-250	257
 ranch park	493	-1228
 raytown	390	-945
-reading	515	-10
+reading	515	-10	0	4
+reading	403	-759	-20	-16
 redwood falls	445	-951
 revel	435	20
 reykjanesbaer	640	-226
@@ -521,8 +542,14 @@ sal wad xr	-130	-385
 salas	434	-63
 salavadora	-130	-385
 samut songkhram	134	1000
-san andrés	126	-817
-san carlos	97	-686
+san andrés	126	-817	-20	-20
+san andrés	142	-886	-24	-24
+san carlos	97	-686	-16	-16
+san carlos	-364	-720	-12	-16
+san carlos	375	-1223	-32	-28
+san carlos	-348	-549	-12	-12
+san carlos	88	-757	-20	-20
+san carlos	111	-848	-24	-24
 san carlos del zulia	90	-719
 san cristóbal cucho	149	-918
 san fernando de henares	404	-35
@@ -534,7 +561,8 @@ san vito al tagliamento	459	129
 sannicolau mare	461	206
 sant cugat del valles	415	21
 sant'anastasia	409	144
-santa catalina	93	1229
+santa catalina	93	1229	32	32
+santa catalina	106	-753	-20	-20
 santa rosalía de camargo	277	-1052
 santa uxía de ribeira	426	-90
 santeramo in colle	408	168
@@ -556,7 +584,8 @@ setor de indústria e abastecimiento	-158	-480
 seydi	395	629
 shajing	227	1138
 sham chun hu	225	1141
-shamsabad	270	781
+shamsabad	270	781	22	22
+shamsabad	323	484	14	14
 shaoyang	272	1115
 shimotsuke	364	1399
 shirebrook	532	-12
@@ -590,7 +619,8 @@ sunset hills	385	-904
 suwanee	341	-841
 svesa	520	339
 são francisco	-159	-449
-são gonçalo	-228	-431
+são gonçalo	-228	-431	-12	-12
+são gonçalo	327	-169	0	4
 são joão do manteninha	-187	-412
 sòng-tet-sṳ	290	1117
 taber	498	-1121

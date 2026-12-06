@@ -66,7 +66,8 @@ becontree	516	1
 beghdad	333	444
 beloit	425	-890
 belsor	264	914
-bentley	535	-12
+bentley	535	-12	0	4
+bentley	-320	1159	32	32
 bergen	604	53
 berëznik	629	427
 bielsk podlaski	528	232
@@ -100,14 +101,19 @@ ca mau	92	1052
 cabramatta west	-339	1509
 cabries	434	54
 cachoeiro de itapemirim	-208	-411
-caesarea	325	349
+caesarea	325	349	8	12
+caesarea	387	355	12	12
 calabugao	85	1252
-campamento	404	-38
+campamento	404	-38	4	8
+campamento	146	-866	-24	-24
 campo alegre de goiás	-176	-478
-canarana	-117	-418
+canarana	-117	-418	-12	-12
+canarana	-136	-523	-16	-16
 cape toun	-339	184
 carnforth	541	-28
-carolina	184	-660
+carolina	184	-660	-16	-16
+carolina	-73	-475	-12	-12
+carolina	-261	301	8	8
 casco historico de vicalvaro	404	-36
 casco histórico de vicálvaro	404	-36
 casilda	-330	-612
@@ -167,7 +173,8 @@ diriamba	119	-862
 downtown commercial core	510	-1141
 drochtersen	537	94
 du xa la	40	97
-dumfries	551	-36
+dumfries	551	-36	0	4
+dumfries	386	-773	-20	-16
 dunavarsány	473	191
 dyane	206	745
 déville-lès-rouen	495	11
@@ -215,9 +222,12 @@ gustavsberg	593	184
 güdül	402	322
 haedo	-346	-586
 hafnia	557	126
-hai de la ba	174	785
+hai de la ba	174	785	22	22
+hai de la ba	254	684	20	20
 haikou shi	200	1103
-halifax	446	-636
+halifax	446	-636	-16	-12
+halifax	537	-18	0	4
+halifax	420	-709	-20	-16
 hamah	351	368
 hang-chou-shih	303	1202
 hangju	303	1202
@@ -343,7 +353,8 @@ litoměřice	505	141
 liu yang shi	282	1136
 longcheng	350	1060
 loomis	388	-1212
-los altos	374	-1221
+los altos	374	-1221	-32	-28
+los altos	-280	-655	-12	-12
 lozovo	418	219
 lu an da	-88	132
 lu'an	317	1165
@@ -379,7 +390,8 @@ mazowe	-175	310
 mbaiki	39	180
 megrine	368	102
 mekka	214	398
-melfi	410	157
+melfi	410	157	4	8
+melfi	111	179	4	4
 melloulèche	352	110
 melporn	-378	1450
 melvourni	-378	1450
@@ -391,7 +403,8 @@ miyuniki	481	116
 mohammadi	273	624
 monte alegre do piauí	-98	-453
 moreilandia	-76	-396
-morningside	438	-792
+morningside	438	-792	-20	-16
+morningside	-275	1531	40	40
 motomiya	375	1404
 mourmelon-le-grand	491	44
 mouvaux	507	31
@@ -448,7 +461,8 @@ pacsirtatelep	474	191
 paernu	584	245
 pak chong	147	1014
 palanpur	242	724
-palencia	420	-45
+palencia	420	-45	4	8
+palencia	147	-904	-24	-24
 palmeiras de goiás	-168	-499
 palmerston-little italy	437	-794
 pampur	340	749
@@ -457,7 +471,8 @@ paran'ga	567	494
 pasadena hills	283	-822
 pauillac	452	-7
 pedralva	-222	-455
-pekin	406	-896
+pekin	406	-896	-24	-20
+pekin	399	1164	32	32
 penig	509	127
 peribán de ramos	195	-1024
 periyakoduveri	115	773
@@ -473,7 +488,8 @@ polýgyros	404	234
 porciúncula	-210	-420
 port hope	440	-784
 port mathurin	-197	634
-port washington	408	-737
+port washington	408	-737	-20	-16
+port washington	434	-879	-24	-20
 poste de flacq	-202	577
 pototan	109	1226
 presidente jânio quadros	-147	-417
@@ -507,8 +523,12 @@ repelon	105	-751
 ribamar fiquene	-59	-474
 richha	287	795
 rieti	424	129
-rochester	432	-776
-rome	419	125
+rochester	432	-776	-20	-16
+rochester	440	-925	-24	-20
+rochester	514	5	0	4
+rome	419	125	4	8
+rome	343	-852	-20	-16
+rome	61	12	0	0
 rosario de mora	136	-892
 roseira	-229	-453
 rostov na don	472	397
@@ -529,14 +549,21 @@ samashki	433	453
 samonta bazar	232	888
 san carlos centro	-317	-611
 san clemente del tuyú	-364	-567
-san jose	373	-1219
+san jose	373	-1219	-32	-28
+san jose	99	-841	-24	-24
+san jose	124	1211	32	32
+san jose	-284	-657	-12	-12
+san jose	-67	-798	-20	-20
 san jose del cabo	231	-1097
 san josé del valle	208	-1052
 san juan de betulia	93	-752
 san pedro apatlaco	188	-990
 sankt leon	493	86
 sant'antimo	409	142
-santa rita	-71	-350
+santa rita	-71	-350	-12	-12
+santa rita	105	-715	-16	-16
+santa rita	450	76	4	8
+santa rita	152	-879	-24	-24
 santiago de tolú	95	-756
 santiago nonualco	135	-890
 sapopano	207	-1034
@@ -561,7 +588,8 @@ shirpur	213	749
 shūshtar	320	488
 signal mountain	351	-853
 simian	446	227
-simpang	-13	1041
+simpang	-13	1041	28	28
+simpang	48	1007	32	32
 sinch’ŏn-ŭp	384	1255
 sirgittī	220	821
 sirinhaém	-86	-351
@@ -601,7 +629,8 @@ temnikov	546	432
 tenafly	409	-740
 terra de areia	-296	-501
 terrazas del valle	325	-1168
-thal	355	722
+thal	355	722	20	20
+thal	475	96	4	8
 thanjavur	108	791
 thetford-mines	461	-713
 tianshui	346	1057
@@ -627,9 +656,11 @@ tuzlukcu	385	316
 tyrwchyrapaly	108	787
 ubagai	366	1401
 ubaíra	-133	-397
-uman	488	302
+uman	488	302	8	12
+uman	209	-897	-24	-24
 umkirch	480	78
-union	407	-743
+union	407	-743	-20	-16
+union	385	-910	-24	-20
 upper dir	352	719
 usevia	-71	312
 vandavasi	125	796

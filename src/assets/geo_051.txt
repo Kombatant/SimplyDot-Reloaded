@@ -24,7 +24,8 @@ alirajpur	223	744
 altdorf bei nuernberg	494	114
 alubaren	138	-875
 amagá	60	-757
-amani	57	-47
+amani	57	-47	0	0
+amani	320	359	12	12
 ambrolauri	425	431
 amiret hajjaj	355	108
 ampfing	483	124
@@ -85,7 +86,8 @@ borikhan	186	1037
 bottrop	515	69
 bovalino	382	162
 bozdoğan	377	283
-brasilandia	-234	-467
+brasilandia	-234	-467	-12	-12
+brasilandia	-213	-520	-16	-16
 braxilia	-158	-479
 breganze	457	116
 brisele	509	43
@@ -204,7 +206,8 @@ fundy-st. martins	454	-654
 fysakhabatnam	177	832
 gabčíkovo	479	176
 gadani	251	667
-gagny	489	25
+gagny	489	25	4	8
+gagny	50	-67	0	0
 ganj dundwara	277	789
 gannavaram	165	808
 ganning	307	1083
@@ -226,7 +229,8 @@ grembergen	511	41
 grivenskaya	456	382
 guanba	288	1068
 guaziantep	371	374
-guimaraes	414	-83
+guimaraes	414	-83	0	4
+guimaraes	-21	-446	-12	-12
 guixi	303	1073
 gumla	230	845
 gundorovskiy	468	419
@@ -256,7 +260,9 @@ hualong	369	1186
 huje	165	1076
 hunucmá	210	-899
 huài-báe̤k	340	1168
-hyde park	423	-711
+hyde park	423	-711	-20	-16
+hyde park	418	-876	-24	-20
+hyde park	515	-2	0	4
 hyvinge	606	249
 icó	-64	-389
 idar	238	730
@@ -293,7 +299,8 @@ kagizman	402	431
 kakamga knya	3	348
 kalas	182	748
 kalisz	518	181
-kaman	277	773
+kaman	277	773	22	22
+kaman	394	337	12	12
 kamienica	498	190
 kamienna góra	508	160
 kampung batu lima	58	1007
@@ -304,7 +311,8 @@ kantueu pir	129	1031
 kaqun	380	769
 karakecili	396	334
 karayazı	397	421
-kareli	229	791
+kareli	229	791	22	22
+kareli	420	439	16	16
 kathua	324	755
 kaufbeuren	479	106
 kayalpattinam	86	781
@@ -365,13 +373,15 @@ maentyharju	614	269
 maghull	535	-29
 maglaj	445	181
 magnago	456	88
-mahuta	-109	394
+mahuta	-109	394	12	12
+mahuta	116	50	4	4
 main beach	-280	1534
 maine soroa	132	120
 mandirituba	-258	-493
 manevychi	513	255
 manhala	315	746
-manhattan	408	-740
+manhattan	408	-740	-20	-16
+manhattan	392	-966	-24	-20
 manira	146	1210
 mankivka	490	303
 mankweng	-239	297
@@ -381,7 +391,8 @@ marapanim	-7	-477
 maricopa	331	-1120
 marienberg	507	132
 marksville	311	-921
-marshall	325	-944
+marshall	325	-944	-24	-20
+marshall	423	-850	-20	-16
 marsiling	14	1038
 masaki-chō	338	1327
 maslice	512	169
@@ -421,7 +432,8 @@ mowad	215	785
 mowād	215	785
 mukilteo	479	-1223
 munnuru	129	750
-munster	416	-875
+munster	416	-875	-24	-20
+munster	530	101	4	8
 mydghry	118	132
 myingyan	215	954
 myoden	357	1399
@@ -476,7 +488,8 @@ paris 04 hotel-de-ville	489	24
 parsabad	396	479
 paräis	489	23
 pasewalk	535	140
-passy	140	-163
+passy	140	-163	0	0
+passy	459	67	4	8
 patamda	243	854
 patzun	147	-910
 peddikuppam	134	801
@@ -525,7 +538,9 @@ ruhpolding	478	126
 rumoi	439	1416
 ruskington	530	-4
 rutshuru	-12	294
-rye	410	-737
+rye	410	-737	-20	-16
+rye	-384	1448	44	40
+rye	510	7	0	4
 rzym	419	125
 rāisinghnagar	295	734
 rāmachettipālaiyam	110	769
@@ -533,7 +548,8 @@ rāvalpindi	336	730
 sabana de la mar	191	-694
 sai wan ho	223	1142
 saijo	339	1332
-saint-raphaël	194	-722
+saint-raphaël	194	-722	-20	-16
+saint-raphaël	434	68	4	8
 sakhnin	329	353
 salalah	170	541
 saloa	-90	-367
@@ -577,7 +593,8 @@ sienjan	343	1087
 sighisoara	462	248
 sihanoukville	106	1035
 sikago	419	-877
-silves	372	-84
+silves	372	-84	0	4
+silves	-28	-582	-16	-16
 simojovel de allende	171	-927
 sint willebrord	515	46
 sinwon-up	382	1258
@@ -657,7 +674,8 @@ vaucluse	-339	1513
 vavarai	83	772
 veltheim (kreis 5)	475	87
 verdellino	456	96
-victoria west	484	-1234
+victoria west	484	-1234	-32	-28
+victoria west	-314	231	8	8
 vila eduardo mondlane	-221	317
 villa del prado 2da seccion	324	-1170
 villabé	486	25

@@ -32,7 +32,9 @@ ar ramthā	326	360
 arapoema	-77	-491
 arbour lake	511	-1142
 arequipa	-164	-715
-arnold	530	-11
+arnold	530	-11	0	4
+arnold	390	-765	-20	-16
+arnold	384	-904	-24	-20
 asane	605	53
 ashmont	423	-711
 assa	286	-94
@@ -50,7 +52,8 @@ bandar baru enstek	28	1018
 bandar-e shirinu	276	525
 bandarlampung	-54	1053
 bara uchana	295	762
-barda	404	471
+barda	404	471	16	16
+barda	569	556	20	20
 barra funda	-235	-467
 baruari	260	866
 bass hill	-339	1510
@@ -99,7 +102,8 @@ cala rajada	397	35
 calcinate	456	98
 caldeirao grande do piaui	-73	-406
 campo	412	-85
-cardona	145	1212
+cardona	145	1212	32	32
+cardona	419	17	4	8
 carey park	-333	1156
 carire	-40	-405
 casal de' pazzi	419	126
@@ -116,7 +120,9 @@ chengdu	307	1041
 chengxi	302	1073
 chennevieres-sur-marne	488	25
 cheras	31	1017
-chester	532	-29
+chester	532	-29	0	4
+chester	398	-754	-20	-16
+chester	379	-898	-24	-20
 chhatapur	262	870
 chhoti sadri	244	747
 chiang-men-ch'eng	226	1131
@@ -149,7 +155,9 @@ costeira do pirajubae	-276	-485
 covilha	403	-75
 craponne	457	47
 crepaja	450	206
-croydon	514	-1
+croydon	514	-1	0	4
+croydon	-378	1453	44	40
+croydon	401	-749	-20	-16
 crumlin	533	-63
 cubuk	402	330
 daaka	237	904
@@ -248,13 +256,16 @@ homeland park	345	-827
 hongfa centre	226	1139
 hormigueros	181	-671
 horta-guinardo	414	22
-houston	298	-954
+houston	298	-954	-24	-20
+houston	559	-46	0	4
 huangdi	388	774
 hulyaypole	477	363
 hājan	343	746
 iacri	-219	-507
 iacárta	-62	1068
-ibi	386	-6
+ibi	386	-6	4	8
+ibi	82	97	4	4
+ibi	355	1366	36	36
 iglino	548	564
 ikatagoshi	335	1323
 ikom	60	87
@@ -321,10 +332,12 @@ kuei-hsien	231	1096
 kunsanas	314	1210
 kíti	348	336
 la entrada	151	-887
-la palma	338	-1180
+la palma	338	-1180	-32	-28
+la palma	84	-781	-20	-20
 la providencia siglo xxi	201	-987
 la seu d'urgell	424	15
-lae	-67	1470
+lae	-67	1470	40	40
+lae	89	1663	48	48
 lago vista	305	-980
 lahaina	209	-1567
 lahār	262	789
@@ -443,7 +456,8 @@ niva	559	125
 nizhniy odes	636	549
 njombé	46	97
 north albury	-361	1469
-north end	424	-711
+north end	424	-711	-20	-16
+north end	453	-661	-16	-12
 north mankato	442	-940
 north smithfield	420	-715
 nossa senhora do livramento	-158	-563
@@ -518,7 +532,8 @@ quakenbrück	527	79
 queimadas	-74	-359
 raba	340	-68
 rajcë	411	206
-rasht	373	496
+rasht	373	496	14	14
+rasht	390	704	20	20
 rechberghausen	487	96
 republic	371	-935
 rideau heights	443	-765
@@ -553,7 +568,9 @@ samoylovka	512	437
 san andres cuexcontitlan	194	-996
 san cristobal verapaz	154	-905
 san francisco de macorís	193	-703
-san jacinto	338	-1170
+san jacinto	338	-1170	-32	-28
+san jacinto	98	-751	-20	-20
+san jacinto	161	1204	32	32
 san juan de dios	99	-841
 san luis potosí	222	-1010
 san nicolas de bari	228	-819
@@ -561,7 +578,8 @@ san nicolas de los ranchos	191	-985
 sankt martin	466	143
 sant martí	414	22
 santa cruz do piaui	-72	-418
-santa rosalia	273	-1123
+santa rosalia	273	-1123	-28	-28
+santa rosalia	181	-934	-24	-24
 santiago do chile	-335	-706
 santurtzi	433	-30
 sanxay	312	1215
@@ -571,7 +589,9 @@ sao miguel de taipu	-72	-352
 sarahs	365	612
 saratoga	373	-1220
 sattahip	127	1009
-savannah	321	-811
+savannah	321	-811	-20	-16
+savannah	193	-813	-20	-20
+savannah	352	-882	-24	-20
 saveni	480	269
 sayama	359	1394
 sayhāt	265	500
@@ -597,13 +617,17 @@ shlissel'burg	599	310
 shulyavka	505	305
 sidrolândia	-209	-550
 sjanjang	343	1087
-solnechnyy	507	1366
+solnechnyy	507	1366	40	40
+solnechnyy	561	929	28	28
 sonson	57	-753
 sopara	194	728
-sorrento	406	144
-south hill	471	-1223
+sorrento	406	144	4	8
+sorrento	-318	1158	32	32
+south hill	471	-1223	-32	-28
+south hill	424	-765	-20	-16
 south slope	492	-1230
-st. petersburg	278	-827
+st. petersburg	278	-827	-20	-16
+st. petersburg	599	303	12	12
 stefanesti	449	249
 stevenage	519	-2
 stevens point	445	-896
@@ -625,7 +649,8 @@ tahta	268	315
 tainan city	230	1202
 taiping	48	1007
 talainayar agraharam	106	798
-talavera	156	1209
+talavera	156	1209	32	32
+talavera	-137	-734	-20	-20
 tamana	329	1306
 tamási	466	183
 tan ji ya	358	-58
@@ -655,7 +680,8 @@ tyachiv	480	236
 távros	380	237
 tâi-lâm-chhī	230	1202
 umbria - molise	455	92
-una	208	710
+una	208	710	22	22
+una	-153	-391	-12	-12
 untergriesbach	486	137
 urechesti	456	271
 urgnano	456	97
@@ -672,7 +698,8 @@ vasastaden	594	180
 veitshochheim	498	99
 ventanas	-14	-795
 verden	529	92
-veroia	405	222
+veroia	405	222	8	12
+veroia	362	372	12	12
 vidžajavada	165	806
 vieux-condé	505	36
 viisoara	466	239

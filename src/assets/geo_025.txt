@@ -29,7 +29,8 @@ angeles city	152	1206
 ankiwria	399	329
 antigonish	456	-620
 antsohimbondrona	-131	488
-antu	431	1289
+antu	431	1289	32	32
+antu	261	819	22	22
 aralık	399	445
 arawa	-62	1556
 arjel	367	31
@@ -45,9 +46,11 @@ bad urach	485	94
 bailuquan	381	1143
 balkany	478	219
 balmaseda	432	-32
-barbosa	64	-753
+barbosa	64	-753	-20	-20
+barbosa	-213	-499	-12	-12
 barkisimeto	101	-694
-barla	444	248
+barla	444	248	8	12
+barla	264	747	22	22
 basingstoke	513	-11
 basotu	-44	351
 batuco	-332	-708
@@ -102,7 +105,8 @@ bānkura	232	871
 băbăiţa	442	254
 cabinda	-56	122
 cafarnaum	-117	-415
-cairu	-135	-390
+cairu	-135	-390	-12	-12
+cairu	301	312	8	12
 cajapió	-29	-447
 calenberger neustadt	524	97
 caloto	30	-764
@@ -156,7 +160,8 @@ de xr ban	-299	310
 debre mark’os	104	377
 delahey	-377	1448
 deli	287	772
-denton	332	-971
+denton	332	-971	-24	-20
+denton	535	-21	0	4
 deoria	265	838
 descalvado	-219	-476
 deuil-la-barre	490	23
@@ -261,7 +266,8 @@ hude	531	85
 huinca renanco	-348	-644
 huixing	297	1066
 hukumpeta	170	818
-huntingdon	523	-2
+huntingdon	523	-2	0	4
+huntingdon	405	-780	-20	-16
 hustono	298	-954
 i-hsing-ch'eng	314	1198
 ibagué	44	-752
@@ -385,7 +391,8 @@ malomerice	492	167
 mandare	220	961
 margahayukencana	-70	1076
 markgröningen	489	91
-martinez	380	-1221
+martinez	380	-1221	-32	-28
+martinez	335	-821	-20	-16
 martuk	507	565
 marutharōd	108	767
 mbouda	56	103
@@ -444,11 +451,14 @@ nhan xuyen	375	1267
 niah	39	1137
 nioki	-27	177
 nkvalior	262	782
-noord	524	49
+noord	524	49	4	8
+noord	126	-700	-16	-16
 noosaville	-264	1531
 north ogden	413	-1120
 north ridgeville	414	-820
-northwood	337	-1178
+northwood	337	-1178	-32	-28
+northwood	484	-893	-20	-16
+northwood	516	-4	0	4
 novokayakent	424	480
 nshamba	-18	316
 ntuzuma	-297	309
@@ -547,11 +557,16 @@ sanchajus	312	1215
 sangin	321	648
 sangpaullo	-235	-466
 sankeshu	266	1081
-santa clara	224	-800
+santa clara	224	-800	-20	-16
+santa clara	374	-1220	-32	-28
+santa clara	-102	154	4	4
+santa clara	402	-84	0	4
+santa clara	371	-1137	-28	-24
 santa flavia	381	135
 santa rita de caldas	-220	-463
 santana de mangueira	-76	-383
-santo tomás	108	-748
+santo tomás	108	-748	-20	-20
+santo tomás	121	-851	-24	-24
 sao joao de ver	410	-86
 sarstedt	522	99
 satlyk	376	616
@@ -657,7 +672,8 @@ urumuchi shi	438	876
 urumutsi	438	876
 ust’-uda	542	1030
 valdobbiadene	459	120
-vandalia	399	-842
+vandalia	399	-842	-20	-16
+vandalia	390	-891	-24	-20
 vaprio d'adda	456	95
 varennes-vauzelles	470	31
 vehicle factory area jabalpur	232	800
@@ -781,7 +797,8 @@ zürich (kreis 7) / fluntern	474	86
 深圳	225	1141
 科隆	509	70
 绵阳市	315	1047
-聖地牙哥	327	-1172
+聖地牙哥	327	-1172	-32	-28
+聖地牙哥	195	-707	-16	-16
 賴布爾	212	816
 達喀爾	147	-174
 金夏沙	-43	153

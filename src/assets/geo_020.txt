@@ -1,6 +1,7 @@
 abare	-87	-391
 abiy adi	136	390
-acacias	40	-738
+acacias	40	-738	-20	-20
+acacias	404	-37	4	8
 acarau	-29	-401
 acatlán de pérez figueroa	185	-966
 acra	56	-2
@@ -29,7 +30,8 @@ an nabk	340	367
 anasco	183	-671
 andira	-231	-502
 annavāsal	105	787
-antaliya	208	730
+antaliya	208	730	22	22
+antaliya	369	307	12	12
 apas	103	1239
 ar-riyod	247	467
 aringay	164	1204
@@ -37,7 +39,8 @@ armăşeşti	448	266
 arnstorf	486	128
 asvestochóri	406	230
 atibaia	-231	-466
-atlanta	337	-844
+atlanta	337	-844	-20	-16
+atlanta	331	-942	-24	-20
 ayntap	401	445
 ayyalur	105	782
 ayyampālaiyam	102	777
@@ -89,7 +92,8 @@ bishnāh	326	749
 bishrampur	243	839
 bizana	-309	299
 black creek	438	-795
-blagoveshchensk	503	1275
+blagoveshchensk	503	1275	36	36
+blagoveshchensk	550	560	20	20
 blonay	465	69
 boa viagem	-51	-397
 bonita	327	-1170
@@ -141,14 +145,17 @@ chã de alegria	-80	-352
 chūō	357	1398
 cidade do méxico	194	-991
 cloquet	467	-925
-cloverdale	491	-1227
+cloverdale	491	-1227	-32	-28
+cloverdale	-320	1159	32	32
 cockeysville	395	-766
 cocorit	276	-1100
 colindres	434	-35
-collingwood	445	-802
+collingwood	445	-802	-20	-16
+collingwood	-378	1450	44	40
 colonial acres	435	-805
 colíder	-108	-555
-conda	-111	143
+conda	-111	143	4	4
+conda	427	-1115	-28	-24
 condega	134	-864
 cordenons	460	127
 cornate d'adda	456	95
@@ -195,7 +202,9 @@ eshowe	-289	315
 estreito	-66	-474
 esufahan	327	517
 faget	458	222
-farmington	367	-1082
+farmington	367	-1082	-28	-24
+farmington	417	-728	-20	-16
+farmington	446	-931	-24	-20
 farídábád	284	773
 fenyi	278	1147
 fern park	286	-814
@@ -239,7 +248,8 @@ głogów małopolski	502	220
 ha noi	210	1058
 hacibektas	389	346
 hajdunanas	478	214
-halwan	298	313
+halwan	298	313	8	12
+halwan	253	554	16	16
 hamont	513	55
 heimsheim	488	89
 hellerup	557	126
@@ -250,7 +260,9 @@ hervanta lounas	614	238
 hettstedt	517	115
 higashikawa	437	1425
 highfields	-275	1520
-highland park	422	-878
+highland park	422	-878	-24	-20
+highland park	405	-744	-20	-16
+highland park	-280	1533	40	40
 hilton head island	322	-807
 hirschaid	498	110
 hlohlolwane	-289	276
@@ -272,7 +284,8 @@ iangoni	168	962
 iaçu	-128	-402
 ichchhapor	212	727
 imst	472	107
-interlaken	370	-1217
+interlaken	370	-1217	-32	-28
+interlaken	467	79	4	8
 ipis	100	-840
 iskandar	416	697
 isola delle femmine	382	132
@@ -339,7 +352,10 @@ la talaudiere	455	44
 labunista	413	206
 lago sul	-158	-479
 lakur	316	744
-lancaster	347	-1181
+lancaster	347	-1181	-32	-28
+lancaster	400	-763	-20	-16
+lancaster	540	-28	0	4
+lancaster	326	-968	-24	-20
 langgöns	505	87
 larbaâ	366	32
 las gabias	371	-37
@@ -353,7 +369,8 @@ lichtenfels	501	111
 lido di jesolo	455	126
 ligaya	127	1209
 limal	507	46
-lincoln park	419	-876
+lincoln park	419	-876	-24	-20
+lincoln park	423	-832	-20	-16
 lind	466	138
 lindale	325	-954
 liperi	625	294
@@ -384,14 +401,17 @@ malayer	343	488
 malden	424	-711
 malinyi	-89	361
 mallar	132	748
-malvern	438	-792
+malvern	438	-792	-20	-16
+malvern	344	-928	-24	-20
+malvern	-379	1450	44	40
 marmara ereğlisi	410	280
 marzanābād	365	513
 masila	226	882
 masku	606	221
 matsuzaki	355	1339
 mavişehir	385	271
-mazatlán	232	-1064
+mazatlán	232	-1064	-28	-28
+mazatlán	174	-995	-24	-24
 mede	451	87
 mekkah	214	398
 melburnas	-378	1450
@@ -400,7 +420,8 @@ menzel kamel	356	107
 mermaid waters	-280	1534
 miahuatlan de porfirio diaz	163	-966
 middletown	404	-741
-mila	365	63
+mila	365	63	4	4
+mila	455	92	4	8
 mississauga	436	-797
 miyaodai	338	1307
 mlonggo	-65	1107
@@ -457,14 +478,20 @@ pailin	128	1026
 panipat taraf makhdum zadgan	294	770
 parbhani	193	768
 paredon	161	-939
-park city	406	-1115
+park city	406	-1115	-28	-24
+park city	378	-973	-24	-20
 part	-320	1159
-pasadena	297	-952
-patos	-70	-373
+pasadena	297	-952	-24	-20
+pasadena	341	-1181	-32	-28
+pasadena	391	-766	-20	-16
+patos	-70	-373	-12	-12
+patos	407	196	4	8
 paulesti	450	260
 pavlodol'skaya	437	445
 pedara	376	151
-pedernales	180	-717
+pedernales	180	-717	-16	-16
+pedernales	191	-1015	-24	-24
+pedernales	1	-801	-20	-20
 pedro carbo	-18	-802
 perunād	89	766
 peste	475	191
@@ -482,7 +509,8 @@ poiana lacului	448	247
 pontecorvo	415	137
 port-o-pirins	185	-723
 portu-alegre	-300	-512
-posadas	-274	-559
+posadas	-274	-559	-12	-12
+posadas	378	-51	4	8
 prany dہly	287	772
 presidencia de la plaza	-270	-598
 puck	547	184
@@ -506,13 +534,15 @@ randburg	-261	280
 randwick	-339	1512
 rapid valley	441	-1031
 rawalpindî	336	730
-rees	518	64
+rees	518	64	4	8
+rees	189	732	22	22
 remolino	107	-747
 reocín	433	-41
 riano	421	125
 richton park	415	-877
 rio negro	-261	-498
-riverwood	-339	1510
+riverwood	-339	1510	44	40
+riverwood	493	-1227	-32	-28
 rongpur	257	893
 roscoe	424	-890
 rossony	559	288
@@ -521,10 +551,12 @@ rugby	524	-13
 rákoscsaba-újtelep	475	193
 rāipur rāni	306	770
 saarbrücken	492	70
-sacramento	386	-1215
+sacramento	386	-1215	-32	-28
+sacramento	-199	-474	-12	-12
 safford	328	-1097
 saijō	339	1332
-saint-francois	464	39
+saint-francois	464	39	4	8
+saint-francois	163	-613	-16	-16
 saint-gaudens	431	7
 sainte-marie-aux-mines	482	72
 sakai	346	1355
@@ -535,7 +567,12 @@ san andres azumiatla	189	-983
 san antonio de cortes	151	-880
 san cristobal nexquipayac	196	-989
 san diyago	327	-1172
-san fernando	150	1207
+san fernando	150	1207	32	32
+san fernando	365	-62	4	8
+san fernando	-84	-745	-20	-20
+san fernando	103	-615	-16	-16
+san fernando	248	-981	-24	-24
+san fernando	343	-1184	-32	-28
 san juan de la rambla	284	-167
 san mariano	75	1260
 san pedro cahro	201	-1027
@@ -611,7 +648,8 @@ sunwui	226	1131
 surankot	336	743
 suza	268	561
 swidnik	512	227
-são pedro do sul	-296	-542
+são pedro do sul	-296	-542	-12	-12
+são pedro do sul	408	-81	0	4
 são thomé das letras	-217	-450
 săcălaz	458	211
 sīsakht	309	515
@@ -633,7 +671,8 @@ the windy city	419	-877
 thị trấn nước hai	227	1062
 tiangua	-37	-410
 tilburg	516	51
-timon	-51	-428
+timon	-51	-428	-12	-12
+timon	405	-36	4	8
 tingi	-113	350
 tirkadavur	89	766
 tirmitine	367	40
@@ -696,7 +735,8 @@ wendo	66	384
 werribee	-379	1447
 west long branch	403	-740
 west orange	408	-742
-westchester	258	-803
+westchester	258	-803	-20	-16
+westchester	419	-879	-24	-20
 westzaan	525	48
 wiehl	509	76
 wilmington island	320	-810

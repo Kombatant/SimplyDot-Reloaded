@@ -27,7 +27,8 @@ ambovombe	-252	461
 amras	472	114
 amurzet	477	1311
 anantapuram	121	794
-anderson	401	-857
+anderson	401	-857	-20	-16
+anderson	404	-1223	-32	-28
 antsiranana	-123	493
 ap phu hoa	109	1051
 arhel	367	31
@@ -126,7 +127,9 @@ cervignano del friuli	458	133
 chak nur	259	858
 chaotsjou	237	1166
 charkovas	500	363
-chatham	514	5
+chatham	514	5	0	4
+chatham	424	-822	-20	-16
+chatham	417	-876	-24	-20
 cheljabe	552	614
 chelno-vershiny	544	511
 chelūr	137	781
@@ -138,7 +141,9 @@ chītalwāna	249	717
 ciudad acuna	293	-1010
 colesville	391	-770
 collierville	350	-897
-cordova	352	-898
+cordova	352	-898	-24	-20
+cordova	102	1239	32	32
+cordova	-314	-642	-12	-12
 couvin	501	45
 cruz do espírito santo	-71	-351
 cumaru do norte	-78	-508
@@ -184,7 +189,8 @@ edwards	396	-1066
 eislingen	487	97
 ejido de tequisistlan primero	196	-990
 el plan	376	-10
-emerald	-235	1482
+emerald	-235	1482	40	40
+emerald	-379	1454	44	40
 emām shahr	284	532
 endirey	432	467
 erzincan	397	395
@@ -232,7 +238,9 @@ henan	269	1126
 herndon	390	-774
 hie-ciu	231	1144
 hildesheim	522	100
-hillsboro	455	-1230
+hillsboro	455	-1230	-32	-28
+hillsboro	320	-971	-24	-20
+hillsboro	392	-836	-20	-16
 homocea	461	272
 hoquiam	470	-1239
 horni pocernice	501	146
@@ -260,7 +268,9 @@ ikeda	348	1354
 ikem	68	77
 ilawa	536	196
 imagane	424	1400
-independence	391	-944
+independence	391	-944	-24	-20
+independence	389	-845	-20	-16
+independence	449	-1232	-32	-28
 iporã	-240	-537
 ishikari	432	1414
 isparta	378	306
@@ -323,9 +333,12 @@ kwalalmpwr	31	1017
 kymi	386	241
 köneürgenç	423	592
 kīhei	208	-1564
-la concepcion	106	-718
+la concepcion	106	-718	-16	-16
+la concepcion	85	-826	-20	-20
+la concepcion	119	-862	-24	-24
 la puebla del río	373	-61
-la victoria	102	-673
+la victoria	102	-673	-16	-16
+la victoria	45	-760	-20	-20
 labuleng	352	1025
 lagoão	-292	-528
 lake jackson	290	-954
@@ -376,7 +389,9 @@ melekhovo	563	413
 mengwang	224	1014
 metouia	340	100
 meymanatābād	355	512
-mikhaylovka	501	432
+mikhaylovka	501	432	12	12
+mikhaylovka	439	1320	40	40
+mikhaylovka	530	1033	32	32
 milton brandao	-47	-414
 minskyi masyv	505	305
 minsuku	539	276
@@ -437,7 +452,9 @@ ouenza	360	81
 pakse	151	1058
 palatka	296	-816
 palmeira d'oeste	-204	-508
-pamplona	428	-16
+pamplona	428	-16	4	8
+pamplona	74	-726	-20	-20
+pamplona	95	1231	32	32
 panitian	91	1181
 pannaikadu	103	776
 papágou	380	238
@@ -520,7 +537,9 @@ san bartolomé coatepec	194	-993
 san josé ixtapa (barrio viejo)	177	-1016
 san juan del río	204	-1000
 san paulu du brasili	-235	-466
-san sebastian	433	-20
+san sebastian	433	-20	4	8
+san sebastian	146	-916	-24	-24
+san sebastian	183	-670	-16	-16
 sandnes	589	57
 sangaredi	111	-138
 sangaria	298	745
@@ -648,7 +667,8 @@ wenzhou	280	1207
 west albany	427	-738
 west island	-122	968
 westmalle	513	47
-willowdale	438	-794
+willowdale	438	-794	-20	-16
+willowdale	447	-635	-16	-12
 windermere	544	-29
 wychwood	437	-794
 xalapa de enríquez	195	-969

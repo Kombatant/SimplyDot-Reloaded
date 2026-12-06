@@ -10,7 +10,8 @@ afanyangan	65	16
 aguié	135	78
 ahlerstedt	534	95
 ahuntsic-cartierville	456	-737
-airdrie	513	-1140
+airdrie	513	-1140	-28	-24
+airdrie	559	-40	0	4
 ajni	211	791
 al 'ayn as sukhnah	296	323
 al hārithah	306	478
@@ -34,11 +35,15 @@ as pontes de garcia rodriguez	435	-79
 asangaon	194	733
 asseln	515	76
 atwater	373	-1206
-avon	415	-820
+avon	415	-820	-20	-16
+avon	484	27	4	8
+avon	396	-1065	-28	-24
 ayapel	83	-751
 ayazli	410	375
 aymanam	96	765
-ayr	555	-46
+ayr	555	-46	0	4
+ayr	-196	1474	40	40
+ayr	433	-804	-20	-16
 ašchabad	380	584
 aţ ţayyibah	325	357
 bad endbach	508	85
@@ -138,7 +143,8 @@ cu chi	110	1065
 cuajinicuilapa	165	-984
 cumbitara	16	-776
 daet	141	1230
-dalby	-272	1513
+dalby	-272	1513	40	40
+dalby	557	133	4	8
 dalimammadli	407	466
 dambulla	79	807
 danané	73	-82
@@ -230,7 +236,9 @@ hawarden	532	-30
 herval doeste	-272	-515
 hetauda	274	850
 hialeah	259	-803
-hillsdale	410	-740
+hillsdale	410	-740	-20	-16
+hillsdale	504	-1046	-24	-24
+hillsdale	-340	1512	44	40
 hizan	382	424
 hnivan	491	283
 hornostayivka	470	337
@@ -320,17 +328,20 @@ la louviere	505	42
 la resolana	196	-1044
 lac	416	197
 lagodekhi	418	463
-laja	-165	-684
+laja	-165	-684	-16	-16
+laja	-373	-727	-12	-16
 lancenigo-villorba	457	123
 lankow	536	114
-lansing	427	-846
+lansing	427	-846	-20	-16
+lansing	416	-875	-24	-20
 las vegas, santa barbara	149	-881
 laudun-l'ardoise	441	47
 lavras do sul	-308	-539
 les andelys	492	14
 lincolnshire	422	-879
 lira	22	329
-litchfield	428	-715
+litchfield	428	-715	-20	-16
+litchfield	392	-897	-24	-20
 lixouri	382	204
 loberia	-382	-588
 lokoja	78	67
@@ -354,7 +365,8 @@ magarao	137	1232
 mahanje	-99	353
 mahiliou	539	303
 mahobā	253	799
-maitland	-327	1516
+maitland	-327	1516	44	40
+maitland	286	-814	-20	-16
 maler kotla	305	759
 malminkartano	602	249
 malmédy	504	60
@@ -375,7 +387,9 @@ mokeko	16	159
 mokotow	522	210
 moldava nad bodvou	486	210
 mongo	122	187
-morón	-347	-586
+morón	-347	-586	-12	-12
+morón	105	-682	-16	-16
+morón	221	-786	-20	-16
 moshkovo	553	836
 moskokh	558	376
 moulay abdallah	332	-86
@@ -407,7 +421,8 @@ nizip	370	378
 nkawkaw	65	-8
 nogent-sur-marne	488	25
 nordwalde	521	75
-north perth	437	-810
+north perth	437	-810	-20	-16
+north perth	-319	1159	32	32
 novosin’kovo	564	373
 novyy urgal	511	1326
 nueva imperial	-387	-730
@@ -419,7 +434,8 @@ oberengstringen	474	85
 obluch'ye	490	1311
 ocsa	473	192
 oiso	353	1393
-onda	400	-3
+onda	400	-3	4	8
+onda	156	741	22	22
 orbetello	424	112
 ostseebad kühlungsborn	541	117
 ouangani	-128	451
@@ -433,7 +449,8 @@ pampa de tate	-141	-757
 pantu	11	1111
 panvel	190	731
 papanui	-435	1726
-paranhos	412	-86
+paranhos	412	-86	0	4
+paranhos	-239	-554	-16	-16
 parapua	-218	-508
 paraíso do tocantins	-102	-489
 pará de minas	-199	-446
@@ -456,7 +473,8 @@ pontalina	-175	-494
 ponte alta do tocantins	-107	-475
 poznan	524	169
 praga polnoc	523	210
-prince edward	440	-772
+prince edward	440	-772	-20	-16
+prince edward	223	1142	32	32
 prokop’yevsk	539	867
 pu-li-su-pan	-275	1530
 puraini	251	870
@@ -478,7 +496,8 @@ rocinha	-230	-432
 romma	419	125
 rong kwang	183	1003
 roselle park	407	-743
-rosemount	447	-931
+rosemount	447	-931	-24	-20
+rosemount	435	-805	-20	-16
 rosemère	456	-738
 ruhla	509	104
 ryugasaki	359	1402
@@ -490,7 +509,8 @@ saint-tronc	433	54
 saipan	152	1458
 salmon creek	457	-1226
 salvaleon de higueey	186	-687
-sama	433	-57
+sama	433	-57	4	8
+sama	183	1095	32	32
 samokov	423	236
 san dionisio ocotepec	168	-964
 san jose el alto	207	-1004
@@ -500,7 +520,8 @@ san paul ed brasil	-235	-466
 sandachō	349	1352
 sandiego	327	-1172
 sanitiyago de keritaro	206	-1004
-sans souci	-340	1511
+sans souci	-340	1511	44	40
+sans souci	349	-824	-20	-16
 sant adria de besos	414	22
 santa cruz verapaz	154	-904
 santa maria la carità	407	145
@@ -514,7 +535,9 @@ sartana	472	377
 schwabmünchen	482	108
 scornicesti	446	246
 seaforth	-338	1512
-sebastopol	-376	1438
+sebastopol	-376	1438	44	40
+sebastopol	384	-1228	-32	-28
+sebastopol	-203	577	16	16
 sebt gzoula	321	-91
 sekichō-furumaya	348	1364
 semboku	397	1407
@@ -547,7 +570,9 @@ sitka	571	-1353
 sitziazouank	380	1145
 skanderborg	560	99
 slwadwr	-130	-385
-smyrna	339	-845
+smyrna	339	-845	-20	-16
+smyrna	360	-865	-24	-20
+smyrna	384	271	12	12
 soeguetlue	409	305
 sololo	36	386
 solymár	476	189
@@ -567,8 +592,11 @@ suipacha	-348	-597
 suiyüan	408	1117
 sunlou	347	1166
 sunny isles beach	260	-801
-sunnyside	407	-739
-sunset	492	-1231
+sunnyside	407	-739	-20	-16
+sunnyside	463	-1200	-32	-28
+sunset	492	-1231	-32	-28
+sunset	257	-804	-20	-16
+sunset	411	-1120	-28	-24
 suoyarvi	621	324
 são francisco de paula	-294	-506
 são joão do manhuaçu	-204	-422
@@ -642,7 +670,8 @@ wendelstein	494	112
 wentworthville	-338	1510
 west frankfort	379	-889
 west islip	407	-733
-weston	261	-804
+weston	261	-804	-20	-16
+weston	449	-895	-24	-20
 weston-super-mare	513	-30
 wimpassing	482	140
 wisconsin rapids	444	-898
@@ -656,7 +685,8 @@ xal mati	433	769
 yangambi	8	244
 yangjgvangh	168	962
 yangjiang	219	1120
-yasnogorsk	545	377
+yasnogorsk	545	377	12	12
+yasnogorsk	509	1157	36	36
 yayva	593	573
 yaywndh	39	115
 yishun new town	14	1038

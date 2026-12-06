@@ -77,7 +77,8 @@ brad	461	228
 brasília de minas	-162	-444
 brockville	446	-757
 brownsfield	305	-911
-brownsville	259	-975
+brownsville	259	-975	-24	-20
+brownsville	407	-739	-20	-16
 brunswick west	-378	1449
 bu li si ban	-275	1530
 bu'in va miandasht	331	502
@@ -103,7 +104,8 @@ carandai	-210	-438
 caraá	-298	-504
 carbonita	-175	-430
 careiro	-38	-604
-cartago	47	-759
+cartago	47	-759	-20	-20
+cartago	99	-839	-24	-24
 caém	-111	-404
 cd. neza	194	-990
 challapata	-189	-668
@@ -126,7 +128,8 @@ chālūs	367	514
 ch’ŏngdan-ŭp	380	1259
 ci xi	302	1212
 cieplice slaskie zdroj	509	157
-clay	432	-762
+clay	432	-762	-20	-16
+clay	337	-866	-24	-20
 cockington	505	-36
 cocoa	284	-807
 collepasso	401	182
@@ -167,7 +170,8 @@ dom inocencio	-90	-420
 domás	335	363
 donnacona	467	-717
 dores do indaiá	-195	-456
-douradina	-234	-533
+douradina	-234	-533	-12	-12
+douradina	-220	-546	-16	-16
 douvres-la-delivrande	493	-4
 dragomer	460	144
 dueblin	533	-62
@@ -186,11 +190,14 @@ el hamma	339	98
 el valle	190	-694
 elkhorn	427	-885
 elkridge	392	-767
-embrun	453	-753
+embrun	453	-753	-20	-16
+embrun	446	65	4	8
 endeavour hills	-380	1453
-ensenada	319	-1166
+ensenada	319	-1166	-32	-28
+ensenada	-349	-579	-12	-12
 espigão doeste	-115	-610
-everett	480	-1222
+everett	480	-1222	-32	-28
+everett	424	-711	-20	-16
 faisalabado	314	731
 faridnagar	288	776
 fishvar	278	537
@@ -217,10 +224,13 @@ gif-sur-yvette	487	21
 gioia del colle	408	169
 giron	71	-732
 giudecca	454	123
-gladstone	-238	1513
+gladstone	-238	1513	40	40
+gladstone	392	-946	-24	-20
+gladstone	454	-1226	-32	-28
 glens falls	433	-736
 gloria do goita	-80	-353
-gopalganj	265	844
+gopalganj	265	844	22	22
+gopalganj	232	901	24	24
 gorodoviki	461	420
 gościcino	546	182
 greifenstein	506	83
@@ -403,7 +413,8 @@ new lambton	-329	1517
 newton mearns	558	-43
 niemodlin	506	176
 nikolayevsk-on-amure	531	1407
-niles	420	-878
+niles	420	-878	-24	-20
+niles	412	-808	-20	-16
 nilopolis	-228	-434
 ningbo	299	1215
 nizani novagoroda	563	440
@@ -467,7 +478,8 @@ port chester	410	-737
 porto santo stefano	424	111
 porutopuransu	185	-723
 povoa de varzim	414	-88
-powell	402	-831
+powell	402	-831	-20	-16
+powell	448	-1088	-28	-24
 poá	-235	-463
 prigen	-77	1126
 priverno	415	132
@@ -508,7 +520,8 @@ sampués	92	-754
 san josé de jáchal	-302	-687
 san lawrenz	361	142
 sankt leon-rot	493	86
-santa teresa	198	-992
+santa teresa	198	-992	-24	-24
+santa teresa	-229	-432	-12	-12
 santana dos garrotes	-74	-380
 santo domingo city	185	-699
 sao felix	-126	-390
@@ -531,7 +544,8 @@ showţ	392	448
 shumchun	225	1141
 siangfan	320	1121
 sidi bou ali	360	105
-signal hill	510	-1142
+signal hill	510	-1142	-28	-24
+signal hill	338	-1182	-32	-28
 sint-michiels	512	32
 sira	137	769
 sirvintos	550	250
@@ -594,7 +608,8 @@ tushi	289	1089
 udeşti	476	264
 uijeongbu-si	377	1270
 ujae	89	1658
-uniondale	407	-736
+uniondale	407	-736	-20	-16
+uniondale	-337	231	8	8
 v.s.k.valasai (dindigul-dist.)	103	782
 valognes	495	-15
 vantaa	603	250
@@ -606,7 +621,8 @@ viikki	602	250
 villa allende	-313	-643
 villa constitución	-332	-603
 villa de guadalupe hidalgo	195	-991
-villa rica	25	-768
+villa rica	25	-768	-20	-20
+villa rica	337	-849	-20	-16
 villapinzón	52	-736
 villars	455	44
 vimmerby	577	159
@@ -633,7 +649,8 @@ wilthen	511	144
 wingham	-319	1524
 withamsville	391	-843
 woluwe-saint-lambert	508	44
-woodcroft	-351	1386
+woodcroft	-351	1386	42	38
+woodcroft	-338	1509	44	40
 wote	-18	376
 wuying	350	1059
 wépion	504	49

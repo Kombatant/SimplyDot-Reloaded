@@ -2,7 +2,7 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.4.2 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** SimplyDot Reloaded v1.4.3 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
     ** dotted globe that follows the weather location, city name and °c/°f switch on the weather line
     */
 
@@ -293,7 +293,7 @@
         let globeAt = null;             // [lat, lon] (tenths of a degree) currently drawn
         let dots = null;                // per-dot constants, filled once
         let maskVals = null;            // GEO_MASK decoded to 6-bit values
-        let lastCity = null;            // weather city name last handled
+        let lastCity = null;            // weather city name + time zone last handled
         // location: h = hash of the city name it came from, lat/lon in tenths of a degree
         let geo = { ok: false, h: 0, lat: 0, lon: 0 };
 
@@ -448,42 +448,63 @@
             }
             return any ? (neg ? -v : v) : NaN;
         }
-        // line format: name<TAB>lat*10<TAB>lon*10
-        function lookupName(key) {
+        // the watch's UTC offset in quarter hours, from its local time and UTC (null if unknown)
+        function watchTzQ() {
+            try {
+                const t = timeSensor;
+                const local = Date.UTC(t.year, t.month - 1, t.day, t.hour, t.minute);
+                const q = Math.round((local / 60000 - Math.floor(t.utc / 60000)) / 15);
+                if (isFinite(q) && q >= -56 && q <= 56) return q;
+            } catch (e) {}
+            try {
+                const q = Math.round(-new Date().getTimezoneOffset() / 15);
+                if (isFinite(q) && q >= -56 && q <= 56) return q;
+            } catch (e) {}
+            return null;
+        }
+        // line format: name<TAB>lat*10<TAB>lon*10[<TAB>Jan offset<TAB>Jul offset] (offsets in quarter hours).
+        // A name shared by places in different time zones has one line per zone, most populous first:
+        // take the first in the watch's time zone, else the first.
+        function lookupName(key, tzq) {
             const b = utf8(key);
             if (!b.length) return null;
             const num = fnv1a(b) % GEO_BUCKETS;
             const buf = readAsset('geo_' + (num < 10 ? '00' : (num < 100 ? '0' : '')) + num + '.txt');
             if (!buf) return null;
-            let s = 0;
+            let s = 0, first = null;
             while (s < buf.length) {
                 let e = s;
                 while (e < buf.length && buf[e] !== 10) e++;
-                if (e - s > b.length && buf[s + b.length] === 9) {
-                    let same = true;
-                    for (let k = 0; k < b.length; k++) if (buf[s + k] !== b[k]) { same = false; break; }
-                    if (same) {
-                        let p = s + b.length + 1;
-                        const lat = parseInt10(buf, p, e);
+                let same = e - s > b.length && buf[s + b.length] === 9;
+                for (let k = 0; same && k < b.length; k++) if (buf[s + k] !== b[k]) same = false;
+                if (same) {
+                    const f = [];
+                    let p = s + b.length + 1;
+                    while (p < e && f.length < 4) {
+                        f.push(parseInt10(buf, p, e));
                         while (p < e && buf[p] !== 9) p++;
-                        const lon = parseInt10(buf, p + 1, e);
-                        if (lat >= -900 && lat <= 900 && lon >= -1800 && lon <= 1800) return [lat, lon];
-                        return null;
+                        p++;
                     }
-                }
+                    if (f[0] >= -900 && f[0] <= 900 && f[1] >= -1800 && f[1] <= 1800) {
+                        const r = [f[0], f[1]];
+                        if (f.length < 4 || tzq === null) return first || r;
+                        if (f[2] === tzq || f[3] === tzq) return r;
+                        if (!first) first = r;
+                    }
+                } else if (first) break;          // lines of one name are next to each other
                 s = e + 1;
             }
-            return null;
+            return first;
         }
         // "Toronto", "Toronto, ON", "Toronto - Downtown", "Toronto (CA)" all find Toronto
-        function lookupCity(key) {
+        function lookupCity(key, tzq) {
             const tries = [key];
             const add = function (t) { t = t.trim(); if (t && tries.indexOf(t) < 0) tries.push(t); };
             add(key.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+/g, ' '));
             add(key.split(',')[0]);
             add(key.split(' - ')[0]);
             for (let k = 0; k < tries.length; k++) {
-                const r = lookupName(tries[k]);
+                const r = lookupName(tries[k], tzq);
                 if (r) return r;
             }
             return null;
@@ -532,15 +553,17 @@
             } catch (e) { return null; }
         }
         // Called at start, on every wake and whenever the weather data changes.
-        // Only a new city name costs a file read; an unknown name keeps the last place found.
+        // Only a new city name (or time zone) costs a file read; an unknown name keeps the last place found.
         function updateLocation() {
             const name = weatherCity();
-            if (name !== null && name !== lastCity) {
-                lastCity = name;
+            const tzq = watchTzQ();
+            const seen = name === null ? null : name + '|' + tzq;
+            if (name !== null && seen !== lastCity) {
+                lastCity = seen;
                 const key = cityKey(name);
-                const h = fnv1a(utf8(key)) & 0x7fffffff;
+                const h = fnv1a(utf8(key + '|' + tzq)) & 0x7fffffff;
                 if (!(geo.ok && geo.h === h)) {
-                    const r = lookupCity(key);
+                    const r = lookupCity(key, tzq);
                     if (r) {
                         geo = { ok: true, h: h, lat: r[0], lon: r[1] };
                         saveGeo();

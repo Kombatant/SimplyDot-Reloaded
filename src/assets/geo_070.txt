@@ -77,7 +77,8 @@ bous	493	68
 brant	431	-803
 breselya	-158	-479
 brežice	459	156
-briarwood	407	-738
+briarwood	407	-738	-20	-16
+briarwood	521	-1066	-24	-24
 brizbeni	-275	1530
 bucarest	444	261
 buitenzorg	-66	1068
@@ -123,7 +124,8 @@ ch’ing-p’u-hsien	312	1211
 cinpu	312	1211
 cirò marina	394	171
 ciudad santa cruz	-178	-632
-clyde	-381	1453
+clyde	-381	1453	44	40
+clyde	413	-830	-20	-16
 col. bosques de las lomas	194	-993
 colonia rincon viejo	169	-950
 colorado	-228	-520
@@ -147,8 +149,11 @@ darapur	345	744
 darya khan	318	711
 dasna	287	775
 dasyan'	312	1075
-dayton	398	-842
-delano	358	-1192
+dayton	398	-842	-20	-16
+dayton	392	-1196	-32	-28
+dayton	300	-949	-24	-20
+delano	358	-1192	-32	-28
+delano	450	-938	-24	-20
 deogiri	203	778
 dera colliery township	210	852
 dhampur	293	785
@@ -178,7 +183,8 @@ etikoppāka	175	827
 etu-toeoeloe	602	249
 felixlândia	-188	-449
 fermo	432	137
-fernie	-264	308
+fernie	-264	308	8	8
+fernie	495	-1151	-28	-24
 fontainebleau	484	27
 fort carson	387	-1048
 fort lee	409	-740
@@ -384,9 +390,15 @@ medininagar	240	841
 mexicali i baja california	326	-1155
 miandoab	370	461
 mililani town	215	-1580
-milton	435	-799
+milton	435	-799	-20	-16
+milton	306	-870	-24	-20
+milton	472	-1223	-32	-28
 minien east	160	1205
-miramar	260	-802
+miramar	260	-802	-20	-16
+miramar	224	-979	-24	-24
+miramar	-383	-578	-12	-12
+miramar	-82	-790	-20	-20
+miramar	411	-87	0	4
 misr	301	312
 mmathete	-253	253
 moama	-361	1448
@@ -463,7 +475,9 @@ pagsangahan	132	1225
 pahrump	362	-1160
 paide	589	255
 palestina do pará	-57	-483
-palm beach	-281	1535
+palm beach	-281	1535	40	40
+palm beach	267	-800	-20	-16
+palm beach	126	-700	-16	-16
 palwal rural	281	774
 panruti	118	796
 paranaque city	145	1210
@@ -477,7 +491,8 @@ paços	412	-87
 pedrera	372	-49
 peligros	372	-36
 perene	-109	-752
-pervomaysk	480	308
+pervomaysk	480	308	8	12
+pervomaysk	549	438	12	12
 petersaurach	493	108
 phu loc	94	1057
 pilcomayo	-90	-778
@@ -491,10 +506,12 @@ plumbon	-67	1085
 plumstead	515	1
 poduri	465	265
 point chevalier	-369	1747
-port arthur	299	-939
+port arthur	299	-939	-24	-20
+port arthur	604	222	8	12
 port saint mary	541	-47
 pozarevac	446	212
-progress	497	1297
+progress	497	1297	36	36
+progress	403	-768	-20	-16
 pu li tuo li ya	-257	282
 pudasjärvi	654	269
 puebla de la calzada	389	-66
@@ -522,7 +539,8 @@ rastignano-carteria di sesto	444	114
 ratia	297	756
 ray pwr	212	816
 reichstett	486	78
-reservoir	-377	1450
+reservoir	-377	1450	44	40
+reservoir	423	-711	-20	-16
 rio das pedras	-228	-476
 rio dė žaneiros	-229	-432
 riviere-du-loup	478	-695
@@ -552,7 +570,8 @@ san jose de guanipa	89	-642
 san josé de las matas	193	-709
 san juan cotzal	154	-910
 san juan del sur	113	-859
-san juan nepomuceno	100	-751
+san juan nepomuceno	100	-751	-20	-20
+san juan nepomuceno	-261	-559	-12	-12
 san miguelito	91	-795
 san pablo oztotepec	192	-991
 san pedro del paraná	-268	-562
@@ -643,7 +662,8 @@ tristan suarez	-349	-586
 trittāla	108	761
 trizidela do vale	-46	-446
 trogir	435	163
-trois-rivières	463	-725
+trois-rivières	463	-725	-20	-16
+trois-rivières	160	-616	-16	-16
 trèbes	432	24
 tsinah	367	1170
 tsou-hsien	354	1170
@@ -666,7 +686,8 @@ vacoas	-203	575
 valdepenas	388	-34
 vale da amoreira	391	-77
 vallachira	104	762
-valle hermoso	257	-978
+valle hermoso	257	-978	-24	-24
+valle hermoso	-311	-645	-12	-12
 vallegrande	-185	-641
 varallo	458	83
 veintidos de febrero	196	-993
@@ -711,10 +732,14 @@ yellareddi	182	780
 yiwuhsien	293	1201
 yoichi	432	1408
 yongping	343	1053
-york	540	-11
+york	540	-11	0	4
+york	400	-767	-20	-16
+york	409	-976	-24	-20
 yutan	283	1126
 zabkowice slaskie	506	168
-zarechnyy	532	452
+zarechnyy	532	452	12	12
+zarechnyy	568	613	20	20
+zarechnyy	518	1075	32	32
 zelzate	512	38
 zeribet el oued	347	65
 zhongxin	266	1013

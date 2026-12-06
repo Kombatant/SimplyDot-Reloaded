@@ -56,10 +56,12 @@ bandar baru ayer itam	54	1003
 bani zayd	320	351
 barro duro	-58	-425
 barseloana	414	22
-bay	142	1213
+bay	142	1213	32	32
+bay	273	753	22	22
 bazre	67	-55
 başkale	380	440
-beaufort	53	1157
+beaufort	53	1157	32	32
+beaufort	324	-807	-20	-16
 bejuma	102	-683
 belaya berezka	524	335
 belceşti	473	271
@@ -81,7 +83,9 @@ bos aires	-346	-584
 boutilimitt	175	-147
 bovisio-masciago	456	92
 brajarajnagar	218	839
-brandon	279	-823
+brandon	279	-823	-20	-16
+brandon	498	-1000	-24	-20
+brandon	548	-16	0	4
 brasili'a	-158	-479
 breuckelen	407	-739
 bria	65	220
@@ -91,7 +95,8 @@ bucklands beach	-369	1749
 buckner	384	-854
 buenosuairesu	-346	-584
 buhusi	467	267
-bula	135	1233
+bula	135	1233	32	32
+bula	121	-157	0	0
 bulungu	-45	186
 buq‘ātā	332	358
 buyisonto	-248	311
@@ -109,7 +114,8 @@ cangas de onís	434	-51
 caqueza	44	-739
 carey	485	-1234
 carlopolis	-234	-497
-carlsbad	332	-1174
+carlsbad	332	-1174	-32	-28
+carlsbad	324	-1042	-28	-24
 cativa	94	-798
 caulfield north	-379	1450
 cayyolu	399	327
@@ -136,7 +142,9 @@ claro dos pocoes	-171	-442
 coacotla	179	-947
 coldstream	502	-1192
 colleyville	329	-972
-colombia	210	-774
+colombia	210	-774	-20	-16
+colombia	34	-748	-20	-20
+colombia	-202	-487	-12	-12
 colonia del valle	194	-992
 columbine	396	-1051
 comalcalco	183	-932
@@ -180,7 +188,8 @@ east melbourne	-378	1450
 edamantana	536	-1135
 eha amufu	67	78
 eksel	512	54
-el palmar	379	-12
+el palmar	379	-12	4	8
+el palmar	147	-916	-24	-24
 el parc i la llacuna del poblenou	414	22
 el sombrero	94	-671
 elampalloor	90	767
@@ -206,7 +215,8 @@ fuhlsbüttel	536	100
 fukuoko	336	1304
 fulda	506	97
 furukawamen	332	1297
-gaya	248	850
+gaya	248	850	22	22
+gaya	119	34	4	4
 gazipasa	363	323
 gedling	530	-11
 gidole	56	374
@@ -249,7 +259,8 @@ ilakno	268	809
 ilanskiy	562	961
 in guezzam	196	58
 iphone city	348	1136
-iracema	-58	-383
+iracema	-58	-383	-12	-12
+iracema	22	-610	-16	-16
 isale	-33	295
 itaguara	-204	-445
 itaiba	-89	-374
@@ -293,7 +304,8 @@ kilifi	-36	398
 kimamba	-68	371
 kirando	-74	306
 kirchwerder	534	102
-kirkland	477	-1222
+kirkland	477	-1222	-32	-28
+kirkland	455	-739	-20	-16
 kivikko	602	251
 kleczkow	511	170
 knanga	-59	224
@@ -371,7 +383,9 @@ marchin	505	52
 maria enzersdorf	481	163
 market shop	171	-626
 masan	351	1268
-maywood	340	-1182
+maywood	340	-1182	-32	-28
+maywood	419	-878	-24	-20
+maywood	409	-741	-20	-16
 mbéni	-115	434
 mckees rocks	405	-801
 mehidpur	235	757
@@ -564,7 +578,8 @@ stolberg	508	62
 strzyża	544	186
 stuhr	530	88
 suai	-93	1253
-sucre	-190	-653
+sucre	-190	-653	-16	-16
+sucre	88	-747	-20	-20
 summer hill	-339	1511
 surrey hills	-378	1451
 susangerd	316	482

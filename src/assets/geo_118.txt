@@ -76,8 +76,11 @@ benson	516	-11
 bergen op zoom	515	43
 bernay	491	6
 beteza	-244	451
-bethany	456	-1228
-bexley	514	1
+bethany	456	-1228	-32	-28
+bethany	355	-976	-24	-20
+bexley	514	1	0	4
+bexley	-340	1511	44	40
+bexley	400	-829	-20	-16
 beyza	300	524
 bhairab bāzār	241	910
 bhandara	212	796
@@ -88,7 +91,8 @@ bintulu	32	1130
 biruta	339	355
 birzebbuga	358	145
 bohuniya	503	286
-boone	362	-817
+boone	362	-817	-20	-16
+boone	421	-939	-24	-20
 boyolali	-75	1106
 brazii de sus	449	260
 brejao	-90	-366
@@ -134,9 +138,14 @@ chidawa	282	756
 chino hills	340	-1178
 chiềng cơi	213	1039
 chwng kng	296	1066
-chāndpur	232	907
+chāndpur	232	907	24	24
+chāndpur	291	783	22	22
 ciudad mante	227	-990
-claremont	341	-1177
+claremont	341	-1177	-32	-28
+claremont	-340	185	8	8
+claremont	434	-723	-20	-16
+claremont	-320	1158	32	32
+claremont	-428	1472	44	40
 cold lake	545	-1102
 corquin	146	-889
 crouch end	516	-1
@@ -160,7 +169,8 @@ dispur	261	918
 dongzhen	224	1109
 donyn rostov	472	397
 dores de guanhães	-191	-429
-dos hermanas	373	-59
+dos hermanas	373	-59	4	8
+dos hermanas	107	1230	32	32
 dourdan	485	20
 downtown dc	389	-770
 drayo	63	-60
@@ -290,7 +300,8 @@ khaya mnandi	-338	255
 khulm	367	677
 kibiya	115	87
 kigale	-19	301
-kilburn	516	-2
+kilburn	516	-2	0	4
+kilburn	-349	1386	42	38
 kirriemuir	567	-30
 kizhakkumbagam	101	764
 kodar	170	800
@@ -309,7 +320,8 @@ krasnohirka	487	376
 krimpen aan den ijssel	519	46
 kruje	415	198
 kulasegaram	84	773
-kurchatov	517	357
+kurchatov	517	357	12	12
+kurchatov	508	785	20	20
 kushikino	317	1303
 kwalalampwr	31	1017
 kwrdwba arzhantyn	-314	-642
@@ -328,9 +340,11 @@ limbourg	506	59
 lingzhi town	226	1139
 lisarow	-334	1514
 loma	419	125
-longview	325	-947
+longview	325	-947	-24	-20
+longview	461	-1229	-32	-28
 lopez jaena	108	1234
-los alamos	-376	-735
+los alamos	-376	-735	-12	-16
+los alamos	359	-1063	-28	-24
 luderitz	-266	152
 lugu	237	1208
 lukuledi	-106	388
@@ -355,7 +369,8 @@ manathans	408	-740
 mandideep	231	775
 manisa	386	274
 manjīl	367	494
-manor	197	729
+manor	197	729	22	22
+manor	303	-976	-24	-20
 manyoni	-58	348
 mao-ming	217	1109
 maple heights	414	-816
@@ -371,7 +386,9 @@ megara	380	233
 meknes	339	-55
 meridianville	349	-866
 merrillville	415	-873
-mexico	151	1207
+mexico	151	1207	32	32
+mexico	392	-919	-24	-20
+mexico	194	-991	-24	-24
 meymand	289	528
 midrand	-260	281
 mill valley	379	-1225
@@ -413,7 +430,8 @@ niederkrüchten	512	62
 nilithi	287	771
 nizwa	229	575
 noale	455	121
-nova olimpia	-148	-573
+nova olimpia	-148	-573	-16	-16
+nova olimpia	-235	-531	-12	-12
 novi travnik	442	177
 nové město	501	144
 now kandeh	367	539
@@ -484,7 +502,8 @@ pérenchies	507	30
 pālamedu	101	781
 pāsārgād	302	532
 qihama	334	1020
-qina	262	327
+qina	262	327	8	12
+qina	263	1006	32	32
 qing’an	340	1179
 qiongkulecun	381	855
 quail hill	337	-1178
@@ -502,7 +521,9 @@ reoti	259	844
 rio paranaiba	-192	-462
 rio viejo	86	-738
 rionegro	62	-754
-rockingham	-323	1157
+rockingham	-323	1157	32	32
+rockingham	447	-636	-16	-12
+rockingham	349	-798	-20	-16
 rodental	503	110
 rodynske	484	372
 rogasovci	468	160
@@ -517,16 +538,19 @@ rozhyshche	509	253
 rubio	77	-724
 sabrosa	413	-76
 sadhaura	304	772
-saint james	409	-732
+saint james	409	-732	-20	-16
+saint james	193	-813	-20	-20
 saint-jean-de-védas	436	38
 saint-martin-des-champs	486	-38
-sakata	389	1399
+sakata	389	1399	36	36
+sakata	-62	1068	28	28
 sal'vador	-130	-385
 salcea	476	264
 salor	414	694
 samāstipur	259	858
 san ginés de la jara	376	-8
-san ildefonso	151	1209
+san ildefonso	151	1209	32	32
+san ildefonso	409	-40	4	8
 san jose de la dormida	-304	-640
 san marzano sul sarno	408	146
 san narciso	150	1201
@@ -667,7 +691,10 @@ wallan	-374	1450
 wangjia	298	1067
 wexford/maryvale	437	-793
 wilanow	522	211
-woodstock	431	-807
+woodstock	431	-807	-20	-16
+woodstock	423	-884	-24	-20
+woodstock	475	-529	-14	-10
+woodstock	462	-676	-16	-12
 wārāseonī	218	800
 xa long hai	104	1072
 xituo	304	1082

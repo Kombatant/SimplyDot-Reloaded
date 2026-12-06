@@ -15,7 +15,8 @@ al ḩamīdīyah	254	555
 al-minya al-jadidah	281	308
 al-shām	335	363
 algemesi	392	-4
-alma	486	-716
+alma	486	-716	-20	-16
+alma	355	-942	-24	-20
 altamira do maranhao	-42	-455
 altınkum	374	273
 amaroo	-352	1491
@@ -128,7 +129,8 @@ dangkao	115	1049
 dar as salam	263	321
 delegacion gustavo a. madero	195	-991
 dhrosiá	385	235
-dibai	282	783
+dibai	282	783	22	22
+dibai	251	553	16	16
 digih habar es	64	460
 dimako	44	136
 dison	506	59
@@ -140,7 +142,8 @@ dortmund	515	75
 dragor	556	127
 dronero	445	74
 dunaföldvár	468	189
-dundalk	393	-765
+dundalk	393	-765	-20	-16
+dundalk	540	-64	0	4
 dzhabalpur	232	800
 dźajpur	269	758
 earl shilton	526	-13
@@ -149,12 +152,14 @@ ebejico	63	-758
 edinburgh of the seven seas	-371	-123
 egarkunr	238	868
 ehrbil'	362	440
-el carmen	-369	-720
+el carmen	-369	-720	-12	-16
+el carmen	85	-734	-20	-20
 el kahira	301	312
 ellesmere port town	533	-29
 embalse	-322	-644
 emmendingen	481	79
-emporia	384	-962
+emporia	384	-962	-24	-20
+emporia	367	-775	-20	-16
 emsburen	524	73
 enfield town	517	-1
 enkakad	107	763
@@ -187,7 +192,8 @@ ginan	354	1368
 ginch'i	90	382
 gjai khanh	466	1250
 gjong gja	210	1058
-glen cairn	453	-759
+glen cairn	453	-759	-20	-16
+glen cairn	461	-648	-16	-12
 gligbeuadji	52	-67
 globe	334	-1108
 gogāpur	236	755
@@ -231,14 +237,17 @@ hòa thành	113	1061
 ichinohe	402	1413
 icononzo	42	-745
 ijebu-jesa	77	48
-ilam	336	464
+ilam	336	464	14	14
+ilam	269	879	23	23
+ilam	-435	1726	52	48
 ilanji	90	773
 ilava	490	182
 indore	227	758
 inhangapi	-14	-479
 inzari	347	714
 ipatinga	-195	-425
-irvine	337	-1178
+irvine	337	-1178	-32	-28
+irvine	556	-47	0	4
 isfahana	327	517
 itacare	-143	-390
 itaim paulista	-235	-464
@@ -282,7 +291,8 @@ khalīl shahr	367	536
 khatauli	293	777
 khenchela	354	71
 khetri	280	758
-khoni	193	731
+khoni	193	731	22	22
+khoni	423	424	16	16
 khujand	403	696
 kijiv	505	305
 kim-hoâ-chhī	291	1196
@@ -304,7 +314,8 @@ komījān	347	493
 konakri	95	-137
 kondasamudram	129	789
 kopenkhagen	557	126
-kora	-16	294
+kora	-16	294	8	8
+kora	352	1363	36	36
 korolyov	502	287
 korotchaevo	659	782
 kota samarahan	15	1105
@@ -335,7 +346,8 @@ le robert	147	-609
 leavenworth	393	-949
 leczna	513	229
 leczyca	521	192
-leek	532	64
+leek	532	64	4	8
+leek	531	-20	0	4
 leffrinckoucke	510	25
 lei bao cheng	-43	153
 lezhnevo	568	409
@@ -366,7 +378,8 @@ marfil	210	-1013
 marmande	445	2
 maromandia	-142	481
 martin kertváros	481	208
-maryborough	-255	1527
+maryborough	-255	1527	40	40
+maryborough	-370	1437	44	40
 masina	-44	154
 matias romero avendano	169	-950
 mdiq	357	-53
@@ -396,7 +409,8 @@ montevidi'o	-349	-562
 montornes del valles	415	23
 montréal	455	-736
 moratalaz	404	-36
-morehead	373	-872
+morehead	373	-872	-24	-20
+morehead	382	-834	-20	-16
 moss bluff	303	-932
 mostyska	498	232
 moyobamba	-60	-770
@@ -406,7 +420,8 @@ mulungu	-43	-390
 mumbai	191	729
 muncie	402	-854
 mundargi	152	759
-muri	469	75
+muri	469	75	4	8
+muri	234	859	22	22
 musanze	-15	296
 mvita	-41	397
 mwadui	-36	336
@@ -450,7 +465,8 @@ otllak	407	199
 ottersweier	487	81
 ouahigouya	136	-24
 owfa	547	560
-paita	-51	-811
+paita	-51	-811	-20	-20
+paita	-221	1664	44	44
 pajok	39	325
 palmares	-87	-356
 palmitos	-271	-532
@@ -471,10 +487,12 @@ pieksaemaeki	623	271
 pieńsk	512	150
 pilón	199	-773
 pires ferreira	-42	-406
-pishin	306	670
+pishin	306	670	20	20
+pishin	261	618	14	14
 podari	442	238
 poessneck	507	116
-pointe-noire	-48	119
+pointe-noire	-48	119	4	4
+pointe-noire	162	-618	-16	-16
 polasara	197	848
 pont-viau	456	-737
 portoprensa	185	-723
@@ -493,7 +511,9 @@ quilo-quilo	139	1212
 raghunathpur	235	867
 rahim yar khan	284	703
 raipur rani	306	770
-ramsey	453	-934
+ramsey	453	-934	-24	-20
+ramsey	411	-741	-20	-16
+ramsey	543	-44	0	4
 ranchuelo	224	-802
 renigunta	137	795
 riedlingen	482	95
@@ -508,7 +528,8 @@ rājgīr	250	854
 rājākhera	269	782
 rạch giá	100	1051
 saint paul's	174	-628
-saint-benoit	-210	557
+saint-benoit	-210	557	16	16
+saint-benoit	466	3	4	8
 sairang	238	927
 saladillo	-356	-598
 salmas	382	448
@@ -522,7 +543,11 @@ san miguel vindho	200	-993
 san pa tong	186	989
 san pedro de coche	108	-640
 sangueya	107	-144
-santa bárbara	78	-712
+santa bárbara	78	-712	-16	-16
+santa bárbara	-200	-434	-12	-12
+santa bárbara	144	-912	-24	-24
+santa bárbara	-377	-720	-12	-16
+santa bárbara	59	-756	-20	-20
 santa clara la laguna	147	-913
 santa maria a monte	437	107
 santa maria coatepec	191	-976
@@ -572,7 +597,10 @@ steinheim am albuch	487	101
 stöcken	524	97
 subusub	162	1205
 sud jan	325	504
-summit	407	-744
+summit	407	-744	-20	-16
+summit	418	-878	-24	-20
+summit	472	-1224	-32	-28
+summit	321	-1110	-28	-28
 sundergarh	221	840
 sungailiat	-19	1061
 são domingos do maranhão	-56	-444
@@ -605,7 +633,11 @@ tinley park	416	-878
 tirumakudal narsipur	122	769
 tlacotalpan	186	-957
 tlaltenango	192	-983
-toledo	417	-836
+toledo	417	-836	-20	-16
+toledo	104	1236	32	32
+toledo	-247	-537	-12	-12
+toledo	399	-40	4	8
+toledo	73	-725	-20	-20
 tomaszow mazowiecki	515	200
 torhout	511	31
 torremaggiore	417	153
@@ -648,7 +680,8 @@ voerde	516	67
 vostochnoe degunino	559	376
 vyshkovo	480	234
 wake forest	360	-785
-walden	509	-1140
+walden	509	-1140	-28	-24
+walden	416	-742	-20	-16
 waransy	253	830
 warriewood	-337	1513
 wasilkow	532	232
@@ -667,7 +700,8 @@ wigston magna	526	-11
 williamson	347	-1125
 wilsonton	-275	1519
 wincanton	511	-24
-winthrop	424	-710
+winthrop	424	-710	-20	-16
+winthrop	-321	1158	32	32
 wolfenbüttel	522	105
 wołczyn	510	180
 wuhu	314	1184
@@ -675,7 +709,8 @@ xaltianguis	171	-997
 xianyang shi	343	1087
 xinshi	310	1131
 xuân mai	209	1056
-yalta	445	342
+yalta	445	342	12	12
+yalta	470	373	8	12
 yamakita	354	1391
 yantayy	375	1214
 yatağan	373	281

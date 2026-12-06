@@ -9,11 +9,13 @@ airola	411	146
 airuk	73	1688
 al aaroui	350	-30
 al hirak	327	363
-al mahmudiyah	331	444
+al mahmudiyah	331	444	12	12
+al mahmudiyah	312	305	8	12
 al majaridah	191	419
 al qubbah	328	222
 albert park/radisson heights	510	-1140
-alcala	47	-758
+alcala	47	-758	-20	-20
+alcala	158	1205	32	32
 alcochete	388	-90
 alezio	401	181
 almato	433	769
@@ -36,7 +38,9 @@ ardal	320	507
 argenteuil	489	22
 arima	106	-613
 arinos	-159	-461
-arlington	327	-971
+arlington	327	-971	-24	-20
+arlington	389	-771	-20	-16
+arlington	482	-1221	-32	-28
 armthorpe	535	-11
 arroio do tigre	-293	-531
 artëm	434	1322
@@ -110,7 +114,8 @@ cacimbinhas	-94	-370
 cafelandia	-246	-533
 cahokia	386	-902
 caijiagang	297	1065
-caledon	439	-800
+caledon	439	-800	-20	-16
+caledon	-342	194	8	8
 calendario	414	-85
 camiling	157	1204
 campo de la cruz	104	-749
@@ -150,7 +155,8 @@ colico piano	461	94
 colonia caroya	-310	-641
 colonia nativitas	194	-991
 conglin	290	1070
-cornwall	450	-747
+cornwall	450	-747	-20	-16
+cornwall	462	-632	-16	-12
 cougar ridge	511	-1142
 courthézon	441	49
 csengcsou	348	1136
@@ -192,7 +198,9 @@ ervalia	-208	-427
 esch-sur-alzette	495	60
 evington	526	-11
 ezhva	618	507
-falmouth	502	-51
+falmouth	502	-51	0	4
+falmouth	185	-777	-20	-20
+falmouth	170	-618	-16	-16
 faqirwali	295	730
 federacion	-310	-579
 fengtai	396	1177
@@ -267,7 +275,8 @@ ilampillai	116	780
 ilijas	440	183
 inchkhon	375	1267
 induno olona	458	88
-inkster	500	-972
+inkster	500	-972	-24	-20
+inkster	423	-833	-20	-16
 ipumirim	-271	-521
 isafahana	327	517
 isfahan	327	517
@@ -308,7 +317,8 @@ katsuren-haebaru	263	1279
 kaufering	481	109
 kawaida	-11	368
 kearny	408	-741
-kerman	303	571
+kerman	303	571	14	14
+kerman	367	-1201	-32	-28
 khalari	237	850
 khao saming	124	1024
 khot'kovo	563	380
@@ -337,7 +347,8 @@ la nova esquerra de l'eixample	414	21
 ladner	491	-1231
 lagoa do itaenga	-79	-353
 lagoa vermelha	-282	-515
-lahat	-38	1035
+lahat	-38	1035	28	28
+lahat	45	1010	32	32
 lakes by the bay	256	-803
 lancing	508	-3
 lanester	478	-33
@@ -408,7 +419,8 @@ monona	431	-893
 montanha	-181	-404
 montes claros de goias	-160	-514
 montevista	77	1260
-monticello	453	-938
+monticello	453	-938	-24	-20
+monticello	417	-747	-20	-16
 montreal-nord	456	-736
 moorreesburg	-332	187
 moravsky krumlov	490	163
@@ -429,9 +441,12 @@ namp’o	387	1254
 nandajie	293	1059
 naregal	156	758
 nasim shahr	356	512
-nata	-202	262
-navegantes	-126	134
-nazareno	-212	-446
+nata	-202	262	8	8
+nata	83	-805	-20	-20
+navegantes	-126	134	4	4
+navegantes	-269	-487	-12	-12
+nazareno	-212	-446	-12	-12
+nazareno	254	-1034	-24	-24
 nazaria	-53	-428
 nek'emte	91	366
 new yorke	407	-740
@@ -444,7 +459,8 @@ nottuln	519	74
 nova canaã do norte	-106	-557
 novellara	448	107
 novohrodivka	482	373
-nueva esperanza	-245	-549
+nueva esperanza	-245	-549	-12	-12
+nueva esperanza	91	-793	-20	-20
 nuevo baztán	404	-32
 nujorka	407	-740
 nurlat	544	508
@@ -457,10 +473,13 @@ olinala	178	-987
 olindina	-114	-383
 oltaszyn	511	170
 onsala	574	120
-ontario	341	-1177
+ontario	341	-1177	-32	-28
+ontario	440	-1170	-28	-24
+ontario	408	-826	-20	-16
 orobó	-77	-356
 orunia-św. wojciech-lipce	543	186
-oviedo	434	-58
+oviedo	434	-58	4	8
+oviedo	287	-812	-20	-16
 oyem	16	116
 p. j. cholapuram	109	783
 pagani	407	146
@@ -478,7 +497,8 @@ penshurst	-340	1511
 pequin	399	1164
 perechyn	487	225
 pet-kîn	399	1164
-peterborough	526	-2
+peterborough	526	-2	0	4
+peterborough	443	-783	-20	-16
 pešāvara	340	716
 pho chau	185	1054
 pichanal	-233	-642
@@ -514,7 +534,8 @@ raikot	306	756
 rajon luokhu	225	1141
 ras al khaimah	258	559
 razdol'noye	435	1319
-rensselaer	426	-737
+rensselaer	426	-737	-20	-16
+rensselaer	409	-872	-24	-20
 reẕvān	276	561
 rheinau	487	79
 rio cauto	206	-769
@@ -573,12 +594,15 @@ silvis	415	-904
 sint-denijs-westrem	510	37
 sjeverni kartum	156	325
 slavuta	503	269
-sokol	558	375
+sokol	558	375	12	12
+sokol	518	1074	32	32
 soldanesti	478	288
 sorumsand	600	112
 south bunbury	-333	1156
 southwest schuylkill	399	-752
-spring hill	285	-825
+spring hill	285	-825	-20	-16
+spring hill	358	-869	-24	-20
+spring hill	-275	1530	40	40
 st. paul parish	170	-618
 staphorst	526	62
 strabane	548	-75
@@ -654,7 +678,8 @@ vengurla	159	736
 vernyj	433	769
 victor rosales	229	-1027
 vilanova de arousa	426	-88
-vilar	406	-86
+vilar	406	-86	0	4
+vilar	107	792	22	22
 vilkpėdė	547	252
 villalbilla	404	-33
 villatora	454	120

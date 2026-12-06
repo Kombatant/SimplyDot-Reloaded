@@ -17,7 +17,8 @@ akonolinga	38	122
 ak’ordat	155	379
 al bayda'	328	218
 al-'ubur	302	315
-alekseyevka	556	378
+alekseyevka	556	378	12	12
+alekseyevka	532	505	16	16
 altlußheim	493	85
 alto paraiso de goias	-141	-475
 amacuzac	186	-994
@@ -64,7 +65,8 @@ barhi majra	301	773
 barsbuettel	536	102
 bartolome maso	202	-769
 batala	318	752
-bayan	461	1274
+bayan	461	1274	32	32
+bayan	293	480	12	12
 bayt līd	323	351
 bed	224	699
 behbahan	306	502
@@ -95,7 +97,8 @@ bornstedt	524	130
 borsbeek	512	45
 borsdorf	514	125
 bovec	463	136
-bowen	-200	1482
+bowen	-200	1482	40	40
+bowen	-350	-675	-12	-12
 box hill south	-378	1451
 brades	168	-622
 branquinha	-92	-360
@@ -117,8 +120,10 @@ calcuta	226	884
 campo ramon	-275	-550
 canguaretama	-64	-351
 cannington	-320	1159
-canyon lake	299	-983
-capitol hill	389	-770
+canyon lake	299	-983	-24	-20
+canyon lake	337	-1173	-32	-28
+capitol hill	389	-770	-20	-16
+capitol hill	493	-1230	-32	-28
 carius	-65	-395
 castro valley	377	-1221
 cat ba	207	1070
@@ -130,7 +135,8 @@ chaodzou	237	1166
 chasse-sur-rhône	456	48
 chehndu	307	1041
 chiang khong	203	1004
-chiba	356	1401
+chiba	356	1401	36	36
+chiba	336	1048	32	32
 chikusei	363	1400
 chinchina	50	-756
 chinjeou si	220	1087
@@ -152,7 +158,8 @@ coatetelco	187	-993
 colva	153	739
 coroata	-41	-441
 cotabato	72	1242
-craigieburn	-376	1450
+craigieburn	-376	1450	44	40
+craigieburn	-302	308	8	8
 croix	507	31
 cubatao	-239	-464
 cölbe	509	88
@@ -220,15 +227,21 @@ gaillac	439	19
 garra	218	801
 gaurnadi	230	902
 gauting	481	114
-gazi	353	251
+gazi	353	251	8	12
+gazi	397	430	12	12
 gaziyantepa	371	374
 gebze	408	294
 geetbets	509	51
 gelan	300	1071
 gemunde	413	-86
 general fernandez oro	-390	-679
-george town	54	1003
-georgetown	68	-582
+george town	54	1003	32	32
+george town	193	-814	-20	-20
+george town	235	-758	-20	-16
+georgetown	68	-582	-16	-16
+georgetown	306	-977	-24	-20
+georgetown	437	-799	-20	-16
+georgetown	-79	-144	0	0
 gersthofen	484	109
 ghanpur	178	794
 ghwayakyl	-22	-799
@@ -320,7 +333,8 @@ kearneys spring	-276	1519
 kedougou	126	-122
 keflavik	640	-226
 kelowna	499	-1195
-kenwood	418	-876
+kenwood	418	-876	-24	-20
+kenwood	392	-844	-20	-16
 khairabad	275	808
 khoroshiv	506	284
 kibwezi	-24	380
@@ -371,9 +385,13 @@ livada	479	231
 llazicë	426	208
 lohardaga	234	847
 lohogaon	186	739
-long beach	338	-1182
+long beach	338	-1182	-32	-28
+long beach	406	-737	-20	-16
+long beach	304	-892	-24	-20
 longowal	302	757
-los angeles	341	-1182
+los angeles	341	-1182	-32	-28
+los angeles	-375	-724	-12	-16
+los angeles	404	-37	4	8
 los-andzeles	341	-1182
 loschwitz	511	138
 loutraki	380	230
@@ -395,7 +413,8 @@ manoel emidio	-80	-439
 manoufla	66	-56
 marcq-en-barœul	507	31
 maria la baja	100	-753
-maro	92	177
+maro	92	177	4	4
+maro	219	819	22	22
 masyw	-97	-357
 mataram	-86	1161
 mawang	289	1090
@@ -404,7 +423,8 @@ mazara del vallo	377	126
 mecatlan	202	-977
 medinae	245	396
 mehestan	360	507
-melbourne	-378	1450
+melbourne	-378	1450	44	40
+melbourne	281	-806	-20	-16
 melouza	360	42
 menen	508	31
 menzel heurr	367	110
@@ -441,7 +461,8 @@ nantong	320	1209
 naushahra	332	742
 naval station guantanamo bay	199	-751
 navua	-182	1782
-nawa	329	360
+nawa	329	360	12	12
+nawa	270	750	22	22
 nazare da mata	-77	-352
 nazira	269	947
 ndendé	-24	114
@@ -484,7 +505,8 @@ oss	518	55
 overijse	508	45
 p'u-t'o	313	1214
 pachgaon	167	742
-pacific palisades	340	-1185
+pacific palisades	340	-1185	-32	-28
+pacific palisades	214	-1580	-40	-40
 paech'on-up	380	1263
 pagnébly	72	-71
 pallikunnu	119	754
@@ -544,7 +566,8 @@ razam	184	837
 reigate	512	-2
 restinga seca	-298	-534
 reçani	313	-43
-richmond west	256	-804
+richmond west	256	-804	-20	-16
+richmond west	498	-972	-24	-20
 rio de zhaneiro	-229	-432
 rogoredo	454	92
 roque pérez	-354	-593
@@ -598,8 +621,10 @@ sidnejus	-339	1512
 sierakow	527	161
 simleu silvaniei	472	228
 simonésia	-201	-420
-sindo	398	1242
-singapur	175	781
+sindo	398	1242	36	36
+sindo	-5	342	12	12
+singapur	175	781	22	22
+singapur	13	1039	32	32
 singānuram	188	795
 sipalay	98	1224
 sità del cao	-339	184
@@ -621,7 +646,8 @@ stribro	498	130
 sucupira do norte	-65	-442
 sucy-en-brie	488	25
 sultan kudarat	72	1243
-sun city	336	-1123
+sun city	336	-1123	-28	-28
+sun city	337	-1172	-32	-28
 sungai sumun	39	1009
 szydlowiec	512	209
 são bernardo	-34	-424
@@ -660,7 +686,8 @@ tongchuan	349	1090
 tonya	409	393
 torbali	382	273
 trelaze	474	-5
-trinity	282	-827
+trinity	282	-827	-20	-16
+trinity	173	-628	-16	-16
 trowbridge	513	-22
 tsaochowfu	352	1155
 tsinan	367	1170
@@ -680,7 +707,10 @@ vadghar	190	731
 vaires-sur-marne	489	26
 valente	-114	-395
 valle de la pascua	92	-660
-valparaíso	-330	-716
+valparaíso	-330	-716	-12	-16
+valparaíso	-212	-509	-12	-12
+valparaíso	228	-1036	-24	-24
+valparaíso	12	-757	-20	-20
 varadarajampettai	114	794
 varberg	571	123
 vauvert	437	43
@@ -693,7 +723,9 @@ villa de etla	172	-968
 villa del rio	380	-43
 villa emilio carranza	200	-966
 villa poeta josé gálvez barrenechea	-122	-769
-villanueva	53	-720
+villanueva	53	-720	-20	-20
+villanueva	153	-880	-24	-24
+villanueva	86	1248	32	32
 villaviciosa de odon	404	-39
 villers-cotterets	493	31
 vilnyansk	479	354

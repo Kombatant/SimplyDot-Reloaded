@@ -10,7 +10,8 @@ al badā’i‘ al wusţá	260	437
 al bahah	200	415
 al bajur	304	310
 al yamun	325	352
-alameda	378	-1223
+alameda	378	-1223	-32	-28
+alameda	372	-47	4	8
 alasia	65	32
 albardon	-314	-685
 alcalà de xivert	403	2
@@ -90,7 +91,8 @@ bordesholm	542	100
 bossley park	-339	1509
 bouansa	-42	138
 bourbourg	509	22
-braganca	-11	-468
+braganca	-11	-468	-12	-12
+braganca	418	-68	0	4
 brasiléia	-110	-687
 brazíliaváros	-158	-479
 brumath	487	77
@@ -114,9 +116,12 @@ callosa de segura	381	-9
 camaligan	136	1232
 campbellsville	373	-853
 campestre villas del álamo	201	-987
-campina	382	-30
+campina	382	-30	4	8
+campina	451	257	8	12
 can baró	414	22
-canton	423	-835
+canton	423	-835	-20	-16
+canton	406	-900	-24	-20
+canton	231	1132	32	32
 cantonment	306	-873
 carambeí	-250	-501
 carapelle	414	157
@@ -154,7 +159,10 @@ court-saint-étienne	506	46
 crawfordsville	400	-869
 cruzeiro	-226	-450
 cuncjina	296	1066
-córdoba	-314	-642
+córdoba	-314	-642	-12	-12
+córdoba	379	-48	4	8
+córdoba	189	-969	-24	-24
+córdoba	96	-748	-20	-20
 călan	457	230
 daiyienz	379	1126
 dalipuga	83	1243
@@ -199,13 +207,19 @@ estavayer-le-lac	468	68
 evansdale	536	-1135
 fercal	-156	-479
 filadel'fij	400	-752
-florida	215	-782
+florida	215	-782	-20	-16
+florida	33	-762	-20	-20
+florida	-341	-562	-12	-12
+florida	-368	-727	-12	-16
+florida	184	-666	-16	-16
+florida	150	-888	-24	-24
 fordham	409	-739
 fort knox	379	-860
 fort lupton	401	-1048
 fortvorto	327	-973
 fratautii noi	479	258
-freshwater	-338	1513
+freshwater	-338	1513	44	40
+freshwater	507	-15	0	4
 fuessen	476	107
 fujiidera	346	1356
 funaishikawa	365	1406
@@ -215,14 +229,16 @@ gamō	359	1398
 gavar	404	451
 geidam	129	119
 giang vo	210	1058
-gizo	-81	1568
+gizo	-81	1568	44	44
+gizo	300	312	8	12
 goa	137	1235
 goekcaege	420	599
 gola gokarannath	281	805
 gorodets	567	435
 govindgarh	275	770
 gqeberha	-340	256
-grange hill	183	-782
+grange hill	183	-782	-20	-20
+grange hill	516	1	0	4
 grasberg	532	90
 großschönau	509	147
 gruenstadt	496	82
@@ -263,7 +279,8 @@ hānsi	291	760
 iaşi	472	276
 igarata	-232	-462
 ilinden	420	216
-ilion	380	237
+ilion	380	237	8	12
+ilion	430	-750	-20	-16
 ilorin	85	45
 indaur	227	758
 inhauma	-195	-444
@@ -343,7 +360,9 @@ kyōtamba	352	1354
 kārzīn	284	531
 kātoya	236	881
 l'ile-saint-denis	489	23
-la concepción	106	-718
+la concepción	106	-718	-16	-16
+la concepción	85	-826	-20	-20
+la concepción	119	-862	-24	-24
 lai chau	224	1035
 langwedel	530	92
 lanskroun	499	166
@@ -377,7 +396,9 @@ ly son	154	1091
 ma tau kok	223	1142
 macambira	-107	-375
 maclovio rojas	325	-1168
-madalena	-49	-396
+madalena	-49	-396	-12	-12
+madalena	411	-86	0	4
+madalena	385	-285	-4	0
 madre de deus	-127	-386
 magta' lahjar	175	-131
 maków podhalański	497	197
@@ -406,13 +427,16 @@ metamórfosi	381	238
 mezica	465	149
 millbrook	325	-864
 minamiashigara	353	1391
-minden	523	89
+minden	523	89	4	8
+minden	326	-933	-24	-20
 mineros	-171	-632
 minsko	539	276
 modesto	376	-1210
 monte siao	-224	-466
-montecristo	83	-745
-monterey	366	-1219
+montecristo	83	-745	-20	-20
+montecristo	-313	-639	-12	-12
+monterey	366	-1219	-32	-28
+monterey	257	-1003	-24	-24
 montevide'o	-349	-562
 monticello conte otto	456	116
 moreira sales	-240	-530
@@ -553,13 +577,15 @@ salfadwr bahya	-130	-385
 saltburn-by-the-sea	546	-10
 salvadori	-130	-385
 salāya	223	696
-samana	302	762
+samana	302	762	22	22
+samana	192	-693	-16	-16
 sambrial	325	744
 sambuca di sicilia	377	131
 san cipirello	380	132
 san josé de mayo	-343	-567
 san juan tehuixtitlan	191	-988
-san julian	210	-1022
+san julian	210	-1022	-24	-24
+san julian	-178	-629	-16	-16
 san pedro los banos	196	-998
 san vicente de tagua tagua	-344	-711
 sanglao si	285	1179
@@ -568,7 +594,8 @@ sansheng	299	1066
 sant andreu	414	22
 santa lúcia	-217	-481
 santa maría tulantongo	195	-989
-santa terezinha	-128	-395
+santa terezinha	-128	-395	-12	-12
+santa terezinha	-105	-505	-16	-16
 santanyi	394	31
 santos dumont	-215	-436
 sao domingos do azeitao	-68	-446
@@ -586,13 +613,15 @@ seevetal	534	100
 segunda jerusalen - azunguillo	-60	-773
 sepenedyokaha	98	-52
 sergach	555	455
-shahpur	167	768
+shahpur	167	768	22	22
+shahpur	323	725	20	20
 shahr sultan	296	710
 shahr-e bābak	301	551
 shajin	340	1048
 shan-t'ou-shih	234	1167
 shanwang	365	1187
-shelbyville	355	-865
+shelbyville	355	-865	-24	-20
+shelbyville	395	-858	-20	-16
 sheng an dong ni ao	294	-985
 shenzhenwan	225	1139
 sherghati	246	848
@@ -626,7 +655,8 @@ sumenep	-70	1139
 sumerpur	252	731
 sunzha	433	450
 surat thani	91	993
-sweetwater	258	-804
+sweetwater	258	-804	-20	-16
+sweetwater	325	-1004	-24	-20
 sychëvka	558	343
 são joão do oeste	-271	-536
 são nicolau	-282	-553
@@ -681,7 +711,8 @@ vacha	558	428
 vadsø	701	297
 valeggio sul mincio	454	107
 vallo della lucania	402	153
-varzea	149	-235
+varzea	149	-235	-4	-4
+varzea	-63	-354	-12	-12
 velikovechnoye	449	398
 veszprém	471	179
 vettanad	86	769
@@ -690,7 +721,8 @@ villa de san francisco	142	-870
 villa unida	92	-796
 villacidro	395	87
 vinca	448	206
-vincennes	488	24
+vincennes	488	24	4	8
+vincennes	387	-875	-24	-20
 viota	44	-745
 vojnik	463	153
 voorthuizen	522	56
@@ -698,7 +730,8 @@ vorotynets	561	459
 vukan	306	1143
 wadi	171	770
 wailea-makena	207	-1564
-wallingford	415	-728
+wallingford	415	-728	-20	-16
+wallingford	516	-11	0	4
 weno	74	1518
 westergate	508	-7
 whitburn	559	-37
@@ -712,7 +745,8 @@ xiluo	238	1205
 xu si	316	1203
 yafa	327	353
 yaprakli	408	338
-yarkovo	574	671
+yarkovo	574	671	20	20
+yarkovo	548	826	28	28
 yarm	545	-14
 yartsevo	551	327
 yei	41	307

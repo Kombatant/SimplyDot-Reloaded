@@ -67,7 +67,8 @@ baykalovo	574	638
 bayt liqya	319	351
 bayt liqyā	319	351
 bayt ula	316	350
-beerwah	340	746
+beerwah	340	746	22	22
+beerwah	-269	1530	40	40
 bela vista de goiás	-170	-490
 bengalurus	130	776
 berestyn	494	354
@@ -136,14 +137,16 @@ ciudad coahuila	322	-1150
 ciudad de chiautla de tapia	183	-986
 coacoatzintla	197	-969
 colonia del sol	229	-1099
-columbia heights	389	-770
+columbia heights	389	-770	-20	-16
+columbia heights	450	-933	-24	-20
 comox	497	-1249
 concon	-329	-715
 cookham	516	-7
 coracora	-150	-738
 cox's bazar	214	920
 coyhaique	-456	-721
-cranston	418	-714
+cranston	418	-714	-20	-16
+cranston	509	-1140	-28	-24
 cristo	449	86
 cờ đỏ	101	1054
 daemmam	264	501
@@ -161,13 +164,16 @@ diarbekr	379	402
 didievi	71	-49
 diepenbeek	509	54
 dierkow-neu	541	122
-discovery bay	223	1140
+discovery bay	223	1140	32	32
+discovery bay	379	-1216	-32	-28
+discovery bay	185	-774	-20	-20
 diyarubakuru	379	402
 dizicheh	324	515
 dornakal	174	801
 dufferin grove	437	-794
 duiwelskloof	-237	301
-dunlap	416	-859
+dunlap	416	-859	-20	-16
+dunlap	354	-854	-24	-20
 duque de caxias	-228	-433
 dĕ̤ng-uāng	230	1137
 echemmaia est	321	-86
@@ -176,10 +182,13 @@ edosaki	360	1403
 el baix guinardo	414	22
 el naranjo	225	-993
 el obeid	132	302
-el triunfo	-19	-800
+el triunfo	-19	-800	-20	-20
+el triunfo	131	-870	-24	-24
 eleftherés	408	243
 elne	426	30
-englewood	396	-1050
+englewood	396	-1050	-28	-24
+englewood	409	-740	-20	-16
+englewood	418	-876	-24	-20
 eqbālīyeh	353	515
 esaphahana	327	517
 escuintla	143	-908
@@ -188,7 +197,8 @@ fadhigaradle	62	453
 fale old settlement	-94	-1712
 falmey	126	29
 fisksätra	593	183
-fitchburg	426	-718
+fitchburg	426	-718	-20	-16
+fitchburg	430	-895	-24	-20
 flein	491	92
 fontaine-les-dijon	473	50
 foret	506	57
@@ -203,7 +213,8 @@ garcía	258	-1006
 garsen	-23	401
 gatalajara	207	-1033
 gawān	284	784
-geneseo	428	-778
+geneseo	428	-778	-20	-16
+geneseo	414	-902	-24	-20
 ghaura	245	791
 gia hưng	308	1208
 giessendam	518	48
@@ -285,7 +296,8 @@ kajaran	392	462
 kallakurichi	117	790
 kamatgi	161	758
 kampong dungun	32	1013
-kandahār	316	657
+kandahār	316	657	18	18
+kandahār	189	772	22	22
 kandāri	211	758
 kanpala	3	326
 karacis	249	670
@@ -334,7 +346,8 @@ kızılcaşar	398	327
 la felguera	433	-57
 la huacana	190	-1018
 la pasa	-165	-682
-la pradera	-68	-799
+la pradera	-68	-799	-20	-20
+la pradera	207	-1003	-24	-24
 la-pas shaary	-165	-682
 lac-brome	452	-725
 laguna niguel	335	-1177
@@ -365,7 +378,8 @@ lugano	460	90
 lys'va	581	578
 lālru	305	768
 mabaruma	82	-598
-madridejos	395	-35
+madridejos	395	-35	4	8
+madridejos	98	1233	32	32
 manalūrpettai	120	791
 mandaqui	-235	-466
 manila	146	1210
@@ -438,15 +452,19 @@ origgio	456	90
 orpington	514	1
 orunia gorna-gdansk poludnie	543	186
 ostroda	537	200
-otaki	353	1402
+otaki	353	1402	36	36
+otaki	-408	1752	52	48
 ovrin	355	511
-oyster bay	409	-735
+oyster bay	409	-735	-20	-16
+oyster bay	-340	1511	44	40
 pakdasht	355	517
 pallipattu	133	794
 panatina	-94	1600
 panjāb	344	670
 paray-vieille-poste	487	24
-paraíso	98	-839
+paraíso	98	-839	-24	-24
+paraíso	180	-712	-16	-16
+paraíso	-236	-467	-12	-12
 peixing	301	1075
 pesochnyy	601	302
 petroşani	454	234
@@ -455,7 +473,8 @@ peñaranda	154	1210
 pfalzdorf	517	62
 phulwartanr	238	862
 pien	-261	-494
-pila	532	167
+pila	532	167	4	8
+pila	142	1214	32	32
 pinellas park	278	-827
 pirangut	185	737
 pitesti	448	249
@@ -489,7 +508,8 @@ razzakov	398	695
 reef al fujairah city	251	562
 rhoon	519	44
 rincon chamula	172	-929
-rio	383	218
+rio	383	218	8	12
+rio	-229	-432	-12	-12
 rio primero	-313	-636
 ritchie	-290	246
 riva del garda	459	108
@@ -551,7 +571,8 @@ slawno	544	167
 soelde	515	76
 sofie	427	233
 sojās	362	485
-soko	-75	1124
+soko	-75	1124	28	28
+soko	80	-27	0	0
 sravana belgola	129	765
 sroda wielkopolska	522	173
 ssujeou si	313	1206
@@ -617,7 +638,8 @@ venginissery	105	762
 verdejante	-79	-390
 verkhneural’sk	539	592
 verkhnye vodyane	480	240
-versailles	488	21
+versailles	488	21	4	8
+versailles	381	-847	-20	-16
 videm pri ptuju	464	159
 vigliano biellese	456	81
 vila medeiros	-235	-466
@@ -638,10 +660,15 @@ waimea	200	-1557
 waka	71	372
 warnemünde	542	121
 watampone	-45	1203
-waterford	427	-834
+waterford	427	-834	-20	-16
+waterford	523	-71	0	4
+waterford	376	-1208	-32	-28
+waterford	428	-882	-24	-20
 waxxari	387	874
-wayne	409	-743
-webster	421	-719
+wayne	409	-743	-20	-16
+wayne	422	-970	-24	-20
+webster	421	-719	-20	-16
+webster	295	-951	-24	-20
 werota	119	377
 wilhelmitor - nord	523	105
 wu-hsi-shih	316	1203

@@ -81,7 +81,11 @@ bayān	293	480
 beardstown	400	-904
 bebou	64	-34
 behbahān	306	502
-bela vista	-236	-466
+bela vista	-236	-466	-12	-12
+bela vista	-221	-565	-16	-16
+bela vista	-78	138	4	4
+bela vista	412	-86	0	4
+bela vista	169	-250	-4	-4
 belaguntha	199	846
 benoa	-88	1152
 bensonhurst	406	-740
@@ -130,8 +134,12 @@ casalgrande	446	107
 cataraqui westbrook	443	-766
 cathedral city	338	-1165
 celestún	209	-904
-central	306	-910
-centreville	388	-774
+central	306	-910	-24	-20
+central	-111	-421	-12	-12
+central	435	-805	-20	-16
+central	223	1142	32	32
+centreville	388	-774	-20	-16
+centreville	386	-901	-24	-20
 cervelló	414	20
 changdao	342	1053
 changwwn	352	1287
@@ -148,7 +156,8 @@ colorado triangle	390	-770
 colton	341	-1173
 cooper city	261	-803
 corrales	352	-1066
-countryside	390	-774
+countryside	390	-774	-20	-16
+countryside	418	-879	-24	-20
 craiova	443	238
 cuatro ciénegas de carranza	270	-1021
 custódia	-81	-376
@@ -197,9 +206,11 @@ estat de berlín	525	134
 estebanía	185	-706
 evora	386	-79
 fairburn	336	-846
-fall river	417	-712
+fall river	417	-712	-20	-16
+fall river	448	-636	-16	-12
 ferkessedougou	96	-52
-ferreiros	-74	-352
+ferreiros	-74	-352	-12	-12
+ferreiros	414	-86	0	4
 floris	389	-774
 follonica	429	108
 fontenay-sous-bois	489	25
@@ -273,7 +284,8 @@ ilha de itamaracá	-77	-348
 illawong	-340	1510
 illkirch-graffenstaden	485	77
 innsbruck	473	114
-ironwood	491	-1231
+ironwood	491	-1231	-32	-28
+ironwood	465	-902	-24	-20
 itapua do oeste	-92	-632
 izamira	384	271
 izumiru	384	271
@@ -361,7 +373,8 @@ lienen	522	80
 likoma	-121	347
 linjiacun	360	1197
 liuxiang	338	1054
-logan	417	-1118
+logan	417	-1118	-28	-24
+logan	400	-752	-20	-16
 lohāru	284	758
 londona	515	-1
 londontowne	389	-765
@@ -409,7 +422,8 @@ mojacar	371	-19
 mole	377	1007
 mondragon	125	1248
 monreyal	455	-736
-monrovia	63	-108
+monrovia	63	-108	0	0
+monrovia	341	-1180	-32	-28
 montbeliard	475	68
 monte aprazivel	-208	-497
 monte real	399	-89
@@ -509,7 +523,10 @@ powstancow slaskich wschod	511	170
 požega	453	177
 pradopolis	-214	-481
 priyutovo	539	539
-progreso	213	-897
+progreso	213	-897	-24	-24
+progreso	-347	-562	-12	-12
+progreso	326	-1156	-32	-28
+progreso	261	-980	-24	-20
 pryamitsyno	517	359
 purwodadi	-71	1109
 pyeong-yangjighalsi	390	1258
@@ -527,9 +544,12 @@ rakitovo	420	241
 rankweil	473	96
 religāra	237	854
 ri xode ca ne ro	-229	-432
-richland	463	-1193
+richland	463	-1193	-32	-28
+richland	322	-902	-24	-20
+richland	436	-760	-20	-16
 rivas-vaciamadrid	403	-35
-roanoke	373	-799
+roanoke	373	-799	-20	-16
+roanoke	330	-972	-24	-20
 robinwood	396	-777
 roquebrune-cap-martin	438	75
 rosiorii de vede	441	250
@@ -548,14 +568,16 @@ sa-ning	366	1018
 sadr city	334	445
 saedinenie	423	246
 sahneh	345	477
-saint charles	388	-905
+saint charles	388	-905	-24	-20
+saint charles	386	-769	-20	-16
 saint-priest	457	49
 saint-remy	468	48
 sakaidechō	343	1338
 salat	378	409
 salekhard	665	666
 san benedetto po	450	109
-san sebastián	146	-916
+san sebastián	146	-916	-24	-24
+san sebastián	183	-670	-16	-16
 san vitaliano	409	145
 sant'agata bolognese	447	111
 santa clarita	344	-1185
@@ -607,7 +629,9 @@ tacherting	481	126
 tagāb	349	696
 taigiouan	379	1126
 tajnan'	230	1202
-talas	425	722
+talas	425	722	24	24
+talas	387	356	12	12
+talas	328	-968	-24	-20
 taman	452	367
 tandalti	130	319
 tarbes	432	1
@@ -624,7 +648,8 @@ tepic	215	-1049
 teplodar	465	303
 tetuán de las victorias	405	-37
 thai châu	287	1214
-three rivers	462	-626
+three rivers	462	-626	-16	-12
+three rivers	419	-856	-20	-16
 tieli	470	1280
 timmāpur	190	786
 titusville	286	-808
@@ -678,7 +703,8 @@ válega	408	-86
 vārānasi	253	830
 waggaman	299	-902
 waounde	153	-129
-warren	425	-830
+warren	425	-830	-20	-16
+warren	336	-921	-24	-20
 weinstadt-endersbach	488	94
 welench’ītī	87	394
 welshpool	527	-31
@@ -687,7 +713,8 @@ wenxian chengguanzhen	329	1047
 west boylston	424	-718
 west warwick	417	-715
 wieleń	529	162
-woodlands	14	1038
+woodlands	14	1038	32	32
+woodlands	509	-1141	-28	-24
 wysokie mazowieckie	529	225
 xalatlaco	192	-994
 xiagezhuang	367	1204
@@ -702,7 +729,8 @@ yukuhashi	337	1310
 yıldız	410	290
 zamboanga city	69	1221
 zangīābād	304	569
-zelenogorsk	561	946
+zelenogorsk	561	946	28	28
+zelenogorsk	602	297	12	12
 zhalagash	451	647
 zharrëz	407	196
 zhelou	250	1058

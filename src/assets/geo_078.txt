@@ -57,11 +57,13 @@ bagicha	230	837
 baigong jiedao	303	1080
 baihecun	221	1072
 bajitpur	242	910
-ballina	541	-92
+ballina	541	-92	0	4
+ballina	-289	1536	44	40
 ban khao nang sang hua	145	998
 baqa el gharbiya	324	350
 barao do triunfo	-304	-517
-barcelona	414	22
+barcelona	414	22	4	8
+barcelona	101	-647	-16	-16
 bareta	299	757
 barghāt	220	797
 barič	447	203
@@ -87,7 +89,8 @@ bessemer city	353	-813
 bhanpura	245	757
 bhor	181	738
 bhātpāra	229	884
-birkenhead	534	-30
+birkenhead	534	-30	0	4
+birkenhead	-368	1747	52	48
 biskupin-sepolno-dabie-bartoszowice	511	171
 bistrica ob sotli	461	157
 blue bell	402	-753
@@ -97,7 +100,8 @@ boiling spring lakes	340	-781
 boku	404	499
 bombaj	191	729
 bombėjus	191	729
-bonnyrigg	559	-31
+bonnyrigg	559	-31	0	4
+bonnyrigg	-339	1509	44	40
 booué	-1	119
 bordusani	445	279
 bossoroca	-287	-549
@@ -150,7 +154,10 @@ chaotian	326	1059
 chaplynka	464	335
 charikot	277	861
 chechen-aul	432	458
-chelsea	515	-2
+chelsea	515	-2	0	4
+chelsea	424	-710	-20	-16
+chelsea	333	-866	-24	-20
+chelsea	-380	1451	44	40
 chilchota	198	-1021
 chinchew	249	1186
 chirmiri	232	824
@@ -173,7 +180,8 @@ corsicana	321	-965
 cowley	517	-12
 cristalândia do piauí	-107	-452
 curacautin	-384	-719
-curti	154	740
+curti	154	740	22	22
+curti	411	143	4	8
 cutler	256	-803
 czjanmehn'	226	1131
 dalserf	557	-39
@@ -266,7 +274,8 @@ hawai'i kai	213	-1577
 he nei	210	1058
 heidesheim	496	82
 heingang	249	939
-hempstead	407	-736
+hempstead	407	-736	-20	-16
+hempstead	301	-961	-24	-20
 hencha	351	107
 heróica zitácuaro	194	-1004
 hewitt	315	-972
@@ -299,7 +308,8 @@ janiuay	109	1225
 jansath	293	779
 jaramana	335	363
 jatai	-179	-517
-jaén	378	-38
+jaén	378	-38	4	8
+jaén	-57	-788	-20	-20
 jepara	-66	1107
 jerada	343	-22
 jiang’an	287	1051
@@ -367,7 +377,8 @@ lal bahadur nagar	173	786
 lamphun	186	990
 landshut	485	122
 langxiang	469	1289
-lantana	266	-801
+lantana	266	-801	-20	-16
+lantana	331	-971	-24	-20
 larim	367	529
 lassodyameri	228	759
 lassodyāmeri	228	759
@@ -427,7 +438,10 @@ meadowbank	-369	1748
 medanas	36	987
 mehrhoog	517	65
 mellunkylae	602	251
-meru	0	377
+meru	0	377	12	12
+meru	492	21	4	8
+meru	240	855	22	22
+meru	31	1014	32	32
 meshed hussain	326	440
 meshgīn shahr	384	477
 mi'unika	481	116
@@ -604,7 +618,8 @@ santa croce camerina	368	145
 santa ursula	284	-165
 santiago ixcuintla	218	-1052
 santo antônio da platina	-233	-501
-santo domingo de guzman	196	-998
+santo domingo de guzman	196	-998	-24	-24
+santo domingo de guzman	185	-699	-16	-16
 santon	541	-46
 sao carlos	-220	-479
 sao joao da ponte	-159	-440

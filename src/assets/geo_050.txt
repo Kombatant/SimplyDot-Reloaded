@@ -82,7 +82,8 @@ borken	518	69
 boulder	400	-1053
 bouoissué	70	-32
 breves	-17	-505
-buco	-96	161
+buco	-96	161	4	4
+buco	141	1210	32	32
 budapescht	475	190
 budapestinum	475	190
 budenheim	500	82
@@ -127,7 +128,8 @@ chợ lớn	108	1067
 cilacap	-77	1090
 combs-la-ville	487	26
 conceicao da barra	-186	-397
-corcoran	361	-1196
+corcoran	361	-1196	-32	-28
+corcoran	451	-935	-24	-20
 cori	416	129
 crockett	313	-955
 cuapiaxtla de madero	189	-978
@@ -170,8 +172,11 @@ epinay-sous-senart	487	25
 etobicoke	436	-796
 ettelbruck	498	61
 eufaula	319	-851
-evans	335	-821
-exeter	507	-35
+evans	335	-821	-20	-16
+evans	404	-1047	-28	-24
+exeter	507	-35	0	4
+exeter	363	-1191	-32	-28
+exeter	430	-709	-20	-16
 fagundes	-74	-358
 fairfield east	-339	1510
 fenikkusu	334	-1121
@@ -289,7 +294,8 @@ koboko	34	310
 koivukylä	603	251
 kolasin	428	195
 kolin nad rynem	509	70
-kolonia	70	1582
+kolonia	70	1582	44	44
+kolonia	509	70	4	8
 kolín nad rýnom	509	70
 komorów	521	208
 konakeuli	95	-137
@@ -376,7 +382,8 @@ mondlo	-280	307
 montebide'o	-349	-562
 montellano	370	-56
 montivilliers	495	2
-monção	-35	-453
+monção	-35	-453	-12	-12
+monção	421	-85	0	4
 moqadiso	20	453
 morada nova de minas	-186	-454
 moribabougou	127	-79
@@ -387,7 +394,8 @@ mount vernon triangle	389	-770
 mungia	434	-28
 muntividëw	-349	-562
 muong pon	215	1030
-murcia	380	-11
+murcia	380	-11	4	8
+murcia	106	1230	32	32
 muwanza	-25	329
 mwngadyshw	20	453
 mwsl	363	431
@@ -513,7 +521,8 @@ san raimundo	148	-906
 santa cruz do arari	-7	-492
 santa maria magdalena	206	-1004
 santa rosa jáuregui	207	-1004
-santarem	-24	-547
+santarem	-24	-547	-12	-12
+santarem	392	-87	0	4
 sapucai-mirim	-227	-457
 sarapui	-236	-478
 saw pwlw	-235	-466
@@ -546,7 +555,10 @@ slobodskoy	587	502
 slobozhanske	496	365
 smichov	501	144
 snyder	327	-1009
-socorro	-226	-465
+socorro	-226	-465	-12	-12
+socorro	317	-1063	-28	-24
+socorro	65	-733	-20	-20
+socorro	96	1260	32	32
 soifia	427	233
 son tra	161	1082
 south chicago	417	-876

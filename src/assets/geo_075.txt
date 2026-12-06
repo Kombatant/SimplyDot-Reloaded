@@ -33,7 +33,9 @@ asnieres-sur-seine	489	23
 auchi	71	63
 aur	81	1712
 aurangabadas	199	753
-avondale	334	-1123
+avondale	334	-1123	-28	-28
+avondale	419	-877	-24	-20
+avondale	-369	1747	52	48
 ayenoua	54	-33
 az̧ z̧āhirīyah	314	350
 ba ge da	333	444
@@ -56,8 +58,10 @@ basmenj	380	465
 bawakaha	95	-54
 bayanhongor	462	1007
 baychester	409	-738
-bayeux	-71	-349
-bayonne	407	-741
+bayeux	-71	-349	-12	-12
+bayeux	493	-7	4	8
+bayonne	407	-741	-20	-16
+bayonne	435	-15	4	8
 bazarnyye mataki	549	499
 bedesa	89	408
 beius	467	224
@@ -65,7 +69,8 @@ belalcázar	26	-760
 belle harbor	406	-738
 belm	523	81
 beloyarskiy	637	667
-belém	-15	-485
+belém	-15	-485	-12	-12
+belém	387	-92	0	4
 bensley	374	-774
 berchem-sainte-agathe	509	43
 berytus	339	355
@@ -104,7 +109,8 @@ bāzargān	394	444
 bălţi	478	279
 cabaceiras	-75	-363
 cabestany	427	29
-camden	399	-751
+camden	399	-751	-20	-16
+camden	336	-928	-24	-20
 campo grande do piaui	-71	-410
 candola	155	740
 cantao	231	1132
@@ -128,7 +134,8 @@ charnay-lès-mâcon	463	48
 chartersville	461	-647
 cherniakhiv	505	287
 cherry hill	399	-750
-chesterfield	532	-14
+chesterfield	532	-14	0	4
+chesterfield	387	-906	-24	-20
 chinchinim	152	740
 choozhal	83	771
 chu hai	223	1136
@@ -158,7 +165,9 @@ dam'mam	264	501
 damalerimuttur	125	786
 daotian	368	1189
 dayang	350	1061
-deer park	297	-951
+deer park	297	-951	-24	-20
+deer park	408	-733	-20	-16
+deer park	-378	1448	44	40
 dejen	102	381
 del remedio	141	1213
 deland	290	-813
@@ -172,7 +181,9 @@ douar hicher	368	101
 dubai emiraat	251	553
 dubaj	251	553
 dubajus	251	553
-dublin	533	-62
+dublin	533	-62	0	4
+dublin	377	-1219	-32	-28
+dublin	401	-831	-20	-16
 dunluce	536	-1135
 dzhidda	215	392
 east grand forks	479	-970
@@ -187,7 +198,8 @@ escuinapa de hidalgo	228	-1058
 etaples	505	16
 eugenopolis	-211	-422
 eutingen an der enz	489	87
-extrema	-229	-463
+extrema	-229	-463	-12	-12
+extrema	-98	-664	-16	-16
 fan-yu	231	1132
 findimanou	68	-41
 finnkolo	113	-55
@@ -328,7 +340,8 @@ københámman	557	126
 kālāgarh project colony	295	788
 kānkon	150	740
 kāvali	149	800
-la esperanza	149	-916
+la esperanza	149	-916	-24	-24
+la esperanza	-242	-648	-12	-12
 la garde	431	60
 la llagosta	415	22
 la vista	412	-960
@@ -380,7 +393,10 @@ mahlidih	238	864
 mahrāgaon	226	778
 mahudha	228	729
 malmberget	672	207
-manchester	535	-22
+manchester	535	-22	0	4
+manchester	430	-715	-20	-16
+manchester	386	-905	-24	-20
+manchester	476	-1225	-32	-28
 mandalej	220	961
 mandurah	-325	1157
 manzariyeh	319	519
@@ -422,7 +438,8 @@ muban thep thani	137	1007
 mukawa	426	1419
 mutengene	41	93
 mwala	-14	375
-málaga	367	-44
+málaga	367	-44	4	8
+málaga	67	-727	-20	-20
 münchwilen	475	90
 nabatiye et tahta	334	355
 nagar karnul	165	783
@@ -444,7 +461,8 @@ ningsiafu	385	1063
 niorouhio	58	-61
 nor kharberd	401	445
 north vancouver	493	-1231
-northampton	522	-9
+northampton	522	-9	0	4
+northampton	423	-726	-20	-16
 norway house	540	-978
 notre-dame-de-gravenchon	495	6
 nova iguacu	-228	-435
@@ -480,13 +498,15 @@ pariizu	489	23
 paris 08 elysee	489	23
 paris 09 opéra	489	23
 pariyaram	121	753
-pariz	299	557
+pariz	299	557	14	14
+pariz	489	23	4	8
 parol	323	754
 patrocinio do muriae	-212	-422
 pedro meoqui	283	-1055
 peitz	519	144
 pelāwāl	240	853
-penafiel	412	-83
+penafiel	412	-83	0	4
+penafiel	416	-41	4	8
 periş	447	260
 pervouralsk	569	599
 pescaria brava	-284	-489
@@ -494,7 +514,8 @@ peschiera del garda	454	107
 phoenix city	522	210
 phon phen	116	1049
 pilatelpiya	400	-752
-pimentel	-68	-799
+pimentel	-68	-799	-20	-20
+pimentel	192	-701	-16	-16
 pionki	515	214
 pir jo goth	276	686
 pirangi	-211	-487
@@ -538,7 +559,8 @@ râs el aïoun	357	56
 sabathu	310	770
 saen-antonio	294	-985
 saint martinville	301	-918
-saman	325	509
+saman	325	509	14	14
+saman	63	-5	0	0
 samborondon	-20	-797
 san andrés cholula	191	-983
 san felipe orizatlán	212	-986
@@ -609,7 +631,8 @@ stride hill	492	-1230
 sudzou	313	1206
 suwalki	541	229
 syou-ouen	376	1270
-são joão	-89	-364
+são joão	-89	-364	-12	-12
+são joão	409	-86	0	4
 sébikhotane	147	-171
 sîdney	-339	1512
 taal	139	1209
@@ -662,7 +685,8 @@ vargem alegre	-196	-423
 vargem grande do sul	-218	-469
 varnamkhvast	324	514
 vasyurinskaya	451	394
-veracruz	192	-961
+veracruz	192	-961	-24	-24
+veracruz	89	-796	-20	-20
 vignate	455	94
 vilafranca del penedes	413	17
 villa de zaachila	170	-967

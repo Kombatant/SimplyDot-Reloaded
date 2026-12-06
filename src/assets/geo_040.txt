@@ -39,12 +39,14 @@ ar raqqah	360	390
 ar raḩmānīyah	311	306
 ar-riyāḑ	247	467
 arenys de mar	416	25
-arjona	103	-753
+arjona	103	-753	-20	-20
+arjona	379	-41	4	8
 as siba'iyah	252	327
 as suqaylibīyah	354	364
 asaita	116	414
 ashti	194	762
-astoria	408	-739
+astoria	408	-739	-20	-16
+astoria	462	-1238	-32	-28
 atlantic city	394	-744
 attili	167	816
 awantipur	339	750
@@ -54,7 +56,8 @@ b'en khoa	109	1068
 baao	135	1234
 babai	227	779
 bachrā	237	851
-bacon	64	-39
+bacon	64	-39	0	0
+bacon	130	1240	32	32
 bad zwischenahn	532	80
 baglar mahallesi	399	440
 baglun	283	836
@@ -74,7 +77,8 @@ barkhi	156	325
 barslwn	414	22
 bastogne	500	57
 bat hefer	323	350
-batang	-65	1107
+batang	-65	1107	28	28
+batang	298	1063	32	32
 baykal'sk	515	1041
 beaufort-en-vallée	474	-2
 belding	431	-852
@@ -88,7 +92,9 @@ beogradi	448	205
 berezovskiy	557	863
 bereşti-tazlău	465	267
 bergenfield	409	-740
-berkeley	379	-1223
+berkeley	379	-1223	-32	-28
+berkeley	388	-903	-24	-20
+berkeley	-345	1508	44	40
 berovo	417	229
 berriozabal	168	-933
 beverungen	517	94
@@ -125,7 +131,8 @@ cabinuangan	77	1260
 calumbi	-79	-382
 cammarata	376	136
 cananea	310	-1103
-canterbury	513	11
+canterbury	513	11	0	4
+canterbury	-378	1451	44	40
 cap-rouge	467	-714
 carramar	-317	1158
 castel maggiore	446	114
@@ -159,11 +166,13 @@ ciro marina	394	171
 ciudad de méjico	194	-991
 clane	533	-67
 clinton township	426	-829
-cochrane	512	-1145
+cochrane	512	-1145	-28	-24
+cochrane	491	-810	-20	-16
 condon	-193	1467
 coreau	-36	-407
 corleone	378	133
-costa rica	-185	-531
+costa rica	-185	-531	-16	-16
+costa rica	246	-1074	-28	-28
 cricova	471	289
 crucilandia	-204	-443
 cuautlapán	189	-970
@@ -191,7 +200,8 @@ dippa kunda	134	-167
 dobropillya	485	371
 domampot	160	1206
 dombibali	192	731
-dorchester	423	-711
+dorchester	423	-711	-20	-16
+dorchester	507	-24	0	4
 dowa	-137	339
 durbani	-299	310
 dzeksonvilis	303	-817
@@ -270,8 +280,10 @@ halabja	352	460
 hamirgarh	252	746
 hammarkullen	578	120
 harbina	458	1266
-harrisburg	403	-769
-haverhill	428	-711
+harrisburg	403	-769	-20	-16
+harrisburg	377	-885	-24	-20
+haverhill	428	-711	-20	-16
+haverhill	521	4	0	4
 hayma'	200	563
 hayrabolu	412	271
 he nan fu	347	1124
@@ -312,7 +324,8 @@ jiangjia	294	1068
 joaquim gomes	-91	-357
 jogonalan	-77	1105
 josenii bargaului	472	247
-junction city	390	-968
+junction city	390	-968	-24	-20
+junction city	442	-1232	-32	-28
 kafr saqr	308	316
 kai	357	1385
 kairāna	294	772
@@ -428,7 +441,8 @@ mill creek east	478	-1222
 minaminagareyama	358	1399
 minas novas	-172	-426
 minneola	286	-817
-mino	355	1369
+mino	355	1369	36	36
+mino	434	-82	4	8
 mir pur turk	287	773
 mirdad muafi	307	729
 mit ghamr	307	313
@@ -453,7 +467,8 @@ nairobia	-13	368
 nakayama	367	1384
 nakrekal	172	794
 nangli	317	749
-nassau	251	-773
+nassau	251	-773	-20	-16
+nassau	503	78	4	8
 natchitoches	318	-931
 nehjczjan	296	1051
 newcastle under lyme	530	-22
@@ -543,7 +558,10 @@ rio blanco	188	-972
 rio rico	315	-1110
 river atuwara	67	31
 rokupr	87	-124
-roma	-294	277
+roma	-294	277	8	8
+roma	264	-990	-24	-20
+roma	-266	1488	40	40
+roma	419	125	4	8
 ronkonkoma	408	-731
 rowlett	329	-966
 ruanda	-88	132
@@ -575,7 +593,8 @@ sant'elpidio a mare	432	137
 santa lucía cotzumalguapa	143	-910
 santa maria ixtulco	193	-982
 santana do riacho	-192	-437
-santo andre	-237	-465
+santo andre	-237	-465	-12	-12
+santo andre	391	-82	0	4
 santo antonio da alegria	-211	-472
 santol	152	1206
 sao miguel d'oeste	-267	-535
@@ -705,7 +724,8 @@ wytheville	369	-811
 xalisco	214	-1049
 xilembene	-247	333
 xxttawa	454	-757
-yala	65	1013
+yala	65	1013	28	28
+yala	74	-68	0	0
 yanfw	229	1120
 yby yau	-230	-565
 yere wan	402	445

@@ -61,14 +61,16 @@ barrafranca	374	142
 bastar	192	819
 bata m	11	1040
 bayganin	487	559
-bayside	408	-738
+bayside	408	-738	-20	-16
+bayside	408	-1241	-32	-28
 bayt kahil	316	351
 baytunya	319	352
 begues	413	19
 bejaâd	328	-64
 bellampalli	191	795
 bentley park	-170	1457
-berwick	-380	1454
+berwick	-380	1454	44	40
+berwick	411	-762	-20	-16
 betou	31	185
 betūl	219	779
 bhalpara	209	704
@@ -84,7 +86,8 @@ blaubeuren	484	98
 bollène	443	47
 bonaigarh	218	850
 bondo-dioula	82	-32
-bonfim	34	-598
+bonfim	34	-598	-16	-16
+bonfim	-203	-442	-12	-12
 bougzoul	357	28
 boulogne-billancourt	488	22
 braidwood	413	-882
@@ -232,7 +235,8 @@ grou	531	58
 grovedale	-382	1444
 guaratinga	-166	-398
 guhaj	223	1136
-gur'yevsk	543	859
+gur'yevsk	543	859	28	28
+gur'yevsk	548	206	8	8
 guzeltepe	385	271
 göynük	367	306
 gürbüz	384	404
@@ -375,9 +379,11 @@ maji mazuri	0	357
 makar’yev	579	438
 maladziecna	543	269
 malambo	109	-748
-mali	347	1047
+mali	347	1047	32	32
+mali	121	-123	0	0
 mambagaton	101	1229
-mandal	254	746
+mandal	254	746	22	22
+mandal	580	75	4	8
 manteca	378	-1212
 marcory	53	-40
 marjaghal	373	494
@@ -396,8 +402,10 @@ mmopone	-246	259
 moldova nouă	447	217
 monahans	316	-1029
 monett	369	-939
-monte-carlo	437	74
-monterrey	257	-1003
+monte-carlo	437	74	4	8
+monte-carlo	-272	-510	-12	-12
+monterrey	257	-1003	-24	-24
+monterrey	49	-729	-20	-20
 moorabbin	-379	1451
 moose jaw	504	-1055
 moravské budějovice	491	158
@@ -440,7 +448,8 @@ oncativo	-319	-637
 oosterwolde	530	63
 orange beach	303	-876
 orapa	-213	254
-orléans	455	-755
+orléans	455	-755	-20	-16
+orléans	479	19	4	8
 ormond-by-the-sea	293	-811
 ostseebad binz	544	136
 ottaba	454	-757
@@ -451,7 +460,8 @@ oyten	531	90
 pa daet	195	1000
 padam	335	769
 palau	279	-1014
-palestina	50	-756
+palestina	50	-756	-20	-20
+palestina	-204	-494	-12	-12
 pallikaranai	129	802
 palo santo	-256	-593
 palomeras bajas	404	-37
@@ -558,7 +568,8 @@ somampalaiyam	110	769
 somerset east	-327	256
 sommacampagna	454	108
 sonta	456	191
-south windsor	418	-726
+south windsor	418	-726	-20	-16
+south windsor	-336	1508	44	40
 souzas	-229	-470
 strazhitsa	432	260
 swaffham	526	7
@@ -599,7 +610,8 @@ trapani	380	125
 trastevere	419	125
 trawaininkro	61	-69
 trindade	-166	-495
-trois-rivieres	463	-725
+trois-rivieres	463	-725	-20	-16
+trois-rivieres	160	-616	-16	-16
 trzebiatow	541	153
 tu-ciu	278	1132
 tucaní	90	-713

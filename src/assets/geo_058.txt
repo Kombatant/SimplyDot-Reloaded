@@ -8,10 +8,12 @@ ahiri	194	800
 aix-les-bains	457	59
 ak-dovurak	512	906
 al balyanā	262	320
-al quşayr	345	366
+al quşayr	345	366	12	12
+al quşayr	261	343	8	12
 al ‘ubaydīyah	317	353
 alderwood	436	-795
-alessandria	449	86
+alessandria	449	86	4	8
+alessandria	312	299	8	12
 alivéri	384	240
 almeria	368	-25
 alnāvar	154	747
@@ -24,14 +26,17 @@ amherst center	424	-725
 an-ta	466	1250
 andreapol'	567	323
 anshun	262	1059
-apple valley	345	-1172
+apple valley	345	-1172	-32	-28
+apple valley	447	-932	-24	-20
+apple valley	404	-824	-20	-16
 aracataca	106	-742
 araguacema	-88	-496
 aramari	-121	-385
 arboletes	89	-764
 arcadas	-227	-468
 ard	277	536
-arrecife	290	-135
+arrecife	290	-135	0	4
+arrecife	-81	-349	-12	-12
 asha	550	573
 atambua	-91	1249
 atasehir	410	291
@@ -107,7 +112,8 @@ cedarbrae	510	-1141
 cennaj	131	803
 cerejeiras	-132	-608
 ch'ing-chiang	336	1190
-chandler	333	-1118
+chandler	333	-1118	-28	-28
+chandler	483	-647	-20	-16
 chandīman	307	769
 chaumont	481	51
 chawinda	323	747
@@ -180,7 +186,8 @@ ecouen	490	24
 ehrang	498	67
 el cafetal	105	-668
 el espinal	165	-950
-elgin	420	-883
+elgin	420	-883	-24	-20
+elgin	576	-33	0	4
 elz	504	80
 erbil'	362	440
 ereban	402	445
@@ -217,7 +224,8 @@ gobernador gregores	-488	-702
 gohyakkoku	367	1373
 golāghāt	265	940
 gonbad-e kavus	373	552
-gondomar	411	-85
+gondomar	411	-85	0	4
+gondomar	421	-87	4	8
 gorom-gorom	144	-2
 grants	351	-1079
 gračanica	447	183
@@ -237,7 +245,8 @@ gīvī	377	483
 hamois	503	52
 haora	226	883
 harare western suburbs	-178	309
-haripur	340	729
+haripur	340	729	20	20
+haripur	229	882	22	22
 harnes	504	29
 harrow road	515	-2
 haslev	553	120
@@ -283,7 +292,8 @@ janesville	427	-890
 jatāra	250	790
 jedlina-zdroj	507	163
 jia ding zhen	314	1212
-jining	354	1166
+jining	354	1166	32	32
+jining	282	949	22	22
 jocotenango	146	-907
 joint base lewis mcchord	471	-1226
 joniškis	562	236
@@ -384,7 +394,8 @@ louis trichardt	-230	299
 loves park	423	-891
 lwbmbashy	-117	275
 lālsot	266	763
-macau	222	1135
+macau	222	1135	32	32
+macau	-51	-366	-12	-12
 machina	131	100
 madinat `isa	262	505
 madorido	404	-37
@@ -463,7 +474,8 @@ néon karlovásion	378	267
 nādāpuram	117	757
 oas	133	1235
 oberthal	495	71
-oeiras	-70	-421
+oeiras	-70	-421	-12	-12
+oeiras	387	-93	0	4
 ojocaliente	219	-1027
 oliveira dos brejinhos	-123	-429
 olivenca	-95	-372
@@ -516,7 +528,8 @@ rangapahār	259	937
 raya	276	778
 recanati	434	136
 red bank	403	-741
-redcliff	-190	298
+redcliff	-190	298	8	8
+redcliff	501	-1108	-28	-24
 rehau	502	120
 rengit	17	1031
 rhenok	272	886
@@ -545,7 +558,8 @@ sabinopolis	-187	-431
 saidabad	285	773
 saint-denis-en-val	479	20
 saint-galmier	456	43
-saint-philippe	454	-735
+saint-philippe	454	-735	-20	-16
+saint-philippe	-214	558	16	16
 saleh shahr	322	487
 salgado de são félix	-74	-354
 sal’sk	465	415
@@ -567,7 +581,8 @@ santo antônio do jardim	-221	-467
 santo ntomin'nko	185	-699
 sao bento	-27	-448
 sao felipe d'oeste	-119	-615
-saran	498	728
+saran	498	728	20	20
+saran	480	19	4	8
 sarbīsheh	326	598
 scaër	480	-37
 segorbe	398	-5
@@ -585,7 +600,9 @@ sibenik	437	159
 sidi senoussi sydy snwsy	350	-11
 sikandra	264	796
 sikhong sekmai	246	941
-silver springs	292	-821
+silver springs	292	-821	-20	-16
+silver springs	511	-1142	-28	-24
+silver springs	394	-1192	-32	-28
 simsbury center	419	-728
 simão dias	-107	-378
 singsieng	352	1138

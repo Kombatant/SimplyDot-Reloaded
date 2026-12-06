@@ -2,7 +2,12 @@
 'anbaran	385	484
 'eyn-e do	313	486
 aartselaar	511	44
-aberdeen	571	-21
+aberdeen	571	-21	0	4
+aberdeen	222	1142	32	32
+aberdeen	455	-985	-24	-20
+aberdeen	470	-1238	-32	-28
+aberdeen	395	-762	-20	-16
+aberdeen	-325	241	8	8
 abú daibí	245	544
 ad douiem	140	323
 addington	-436	1726
@@ -70,7 +75,8 @@ baza	375	-28
 başçiftlik	405	372
 bec	482	164
 beclean	472	242
-beloeil	456	-732
+beloeil	456	-732	-20	-16
+beloeil	506	37	4	8
 beloyarsk	534	839
 benhuafla	66	-59
 bereznehuvate	473	329
@@ -124,7 +130,8 @@ cañuelas	-351	-588
 cercado abajo	187	-715
 chahar burj	342	622
 chak one hundred thirty-eight nine left	306	730
-chantilly	389	-774
+chantilly	389	-774	-20	-16
+chantilly	492	25	4	8
 chemin grenier	-205	575
 childersburg	333	-864
 chornomors'k	463	307
@@ -138,7 +145,8 @@ ciudad cuauhtemoc	222	-978
 ciudad lópez mateos	195	-992
 clamart	488	23
 clark-fulton	415	-817
-clarksville	365	-874
+clarksville	365	-874	-24	-20
+clarksville	383	-858	-20	-16
 cláudia	-115	-549
 colegiales	-346	-584
 con minh	250	1027
@@ -167,10 +175,14 @@ dexter	368	-900
 dijarbakiro	379	402
 dingshan	287	1066
 diphu	258	934
-dolores	-363	-577
+dolores	-363	-577	-12	-12
+dolores	165	-894	-24	-24
+dolores	120	1255	32	32
+dolores	381	-8	4	8
 dubnica nad vahom	490	182
 duderstadt	515	103
-duluth	468	-921
+duluth	468	-921	-24	-20
+duluth	340	-841	-20	-16
 durbanas	-299	310
 děčín	508	142
 dūmā	336	364
@@ -231,9 +243,11 @@ har bin	458	1266
 hara-machida	355	1394
 harbin	458	1266
 hardingstone	522	-9
-hatta	241	796
+hatta	241	796	22	22
+hatta	248	561	16	16
 heopei si	319	1173
-herat	343	622
+herat	343	622	18	18
+herat	301	544	14	14
 herdorf	508	80
 hirokawa	332	1306
 hizume	396	1412
@@ -394,10 +408,13 @@ marktredwitz	500	121
 martellago	455	122
 matiri	-108	349
 mchenry	423	-883
-mcminnville	452	-1232
+mcminnville	452	-1232	-32	-28
+mcminnville	357	-858	-24	-20
 meco	406	-33
 meeuwen	511	55
-merida	210	-896
+merida	210	-896	-24	-24
+merida	86	-712	-16	-16
+merida	389	-63	4	8
 meymanatabad	355	512
 min-hang-chen	311	1214
 minatitlán	180	-946
@@ -479,7 +496,8 @@ parīchhatgarh	290	779
 pathsala	265	912
 patrocinio	-189	-470
 paxtonia	403	-768
-penrith	547	-28
+penrith	547	-28	0	4
+penrith	-338	1507	44	40
 penryn	502	-51
 pereyaslavka	480	1351
 petite-foret	504	35
@@ -488,9 +506,11 @@ phaphund	266	795
 phu kradueng	169	1019
 phu tho	214	1052
 piatra neamţ	469	263
-piedade	-237	-474
+piedade	-237	-474	-12	-12
+piedade	387	-92	0	4
 piedras blancas	436	-60
-piedras negras	287	-1005
+piedras negras	287	-1005	-24	-20
+piedras negras	188	-962	-24	-24
 pimpri-chinchvad	186	738
 piúma	-208	-407
 pobuzke	482	306
@@ -499,9 +519,11 @@ poljčane	463	156
 polomolok	62	1251
 pornichet	473	-23
 port saint lucie	273	-804
-portage	422	-856
+portage	422	-856	-20	-16
+portage	416	-872	-24	-20
 porto real	-224	-443
-potsdam	524	131
+potsdam	524	131	4	8
+potsdam	447	-750	-20	-16
 poços de caldas	-218	-466
 pretoria/pole tou akroteriou	-257	282
 prilly	465	66
@@ -531,7 +553,8 @@ rejon placu grunwaldzkiego	511	171
 rejon ulicy mieleckiej	511	170
 reshetikha	562	433
 rethabiseng	-257	287
-revda	568	599
+revda	568	599	20	20
+revda	679	346	12	12
 riachão do dantas	-111	-377
 rifu	383	1410
 rio d janeiro	-229	-432
@@ -540,7 +563,8 @@ rio grande city	264	-988
 robit	100	399
 rom	419	125
 roshtkhvār	350	596
-rossmoor	338	-1181
+rossmoor	338	-1181	-32	-28
+rossmoor	391	-771	-20	-16
 rotherhithe	515	0
 rotkreuz	471	84
 rudbar	302	626
@@ -669,7 +693,8 @@ turaiyūr	111	786
 tʻawriz	381	463
 uludere	374	429
 undy	516	-28
-universal city	341	-1184
+universal city	341	-1184	-32	-28
+universal city	295	-983	-24	-20
 uritsk	598	302
 urumtschi	438	876
 uschod	539	276
@@ -678,12 +703,15 @@ ussuriysk	438	1320
 ust'-barguzin	534	1090
 vaestra froelunda	576	119
 vaghapur	204	781
-valdivia	-398	-732
+valdivia	-398	-732	-12	-16
+valdivia	73	-754	-20	-20
 valenzano	410	169
 vazhakkala	100	763
 vega de alatorre	200	-966
 veltheim	475	87
-vera	-295	-602
+vera	-295	-602	-12	-12
+vera	372	-19	4	8
+vera	-123	-553	-16	-16
 verde village	347	-1120
 veszprem	471	179
 vicência	-77	-353
@@ -695,10 +723,12 @@ vysoke myto	500	162
 wadi al-joz	318	352
 wangkui	468	1265
 warabi	358	1397
-waverly	427	-846
+waverly	427	-846	-20	-16
+waverly	427	-925	-24	-20
 waynan	345	1095
 west bromwich	525	-20
-west melbourne	281	-807
+west melbourne	281	-807	-20	-16
+west melbourne	-378	1450	44	40
 west springfield	421	-726
 west university place	297	-954
 westerronfeld	543	97
@@ -777,7 +807,8 @@ zygwng	293	1048
 केपताउन	-339	184
 बैरूत	339	355
 मेदेयीन	62	-756
-हैदराबाद	174	785
+हैदराबाद	174	785	22	22
+हैदराबाद	254	684	20	20
 জস	99	89
 সান ডিয়াগো	327	-1172
 ਕੋਨਿਆ	379	325

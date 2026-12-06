@@ -2,7 +2,8 @@ abá	51	74
 addis-abeba	90	387
 adjaméné	48	-68
 aea	329	132
-aguilar	375	-47
+aguilar	375	-47	4	8
+aguilar	159	1202	32	32
 ahirkheri	227	758
 ahrensbok	540	106
 ain beni mathar	340	-20
@@ -59,7 +60,8 @@ bairro da madre de deus	387	-91
 bairro do loreto	402	-84
 baixo guandu	-195	-410
 bajungsi	319	1067
-bako	58	366
+bako	58	366	12	12
+bako	404	499	16	16
 balboa	20	-772
 ballitoville	-295	312
 balmazujvaros	476	214
@@ -86,7 +88,8 @@ bielsko-biala	498	190
 bin	482	164
 birecik	370	380
 birmin'gxam	525	-19
-bo	80	-117
+bo	80	-117	0	0
+bo	207	1055	28	28
 bodupal	174	786
 bokkos	93	90
 bongouanou	67	-42
@@ -150,7 +153,9 @@ coppell	330	-970
 créteil	488	25
 cuanala	191	-983
 cuautitlán	197	-992
-cuenca	-29	-790
+cuenca	-29	-790	-20	-20
+cuenca	401	-21	4	8
+cuenca	139	1211	32	32
 cuimba	-61	146
 curitiba	-254	-493
 cut off	295	-903
@@ -177,7 +182,8 @@ dongmazar	438	819
 donji vakuf	441	174
 douarnenez	481	-43
 dubréka	98	-135
-dundee	565	-30
+dundee	565	-30	0	4
+dundee	-282	302	8	8
 dzerzhinskoye	568	952
 dāhānu	200	727
 džudžou	278	1132
@@ -191,8 +197,11 @@ elayirampannai	93	778
 elgoibar	432	-24
 elhovo	422	266
 emden	534	72
-enfield	420	-726
-ephrata	402	-762
+enfield	420	-726	-20	-16
+enfield	449	-635	-16	-12
+enfield	-349	1386	42	38
+ephrata	402	-762	-20	-16
+ephrata	473	-1196	-32	-28
 epitaciolandia	-110	-687
 epuni	-412	1749
 erciş	390	434
@@ -221,7 +230,8 @@ gannan	479	1235
 gantsjou	258	1149
 general gueemes	-247	-650
 ghinnir	71	407
-glencoe	-282	301
+glencoe	-282	301	8	8
+glencoe	421	-878	-24	-20
 glienicke	526	133
 gobustan	405	489
 gogapur	236	755
@@ -235,7 +245,8 @@ guanting	338	1045
 guarda-mor	-178	-471
 gueifaes	412	-86
 guejang	266	1067
-gulu	28	323
+gulu	28	323	12	12
+gulu	313	1094	32	32
 gunjur	132	-167
 guxi	303	1059
 gwaram	113	99
@@ -322,7 +333,8 @@ kerewan	135	-161
 keriam	48	1147
 kerkiçi	379	652
 keyser	394	-790
-khajderabad	174	785
+khajderabad	174	785	22	22
+khajderabad	254	684	20	20
 kharbatha al misbah	319	351
 khardi	196	734
 khargone	218	756
@@ -373,7 +385,8 @@ lamar	381	-1026
 lambunao	111	1225
 lapseki	403	267
 las choapas	179	-941
-las flores	-360	-591
+las flores	-360	-591	-12	-12
+las flores	340	-1186	-32	-28
 lastoursville	-8	127
 lebachhara	234	917
 lei king wan	223	1142
@@ -387,7 +400,8 @@ liu an shi	317	1165
 livadeia	384	229
 long xuyên	104	1054
 lorient	477	-34
-los banos	142	1212
+los banos	142	1212	32	32
+los banos	371	-1208	-32	-28
 los-andzhehles	341	-1182
 loseuaenjelleseu	341	-1182
 lovrenc na pohorju	465	154
@@ -420,7 +434,9 @@ matias olímpio	-37	-426
 meadville	416	-802
 mechouar-kasba	316	-80
 megève	459	66
-mena	64	398
+mena	64	398	12	12
+mena	515	322	8	12
+mena	346	-942	-24	-20
 mennzel bou zelfa	367	106
 meruborun	-378	1450
 mezciems	570	242
@@ -442,7 +458,8 @@ montignoso	440	102
 morocelí	141	-869
 moseukeuba	558	376
 moundou	86	161
-mount carmel	384	-878
+mount carmel	384	-878	-24	-20
+mount carmel	408	-764	-20	-16
 mozzo	457	96
 muden	525	104
 musko	558	376
@@ -502,7 +519,8 @@ pardes hanna karkur	325	350
 partūr	196	762
 paulinia	-228	-472
 payandé	43	-751
-pearl city	214	-1580
+pearl city	214	-1580	-40	-40
+pearl city	123	-837	-24	-24
 peng chau	223	1140
 peresecina	473	288
 perevoz	556	445
@@ -543,10 +561,14 @@ saint romuald	468	-712
 saint-martin-de-crau	436	48
 saint-pathus	491	28
 sakété	67	27
-sale	341	-68
+sale	341	-68	4	4
+sale	534	-23	0	4
+sale	-381	1471	44	40
 sam roi yot	123	999
 san bartolomé tlaltelulco	192	-996
-san benito	169	-899
+san benito	169	-899	-24	-24
+san benito	261	-976	-24	-20
+san benito	-318	-604	-12	-12
 san dieguito xochimanca	195	-988
 san francisco chimalpa	194	-993
 san jose temascatio	207	-1013
@@ -633,7 +655,8 @@ tarabulus	329	132
 taraclia	459	287
 tarana	233	760
 tashla	518	527
-taunton	510	-31
+taunton	510	-31	0	4
+taunton	419	-711	-20	-16
 tcholliré	84	142
 tecolotlan	202	-1040
 terra rica	-227	-526
@@ -644,7 +667,8 @@ ti-hua-shih	438	876
 tielt-winge	509	49
 tocache	-82	-765
 tocantins	-212	-430
-toma	128	-29
+toma	128	-29	0	0
+toma	438	1425	36	36
 tomoura	336	1344
 topolcany	486	182
 toquio	357	1397
@@ -674,7 +698,9 @@ waldeck	512	91
 walnut village	337	-1178
 wangwu	197	1093
 wei-nan-hsien	345	1095
-west haven	413	-729
+west haven	413	-729	-20	-16
+west haven	412	-1121	-28	-24
+west haven	455	-1228	-32	-28
 westonaria	-263	276
 whitmore park	504	-1046
 wilkau-hasslau	507	125
@@ -685,7 +711,8 @@ xewkija	360	143
 yachimata	356	1403
 yakasseme	58	-40
 yangshe	319	1205
-yarmouth	417	-702
+yarmouth	417	-702	-20	-16
+yarmouth	438	-661	-16	-12
 yuncos	401	-39
 yur'yevets	573	431
 yên phụ	210	1058

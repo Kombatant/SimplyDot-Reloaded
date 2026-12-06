@@ -119,7 +119,9 @@ capula	197	-1014
 carletonville	-264	274
 carrara san giorgio	453	118
 ceadir-lunga	461	288
-ceres	376	-1210
+ceres	376	-1210	-32	-28
+ceres	-334	193	8	8
+ceres	-153	-496	-12	-12
 cerro de ortega	188	-1037
 cervello	414	20
 charles town	393	-779
@@ -136,7 +138,9 @@ cifuentes	226	-800
 cikcilli	366	320
 cipó	-111	-385
 claye-souilly	489	27
-colina	-332	-707
+colina	-332	-707	-12	-16
+colina	-207	-485	-12	-12
+colina	405	-37	4	8
 colorado do oeste	-131	-605
 cotnari	474	270
 cotusca	481	268
@@ -152,7 +156,8 @@ cutler ridge	256	-803
 cândido sales	-155	-412
 dabajuro	110	-707
 dabalina	533	-62
-dabo	-5	1046
+dabo	-5	1046	28	28
+dabo	129	-145	0	0
 damasku	335	363
 dania beach	261	-801
 danshui	252	1214
@@ -222,7 +227,9 @@ gamping lor	-78	1103
 ganzhww	258	1149
 gasparillo	103	-614
 gaspe	488	-645
-geneva	462	61
+geneva	462	61	4	8
+geneva	419	-883	-24	-20
+geneva	429	-770	-20	-16
 gerāsh	277	541
 geva binyamin	319	353
 giardinetti-tor vergata	419	126
@@ -260,7 +267,11 @@ harbyn	458	1266
 harvestehude	536	100
 hatod	228	757
 hengersberg	488	131
-hillsborough	405	-747
+hillsborough	405	-747	-20	-16
+hillsborough	-369	1748	52	48
+hillsborough	376	-1224	-32	-28
+hillsborough	413	-961	-24	-20
+hillsborough	125	-615	-16	-16
 himatnagar	236	730
 ho si minh-város	108	1066
 hochheim am main	500	84
@@ -288,7 +299,8 @@ inisa	78	43
 iong-kang-chhi	219	1120
 itaitinga	-40	-385
 itamaraju	-170	-395
-itapiranga	-272	-537
+itapiranga	-272	-537	-12	-12
+itapiranga	-27	-580	-16	-16
 itatira	-45	-396
 i̇scehisar	389	308
 i̇znik	404	297
@@ -296,7 +308,8 @@ jaguaquara	-135	-400
 jagüey grande	225	-811
 jdh	215	392
 jelgava	566	237
-jena	509	116
+jena	509	116	4	8
+jena	237	860	22	22
 jesuitas	-244	-534
 jimeta	93	125
 jinjiang	248	1186
@@ -335,7 +348,8 @@ kharghar	190	731
 khorramābād	368	509
 khusan	558	491
 kimry	569	374
-kingsville	275	-979
+kingsville	275	-979	-24	-20
+kingsville	421	-827	-20	-16
 kisinga	1	299
 kmpala	3	326
 koennern	517	118
@@ -371,7 +385,8 @@ lakhana'u	268	809
 landsberg am lech	480	109
 langsa	45	980
 laqiyya	313	349
-larchmont	341	-1183
+larchmont	341	-1183	-32	-28
+larchmont	409	-738	-20	-16
 laukkai	237	988
 lavandevīl	383	489
 lee-on-the-solent	508	-12
@@ -402,7 +417,9 @@ maliuzui	297	1069
 maltepe	409	292
 mamusa	423	207
 manamadurai	97	785
-manati	104	-750
+manati	104	-750	-20	-20
+manati	184	-665	-16	-16
+manati	213	-769	-20	-16
 manston	510	-23
 maslovka	516	392
 massarelos	411	-86
@@ -423,8 +440,10 @@ melendugno	403	183
 mendrisio	459	90
 metamorfosi	381	238
 miercurea nirajului	465	248
-mirabad	304	618
-mirnyy	628	403
+mirabad	304	618	18	18
+mirabad	364	454	14	14
+mirnyy	628	403	12	12
+mirnyy	535	503	16	16
 mkhuhlu	-250	312
 mong kok	223	1142
 monga	55	-37
@@ -500,7 +519,9 @@ phalombe	-158	357
 phnom-penh	116	1049
 phrao	194	992
 pi-tie	273	1053
-pilar	-345	-589
+pilar	-345	-589	-12	-12
+pilar	405	-37	4	8
+pilar	147	1206	32	32
 pinarkent	378	292
 pirallahi	405	503
 pishchanka	482	289
@@ -542,7 +563,14 @@ rauma	611	215
 ravalpindi	336	730
 reconquista	-292	-596
 rekurti	185	791
-richmond	376	-775
+richmond	376	-775	-20	-16
+richmond	492	-1231	-32	-28
+richmond	-299	303	8	8
+richmond	-378	1450	44	40
+richmond	515	-3	0	4
+richmond	-413	1732	52	48
+richmond	296	-958	-24	-20
+richmond	510	-1141	-28	-24
 rijeka	453	144
 rincón de nicolás romero (cedros tercera manzana)	194	-1003
 ringwood north	-378	1452
@@ -557,7 +585,8 @@ roßtal	494	109
 rubelita	-164	-423
 rumilly	459	59
 rupert	426	-1137
-rutland	499	-1194
+rutland	499	-1194	-32	-28
+rutland	436	-730	-20	-16
 rājāsingamangalam	96	788
 rāmdurg	159	753
 safwan	301	477
@@ -591,7 +620,8 @@ sent pi te xrs beirk	599	303
 serramanna	394	89
 shailer park	-276	1532
 shakhan	498	727
-shamsābād	270	781
+shamsābād	270	781	22	22
+shamsābād	323	484	14	14
 shan chaung	169	961
 shaqlāwah	364	443
 shaqra	252	453
@@ -606,7 +636,8 @@ siddāpur	143	749
 silang	142	1210
 sindhnūr	158	768
 siông-tek-chhī	290	1117
-smara	267	-117
+smara	267	-117	4	4
+smara	532	501	16	16
 solola	148	-912
 sonogishukugō	330	1299
 sorbolo	448	104
@@ -624,7 +655,8 @@ suresnes	489	22
 susa	451	71
 syas’stroy	601	326
 são joaquim do monte	-84	-358
-são lourenço	222	1135
+são lourenço	222	1135	32	32
+são lourenço	-221	-451	-12	-12
 sòfia	427	233
 sāmarrā’	342	439
 tabaco	134	1237
@@ -706,7 +738,8 @@ waxhaw	349	-807
 west lafayette	404	-869
 west linn	454	-1226
 west pymble	-338	1511
-westport	411	-734
+westport	411	-734	-20	-16
+westport	538	-95	0	4
 wronki	527	164
 wyn	482	164
 xam man	320	359

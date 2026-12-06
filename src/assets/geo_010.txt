@@ -15,7 +15,8 @@ akalkot	175	762
 akcakale	367	389
 aken	519	120
 akiruno	357	1392
-al 'aziziyah	325	130
+al 'aziziyah	325	130	8	8
+al 'aziziyah	329	451	12	12
 al fāw	300	485
 al hillah	325	444
 al khaburah	240	571
@@ -44,7 +45,8 @@ araripina	-76	-405
 ardeşen	412	410
 arkadak	519	435
 arkalyk	503	669
-armstrong	-328	-616
+armstrong	-328	-616	-12	-12
+armstrong	504	-1192	-32	-28
 ash-shāriqah emiraat	253	554
 ashford	511	9
 ashmore	-280	1534
@@ -114,7 +116,8 @@ brejo de areia	-43	-456
 broadwater	508	-4
 brouta	72	-62
 budai	234	1202
-buffalo	429	-789
+buffalo	429	-789	-20	-16
+buffalo	452	-939	-24	-20
 bukan	365	462
 bukarestas	444	261
 bukureshh	444	261
@@ -129,9 +132,13 @@ bắc kinh	399	1164
 caazapa	-262	-564
 cabot	350	-920
 cakovice	502	145
-cameron park	387	-1210
+cameron park	387	-1210	-32	-28
+cameron park	-329	1516	44	40
+cameron park	260	-975	-24	-20
 campo de ourique	387	-92
-campo grande	-204	-546
+campo grande	-204	-546	-16	-16
+campo grande	-237	-467	-12	-12
+campo grande	388	-92	0	4
 canguçu	-314	-527
 capao bonito	-240	-483
 cariré	-40	-405
@@ -172,7 +179,8 @@ college station	306	-963
 colonia do gurgueia	-82	-438
 colonial heights	373	-774
 comé	64	19
-crofton	390	-767
+crofton	390	-767	-20	-16
+crofton	537	-14	0	4
 crowborough	511	2
 csomor	476	192
 csungking	296	1066
@@ -191,9 +199,11 @@ dearborn	423	-832
 deh-e mohsen	334	483
 delvine	400	201
 derventa	450	179
-des moines	416	-936
+des moines	416	-936	-24	-20
+des moines	474	-1223	-32	-28
 devāpur	190	793
-dingle	534	-30
+dingle	534	-30	0	4
+dingle	110	1227	32	32
 dingxi	356	1046
 dnestrovsc	466	299
 dobrany	497	133
@@ -204,7 +214,8 @@ dresden	511	137
 dueren	508	65
 duncanville	327	-969
 dzyarzhynsk	537	271
-eagle mountain	403	-1120
+eagle mountain	403	-1120	-28	-24
+eagle mountain	329	-974	-24	-20
 eagleby	-277	1532
 east leake	528	-12
 east liverpool	406	-806
@@ -233,7 +244,9 @@ finiksa	334	-1121
 focsani	457	272
 fontanelas	388	-94
 forrestfield	-320	1160
-fortuna	-57	-442
+fortuna	-57	-442	-12	-12
+fortuna	406	-1242	-32	-28
+fortuna	382	-11	4	8
 franconville	490	22
 freamunde	413	-83
 frederiksberg	557	125
@@ -258,7 +271,8 @@ guǎngzhōu	231	1132
 ha'il	275	417
 hadsten	563	100
 haessleholm	562	138
-haidarabadas	174	785
+haidarabadas	174	785	22	22
+haidarabadas	254	684	20	20
 hamilton parish	323	-647
 hangakanga	223	1142
 harpenden	518	-4
@@ -338,7 +352,8 @@ kombai	98	773
 kon'ya	379	325
 konayev	439	771
 konradshoehe	526	132
-korba	223	827
+korba	223	827	22	22
+korba	366	109	4	4
 koronadal	65	1248
 koshekhabl’	449	405
 kotli	335	739
@@ -360,7 +375,9 @@ lauderdale-by-the-sea	262	-801
 laukaha	260	866
 lavana	231	-824
 layhill	391	-770
-lebanon	362	-863
+lebanon	362	-863	-24	-20
+lebanon	403	-764	-20	-16
+lebanon	445	-1229	-32	-28
 lebedyn	506	345
 leers	507	32
 lenger	422	699
@@ -413,7 +430,8 @@ megeve	459	66
 mehjshan'	300	1038
 meinerzhagen	511	76
 mejit	103	1709
-memphis	351	-900
+memphis	351	-900	-24	-20
+memphis	275	-826	-20	-16
 mercês	-212	-433
 merritt	501	-1208
 messancy	496	58
@@ -479,7 +497,8 @@ odemira	376	-86
 ojuelos de jalisco	219	-1016
 omoku	53	67
 oost-souburg	515	36
-pa	127	-40
+pa	127	-40	0	0
+pa	296	1066	32	32
 pachuca de soto	201	-987
 pacocha	-176	-713
 paete	144	1215
@@ -535,7 +554,8 @@ rembangan	-67	1113
 renaico	-377	-726
 riaad	247	467
 ringe	552	105
-rio branco	-100	-678
+rio branco	-100	-678	-20	-20
+rio branco	-326	-534	-12	-12
 riversdale	-341	213
 rodeo	380	-1223
 roslyakovo	690	332
@@ -638,7 +658,8 @@ tigbauan	107	1224
 tobati	-253	-571
 tocantinópolis	-63	-474
 todaraisingh	260	755
-tome	387	1412
+tome	387	1412	36	36
+tome	-366	-730	-12	-16
 tompivali	192	731
 torre del lago puccini	438	103
 torreon	255	-1034
@@ -688,19 +709,23 @@ wanderley	-121	-439
 wapakoneta	406	-842
 warner	-273	1529
 warrandyte	-378	1452
-waynesville	355	-830
+waynesville	355	-830	-20	-16
+waynesville	378	-922	-24	-20
 wazirganj	282	791
 wemmel	509	43
 wenchang	196	1108
 wenen	482	164
-west hills	342	-1186
+west hills	342	-1186	-32	-28
+west hills	408	-734	-20	-16
 west ilsley	515	-13
 wilten	473	114
 winter gardens	328	-1169
 witu	-24	404
 wollerau	472	87
 woodford green	516	0
-woodlawn	393	-767
+woodlawn	393	-767	-20	-16
+woodlawn	418	-876	-24	-20
+woodlawn	447	-635	-16	-12
 woonona	-343	1509
 wu-chung-shih	380	1062
 xiahu	266	1199

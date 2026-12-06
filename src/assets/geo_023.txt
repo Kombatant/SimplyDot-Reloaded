@@ -65,7 +65,8 @@ bidestan	362	501
 bilqas	312	314
 binéfar	419	3
 bir el ater	347	81
-birkdale	-275	1532
+birkdale	-275	1532	40	40
+birkdale	-368	1747	52	48
 blaby	526	-12
 boguszów-gorce	508	162
 bologoye	579	341
@@ -85,7 +86,8 @@ bukit merah estate	13	1038
 burriana	399	-1
 burton latimer	524	-7
 buta	28	247
-butler	-316	1157
+butler	-316	1157	32	32
+butler	409	-799	-20	-16
 bwyns ayrs	-346	-584
 byan hwa	109	1068
 bystrzyca kłodzka	503	166
@@ -191,9 +193,11 @@ estevan	491	-1030
 faifley	559	-44
 fan cheng	320	1121
 farap	392	636
-fayetteville	351	-789
+fayetteville	351	-789	-20	-16
+fayetteville	361	-942	-24	-20
 ferrière-la-grande	503	40
-forest grove	455	-1231
+forest grove	455	-1231	-32	-28
+forest grove	521	-1066	-24	-24
 fort irwin	353	-1167
 fort smith	354	-944
 fraccionamiento mision del valle	198	-1011
@@ -216,7 +220,8 @@ gorazde	437	190
 gourin	481	-36
 gricignano di aversa	410	142
 grove city	399	-831
-guang zhou	231	1132
+guang zhou	231	1132	32	32
+guang zhou	352	1269	36	36
 gundelfingen	480	79
 guéoul	155	-164
 gói-iòng	266	1067
@@ -231,7 +236,8 @@ hang hau	223	1143
 hani	384	404
 hanlin	335	1049
 hartha	511	130
-harwich	519	13
+harwich	519	13	0	4
+harwich	417	-701	-20	-16
 hassan	130	761
 hasselt	509	53
 hassi bahbah	351	30
@@ -247,7 +253,8 @@ hna nthng	320	1209
 ho chi minh-byen	108	1066
 hola	-15	400
 hongbao	348	1061
-hope	337	-936
+hope	337	-936	-24	-20
+hope	494	-1214	-32	-28
 horizon city	317	-1062
 horodnye	459	288
 houghton-le-spring	548	-15
@@ -405,7 +412,8 @@ milton center	423	-711
 mions	457	50
 mogaung	253	969
 mokronog	459	151
-monroeville	404	-798
+monroeville	404	-798	-20	-16
+monroeville	315	-873	-24	-20
 monte carmelo	-187	-475
 montehermoso	401	-63
 morlaix	486	-38
@@ -432,7 +440,8 @@ nedelino	415	251
 neuville-sur-saône	459	48
 nev'yansk	575	602
 new barnet	516	-2
-newark	407	-742
+newark	407	-742	-20	-16
+newark	375	-1220	-32	-28
 newton corner	424	-712
 niamėjus	135	21
 nomme	594	247
@@ -483,7 +492,8 @@ piriyapatna	123	761
 plougastel-daoulas	484	-44
 podujeva	429	212
 pogoanele	449	270
-poli	-34	368
+poli	-34	368	12	12
+poli	85	132	4	4
 pont-l'abbé	479	-42
 pontal	-210	-480
 porto murtinho	-217	-579
@@ -492,7 +502,9 @@ presidente franco	-256	-546
 prestea	54	-21
 psedakh	435	446
 puent nuaras	-48	119
-puerto rico	19	-752
+puerto rico	19	-752	-20	-20
+puerto rico	-268	-550	-12	-12
+puerto rico	278	-157	0	4
 punta de mata	97	-636
 puttantura	81	774
 püttlingen	493	69
@@ -526,7 +538,8 @@ rutoma	-6	304
 rūdsar	371	503
 sabana grande de boyá	189	-698
 saint helena	385	-1225
-saint-claude	464	59
+saint-claude	464	59	4	8
+saint-claude	160	-617	-16	-16
 saint-eustache	456	-739
 saint-pierre-les-nemours	483	27
 saltcoats	556	-48
@@ -615,7 +628,8 @@ titlagarh	203	832
 tlemcen	349	-13
 tobolsk	582	683
 tongshan	342	1172
-tortosa	408	5
+tortosa	408	5	4	8
+tortosa	109	1231	32	32
 treillieres	473	-16
 trendelburg	516	94
 triftern	484	130
@@ -653,7 +667,8 @@ weil im schonbuch	486	91
 weil im schönbuch	486	91
 wentworth falls	-337	1504
 westerburg	506	80
-westwood	422	-712
+westwood	422	-712	-20	-16
+westwood	499	-973	-24	-20
 wiggensbach	477	102
 winburg	-285	270
 woonsocket	420	-715

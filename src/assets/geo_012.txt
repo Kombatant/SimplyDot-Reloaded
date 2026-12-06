@@ -22,7 +22,8 @@ al wakrah	252	516
 alegria	95	1256
 ali-berdukovskiy	440	417
 aljiyars	367	31
-altamira	-32	-522
+altamira	-32	-522	-12	-12
+altamira	224	-979	-24	-24
 altoetting	482	127
 altusried	478	102
 amboanjo	-220	478
@@ -112,7 +113,9 @@ busesa	6	336
 bāft	292	566
 bībīnagar	175	788
 calubcub dos	137	1214
-camas	374	-60
+camas	374	-60	4	8
+camas	456	-1224	-32	-28
+camas	409	375	12	12
 cambui	-226	-461
 campi bisenzio	438	111
 caochuanpu	346	1061
@@ -123,7 +126,8 @@ capulín	205	-1033
 caracal	441	244
 caransebes	454	222
 carnot-moon	405	-802
-casa branca	-218	-471
+casa branca	-218	-471	-12	-12
+casa branca	336	-76	4	4
 castellar del vallès	416	21
 castro alves	-128	-394
 catemu	-326	-710
@@ -192,7 +196,8 @@ el rincon citlaltepetl	192	-979
 ellwangen	490	101
 enyellé	28	180
 erāmala	117	756
-evergreen	509	-1141
+evergreen	509	-1141	-28	-24
+evergreen	522	-1066	-24	-24
 evergreen park	417	-877
 everswinkel	519	78
 evka-beş	385	271
@@ -213,7 +218,8 @@ frutillar	-411	-731
 fukiage-fujimi	361	1394
 fuçjou	261	1193
 fīrūzābād	288	526
-gardner	388	-949
+gardner	388	-949	-24	-20
+gardner	426	-720	-20	-16
 gaziፑri	240	904
 genemuiden	526	60
 genval	507	45
@@ -299,7 +305,8 @@ kallaroo	-318	1158
 kamigoto	330	1291
 kaminoyama	382	1403
 kampong damrei	121	1061
-kani	354	1371
+kani	354	1371	36	36
+kani	85	-66	0	0
 kanpuras	265	803
 kansbahal	222	847
 kapurthala town	314	754
@@ -509,7 +516,8 @@ rio dé janéyro	-229	-432
 rio piracicaba	-199	-432
 rockingham city centre	-323	1157
 rogaška slatina	462	156
-rosario	-329	-606
+rosario	-329	-606	-12	-12
+rosario	136	1212	32	32
 rosoman	415	219
 rostov-an-don	472	397
 rostova pie donas	472	397
@@ -517,11 +525,14 @@ rostów nad donem	472	397
 ruffano	400	182
 runosmäki	605	223
 saal	489	119
-safi	323	-92
+safi	323	-92	4	4
+safi	310	355	12	12
+safi	358	145	4	8
 sagae	384	1403
 saint-andré	-210	557
 saint-canut	457	-741
-saint-denis	-209	555
+saint-denis	-209	555	16	16
+saint-denis	489	24	4	8
 saint-marcellin	451	53
 saint-pétersbourg	599	303
 sainte-sigolène	452	42
@@ -532,9 +543,23 @@ salitrillo	198	-992
 salpara molandubi pt.-i	260	907
 samattur	106	770
 san carlos sija	150	-915
-san juan bautista	110	-639
-san lorenzo	-253	-575
-san luis	-333	-663
+san juan bautista	110	-639	-16	-16
+san juan bautista	-267	-571	-12	-12
+san juan bautista	405	-37	4	8
+san juan bautista	80	-804	-20	-20
+san lorenzo	-253	-575	-12	-12
+san lorenzo	409	143	4	8
+san lorenzo	377	-1221	-32	-28
+san lorenzo	134	-874	-24	-24
+san lorenzo	15	-772	-20	-20
+san lorenzo	182	-660	-16	-16
+san luis	-333	-663	-12	-12
+san luis	202	-759	-20	-16
+san luis	150	1208	32	32
+san luis	325	-1148	-28	-28
+san luis	151	-884	-24	-24
+san luis	-121	-770	-20	-20
+san luis	324	-1170	-32	-28
 san miguel del monte	-354	-588
 san-paŭlo	-235	-466
 sanford	288	-813
@@ -617,7 +642,8 @@ thị trấn việt quang	224	1048
 tianjin shi	391	1172
 tillmans corner	306	-882
 titz	510	64
-tiverton	509	-35
+tiverton	509	-35	0	4
+tiverton	416	-712	-20	-16
 tlachichuca	191	-974
 tokamachi	371	1388
 tokūru	130	748
@@ -655,7 +681,16 @@ venceremos	206	-1004
 ventersburg	-281	271
 vicaria	409	143
 vico equense	407	144
-victoria	223	1141
+victoria	223	1141	32	32
+victoria	484	-1234	-32	-28
+victoria	288	-970	-24	-20
+victoria	149	-874	-24	-24
+victoria	-382	-723	-12	-16
+victoria	-326	-602	-12	-12
+victoria	-46	555	16	16
+victoria	457	247	8	12
+victoria	360	142	4	8
+victoria	122	-617	-16	-16
 victoria park	223	1142
 vigentina	455	92
 vijapur	236	727

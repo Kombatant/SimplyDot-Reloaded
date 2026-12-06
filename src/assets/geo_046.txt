@@ -16,10 +16,14 @@ alappakkam	127	800
 albaderia	96	-101
 albuñol	368	-32
 alcala de xivert	403	2
-algarrobo	-334	-717
-aliaga	388	270
+algarrobo	-334	-717	-12	-16
+algarrobo	102	-746	-20	-20
+algarrobo	368	-40	4	8
+aliaga	388	270	12	12
+aliaga	155	1208	32	32
 allegsandeulia	312	299
-almenara	-162	-407
+almenara	-162	-407	-12	-12
+almenara	405	-37	4	8
 altea	386	-1
 althengstett	487	88
 alwarkurichchi	88	774
@@ -57,7 +61,8 @@ bacuyangan	96	1225
 baddomalhi	320	747
 baghdād	333	444
 bahādurganj	263	878
-baião	-28	-497
+baião	-28	-497	-12	-12
+baião	412	-80	0	4
 bakro	55	-32
 baldwin park	341	-1180
 ballan-miré	473	6
@@ -165,9 +170,12 @@ citni	-339	1512
 città del messico	194	-991
 city of westminster	515	-1
 clarkston heights-vineland	464	-1171
-college park	390	-769
+college park	390	-769	-20	-16
+college park	493	-1229	-32	-28
+college park	521	-1066	-24	-24
 collegedale	351	-851
-colombo	69	798
+colombo	69	798	22	22
+colombo	-253	-492	-12	-12
 combani	-128	452
 conceicao do para	-198	-449
 constancia	260	-1089
@@ -225,7 +233,8 @@ federal territory of kuala lumpur	31	1017
 feira nova do maranhao	-70	-467
 felanitx	395	31
 flagstaff hill	-350	1386
-flores	-79	-380
+flores	-79	-380	-12	-12
+flores	169	-899	-24	-24
 flores costa cuca	146	-919
 fontenay-trésigny	487	29
 forbesganj	263	873
@@ -243,7 +252,8 @@ gmund am tegernsee	478	117
 gobroko	54	-59
 gobēsa	76	395
 gojanija	-167	-493
-gora	517	165
+gora	517	165	4	8
+gora	119	77	4	4
 goyangsi	377	1268
 grand berebi	47	-69
 gross flottbek	536	99
@@ -282,7 +292,8 @@ huaiyuan chengguanzhen	330	1172
 huningue	476	76
 huệ châu	231	1144
 hwng qwng	223	1142
-hydrabad	174	785
+hydrabad	174	785	22	22
+hydrabad	254	684	20	20
 hêng-iông-chhī	269	1126
 hınıs	394	417
 ẖolon	320	348
@@ -339,7 +350,8 @@ khust	482	233
 kibuye	-21	293
 kikolo	-88	133
 kikwit	-50	188
-kilkenny	527	-73
+kilkenny	527	-73	0	4
+kilkenny	536	-1135	-28	-24
 kingsbridge	503	-38
 kinzan	361	1275
 kirk braddan	542	-45
@@ -357,7 +369,8 @@ kukkudākhandi	194	848
 kulase	59	1210
 kumeny	581	499
 kumārapālaiyam	115	773
-kuta	-87	1152
+kuta	-87	1152	32	32
+kuta	99	67	4	4
 kveto	302	670
 kyaukpyu	194	936
 königsee	507	111
@@ -382,7 +395,9 @@ lake stevens	480	-1221
 lampa	-333	-709
 lan qi	233	853
 lanchi	233	853
-laredo	275	-995
+laredo	275	-995	-24	-20
+laredo	-81	-790	-20	-20
+laredo	434	-34	4	8
 las nazarenas	-132	-742
 las tejerias	103	-672
 las toscas	-284	-593
@@ -411,7 +426,8 @@ luzerna	-271	-515
 lâm-kiaⁿ-chhī	321	1188
 lùn-tûn	515	-1
 lāma	218	922
-maba	247	1136
+maba	247	1136	32	32
+maba	7	1283	36	36
 machado	-217	-459
 madhubani	264	861
 magdolnanegyed	475	191
@@ -480,7 +496,8 @@ nueva loja	1	-769
 nurpur kalan	312	765
 oak hills	455	-1228
 oasis	335	-1161
-obando	147	1209
+obando	147	1209	32	32
+obando	46	-760	-20	-20
 ochtrup	522	72
 ofen-pest	475	190
 ogembo	-8	347
@@ -625,7 +642,8 @@ suedstadt	524	98
 sultanganj	252	867
 sungai dua	54	1004
 supe	-108	-777
-sussex	431	-882
+sussex	431	-882	-24	-20
+sussex	457	-655	-16	-12
 symkentas	423	696
 são paulo de frades	402	-84
 sêng-to͘-chhī	307	1041
@@ -639,7 +657,8 @@ taylorville	395	-893
 tcheliabinsk	552	614
 teheranas	357	514
 tengampudūr	81	775
-ternate	8	1274
+ternate	8	1274	36	36
+ternate	143	1207	32	32
 terralba	397	86
 teufen	474	94
 thieu hung	300	1206

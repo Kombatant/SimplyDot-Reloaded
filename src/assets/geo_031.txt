@@ -89,7 +89,8 @@ botzingen	481	77
 bouanze	158	-122
 boyabat	415	348
 boyampalaiyam	111	774
-bragança	-11	-468
+bragança	-11	-468	-12	-12
+bragança	418	-68	0	4
 braunschweig	523	105
 bray	532	-61
 bretowo	544	186
@@ -131,7 +132,10 @@ changanacheri	94	765
 changteh	290	1117
 chanute	377	-955
 chapel en le frith	533	-19
-charlestown	424	-711
+charlestown	424	-711	-20	-16
+charlestown	-330	1517	44	40
+charlestown	-274	299	8	8
+charlestown	171	-626	-16	-16
 charmpin	458	1266
 chauvigny	466	6
 chaville	488	22
@@ -196,7 +200,9 @@ flenu	504	39
 fontaniva	456	118
 fort oglethorpe	349	-853
 fountainebleau	258	-803
-four corners	283	-816
+four corners	283	-816	-20	-16
+four corners	449	-1230	-32	-28
+four corners	297	-957	-24	-20
 fruitvale	391	-1085
 fully	461	71
 furmanov	573	411
@@ -207,7 +213,8 @@ gaosheng	297	1056
 gardsten	578	120
 geertruidenberg	517	49
 genç	387	406
-germantown	392	-773
+germantown	392	-773	-20	-16
+germantown	351	-898	-24	-20
 gimja bet maryam	108	369
 girón	71	-732
 godelilie	60	-58
@@ -337,12 +344,15 @@ la rambla	376	-47
 laborie	138	-610
 ladrawan	288	769
 lagoa de pedras	-61	-354
-lakeview	521	-1066
+lakeview	521	-1066	-24	-24
+lakeview	510	-1141	-28	-24
+lakeview	424	-759	-20	-16
 lakhnau	268	809
 lammi	611	250
 langfang	395	1167
 lankwitz	524	133
-las piedras	-347	-562
+las piedras	-347	-562	-12	-12
+las piedras	182	-659	-16	-16
 latimer	305	-889
 lauro de freitas	-129	-383
 le haillan	449	-7
@@ -363,7 +373,8 @@ little river	339	-786
 loen	78	1682
 lokbatan	403	497
 lokot’	526	346
-london	515	-1
+london	515	-1	0	4
+london	430	-812	-20	-16
 long khanh	109	1072
 luchow	319	1173
 lwndwn	515	-1
@@ -408,7 +419,8 @@ montfoort	520	50
 montmorillon	464	9
 morąg	539	199
 mount gambier	-378	1408
-moya	-123	444
+moya	-123	444	12	12
+moya	281	-156	0	4
 moyanaja	-25	329
 mprazabil	-43	153
 muana	-15	-492
@@ -454,8 +466,11 @@ ottavae	454	-757
 ouesso	16	161
 ougrée	506	55
 ounianga kébir	191	205
-oxford	518	-13
-paddington	-339	1512
+oxford	518	-13	0	4
+oxford	344	-895	-24	-20
+oxford	395	-847	-20	-16
+paddington	-339	1512	44	40
+paddington	-275	1530	40	40
 palm coast	296	-812
 palmeira das missoes	-279	-533
 pantubig	150	1210
@@ -463,7 +478,8 @@ paramonga	-107	-778
 paraíba do sul	-222	-433
 parit sulung	20	1029
 pasong kawayan primero	143	1209
-pavlovsk	505	401
+pavlovsk	505	401	12	12
+pavlovsk	533	830	28	28
 pfalzgrafenweiler	485	86
 phayao	192	999
 philly	400	-752
@@ -495,7 +511,8 @@ rafov	449	261
 rancho murieta	385	-1211
 ranikhet	296	794
 reddipalaiyam	131	801
-richelieu	-202	575
+richelieu	-202	575	16	16
+richelieu	454	-732	-20	-16
 rio novo	-215	-431
 rivervale	-320	1159
 riyo di janairo	-229	-432
@@ -507,18 +524,22 @@ rostov tren song gjong	472	397
 rottweil	482	86
 rulenge	-27	306
 ruzayevka	541	449
-ryde	-338	1511
+ryde	-338	1511	44	40
+ryde	507	-12	0	4
 rāyagada	192	834
 rūdarpur	264	836
 sachīn	211	729
 saevja	598	177
-sagrada familia	414	22
+sagrada familia	414	22	4	8
+sagrada familia	-350	-714	-12	-16
 sahaswan	281	788
 saint clair shores	425	-829
 saint thomas mount	130	802
 saint-bruno-de-montarville	455	-733
 saint-giniez	433	54
-saint-louis	160	-165
+saint-louis	160	-165	0	0
+saint-louis	-213	554	16	16
+saint-louis	476	76	4	8
 saint-orens-de-gameville	436	15
 saks	337	-858
 salabhadora	-130	-385
@@ -535,7 +556,8 @@ santa quitéria	-43	-402
 santiago du chili	-335	-706
 santiago jamiltepec	163	-978
 sao francisco de sales	-199	-498
-sao goncalo	-228	-431
+sao goncalo	-228	-431	-12	-12
+sao goncalo	327	-169	0	4
 sapopanas	207	-1034
 sapwrw	431	1414
 sarai mir	260	829
@@ -559,13 +581,15 @@ sibulan	94	1233
 signa	438	111
 simod	75	1253
 skutskär	606	174
-slatina	444	244
+slatina	444	244	8	12
+slatina	492	167	4	8
 sleidinge	511	37
 solonopole	-57	-390
 songjiang	310	1212
 sopia	427	233
 sosenskiy	541	360
-sosnovka	600	304
+sosnovka	600	304	12	12
+sosnovka	426	739	24	24
 south elgin	420	-883
 south weber	411	-1119
 soyo	-61	124
@@ -660,7 +684,8 @@ wapato	464	-1204
 weinan shi	345	1095
 weirton	404	-806
 west drayton	515	-5
-west hollywood	260	-802
+west hollywood	260	-802	-20	-16
+west hollywood	341	-1184	-32	-28
 whakatane	-380	1770
 windsor gardens	-349	1386
 wittenberge	530	117
@@ -670,7 +695,9 @@ worth	417	-878
 wu jia si	-62	1070
 wufeng	241	1207
 wyndham vale	-379	1446
-wyoming	429	-857
+wyoming	429	-857	-20	-16
+wyoming	-334	1514	44	40
+wyoming	453	-930	-24	-20
 würzburg	498	100
 xarkʻov	500	363
 xinle	383	1147

@@ -61,7 +61,8 @@ bardsīr	299	566
 bargāwān	233	854
 barinitas	88	-704
 bayaguana	188	-696
-bayanga	29	163
+bayanga	29	163	4	4
+bayanga	75	1243	32	32
 beaugency	478	16
 beauvechain	508	48
 bebedouro	-209	-485
@@ -87,7 +88,11 @@ bornos	368	-57
 borovnica	459	144
 brachenfeld-ruthenberg	541	100
 breissel	509	43
-brighton	508	-1
+brighton	508	-1	0	4
+brighton	424	-712	-20	-16
+brighton	400	-1048	-28	-24
+brighton	-379	1450	44	40
+brighton	-273	1531	40	40
 bugaragara	-13	304
 bugat khot	407	1098
 busra	305	478
@@ -128,7 +133,8 @@ cherra	240	858
 chesma	538	606
 chhòng-sâ-sṳ	282	1130
 chidambaram	114	797
-china	257	-992
+china	257	-992	-24	-24
+china	273	1286	36	36
 chincholi	175	774
 chinnakkampalaiyam	107	775
 chiuduno	457	98
@@ -146,7 +152,8 @@ cofradia de juarez	190	-1040
 colleferro	417	130
 colnbrook	515	-5
 colomiers	436	13
-coral springs	263	-803
+coral springs	263	-803	-20	-16
+coral springs	511	-1139	-28	-24
 core neighbourhoods	521	-1067
 coreaú	-36	-407
 coruripe	-101	-362
@@ -182,7 +189,14 @@ devanahalli	132	777
 devinska nova ves	482	170
 dhâkâ	237	904
 dibao	307	1089
-douglas	519	-84
+douglas	519	-84	0	4
+douglas	418	-876	-24	-20
+douglas	313	-1095	-28	-28
+douglas	315	-828	-20	-16
+douglas	-193	1468	40	40
+douglas	491	-1227	-32	-28
+douglas	428	-1054	-28	-24
+douglas	460	-667	-16	-12
 dudelange	495	61
 durazno	-334	-565
 durbana	-299	310
@@ -204,9 +218,14 @@ eusebeia	387	355
 fatikrai	242	920
 fenggao	294	1057
 figline valdarno	436	115
-filadelfia	450	76
+filadelfia	450	76	4	8
+filadelfia	-223	-600	-12	-12
+filadelfia	53	-756	-20	-20
+filadelfia	400	-752	-20	-16
 firebaugh	369	-1205
-forest hills	407	-739
+forest hills	407	-739	-20	-16
+forest hills	447	-635	-16	-12
+forest hills	361	-868	-24	-20
 formosa	-262	-582
 fort hamilton	406	-740
 fort mcmurray	567	-1114
@@ -233,8 +252,12 @@ gorlice	497	212
 gornesti	467	246
 gotheye	139	16
 goudouko	57	-56
-grafton	-297	1529
-greenville	356	-774
+grafton	-297	1529	44	40
+grafton	422	-717	-20	-16
+grafton	433	-880	-24	-20
+greenville	356	-774	-20	-16
+greenville	334	-911	-24	-20
+greenville	50	-90	0	0
 grimma	512	127
 groß-zimmern	499	88
 guairaçá	-229	-527
@@ -244,7 +267,8 @@ gulf park estates	304	-888
 gulāothi	286	778
 guntur	163	805
 gurghiu	468	248
-gur’yevsk	543	859
+gur’yevsk	543	859	28	28
+gur’yevsk	548	206	8	8
 guyyan	266	1067
 gwangju	352	1269
 gwangjusi	352	1269
@@ -284,7 +308,9 @@ ikovka	556	649
 ilha solteira	-204	-513
 imuris	308	-1108
 insar	539	444
-inverness	575	-42
+inverness	575	-42	0	4
+inverness	421	-881	-24	-20
+inverness	288	-823	-20	-16
 irai	-272	-533
 isfachan	327	517
 ismailabad	301	767
@@ -293,11 +319,13 @@ izboskan	410	723
 janagdong	139	1215
 jaumave	234	-994
 jawi	52	1005
-jayapura	-25	1407
+jayapura	-25	1407	36	36
+jayapura	269	758	22	22
 jazoir	367	31
 jiawang	344	1174
 jinqiao	313	1216
-juarez	176	-932
+juarez	176	-932	-24	-24
+juarez	317	-1065	-28	-24
 julianadorp	529	47
 kafr buhum	351	367
 kafr qāsim	321	350
@@ -408,13 +436,16 @@ makrāna	270	747
 maksi	233	761
 malakal	95	317
 mamborê	-243	-525
-manda	-105	346
+manda	-105	346	12	12
+manda	196	728	22	22
 manjo	48	98
 mannarakkat	110	765
-manzanillo	191	-1043
+manzanillo	191	-1043	-24	-24
+manzanillo	203	-771	-20	-16
 maran	36	1028
 marangaroo	-318	1158
-mariana	-204	-434
+mariana	-204	-434	-12	-12
+mariana	146	1210	32	32
 marpole south	492	-1231
 marsciano	429	124
 masis	401	444
@@ -426,7 +457,8 @@ mazeras	-40	395
 mendī	98	351
 mengede	516	74
 mertule maryam	108	383
-mikhaylovskoye	518	797
+mikhaylovskoye	518	797	28	28
+mikhaylovskoye	431	446	12	12
 minami-sōma	376	1410
 minignan	100	-78
 mitake	354	1371
@@ -487,7 +519,8 @@ pacífico	404	-37
 palachaurai	222	787
 papampeta	147	776
 pappinissheri	120	753
-parys	-269	275
+parys	-269	275	8	8
+parys	489	23	4	8
 paulo jacinto	-94	-364
 pefki	381	238
 penalva	-33	-452
@@ -573,7 +606,8 @@ seohara	292	786
 settimo milanese	455	91
 sezze	415	131
 shadipur julana	291	764
-sharifabad	334	734
+sharifabad	334	734	20	20
+sharifabad	362	501	14	14
 shchigry	519	369
 shiraoi	426	1414
 shirgaon	197	727
@@ -593,7 +627,10 @@ solap	221	882
 soltvadkert	466	194
 songjianghe	422	1275
 south morang	-376	1451
-springfield	372	-933
+springfield	372	-933	-24	-20
+springfield	421	-726	-20	-16
+springfield	440	-1230	-32	-28
+springfield	-277	1529	40	40
 srednebelaya	507	1280
 sremčica	447	204
 srinagaras	341	748
@@ -608,7 +645,8 @@ sue	336	1305
 suibara	378	1392
 sulucan	148	1209
 suthālia	240	771
-sutton	514	-2
+sutton	514	-2	0	4
+sutton	422	-718	-20	-16
 szent imre-kertvaros	474	192
 szymkent	423	696
 sàng-tû-sṳ	307	1041
@@ -629,7 +667,8 @@ tajao	103	1236
 tajrīsh	358	514
 tama	356	1395
 tamarana	-237	-511
-tamasi	466	183
+tamasi	466	183	4	8
+tamasi	465	270	8	12
 tassila	300	-96
 tayaman	132	1206
 tayyuan	379	1126

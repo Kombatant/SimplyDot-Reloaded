@@ -11,7 +11,14 @@ al matariyah	312	320
 albeştii pământeni	452	247
 alderetes	-268	-651
 aldrich bay	223	1142
-alexandria	312	299
+alexandria	312	299	8	12
+alexandria	388	-770	-20	-16
+alexandria	313	-924	-24	-20
+alexandria	-64	-380	-12	-12
+alexandria	-337	264	8	8
+alexandria	-339	1512	44	40
+alexandria	560	-46	0	4
+alexandria	363	596	14	14
 ali-yurt	431	449
 aljezur	373	-88
 allensbach	477	91
@@ -122,7 +129,8 @@ casas adobes	323	-1110
 caucaia	-37	-387
 caçu	-186	-511
 cen ni	131	803
-cerritos	339	-1181
+cerritos	339	-1181	-32	-28
+cerritos	224	-1003	-24	-24
 cerveteri	420	121
 cha-am	128	1000
 chacao	105	-669
@@ -144,7 +152,9 @@ ciudad de leon	211	-1017
 ciudad jardín	404	-37
 clarin	82	1239
 cloppenburg	528	80
-colonia	406	-743
+colonia	406	-743	-20	-16
+colonia	95	1381	40	40
+colonia	509	70	4	8
 colonia santa barbara	195	-969
 cooma	-362	1491
 coron	120	1202
@@ -185,7 +195,12 @@ emsbüren	524	73
 erbiceni	473	272
 eshkanān	272	536
 eskilstuna	594	165
-esperanza	196	-710
+esperanza	196	-710	-16	-16
+esperanza	276	-1099	-28	-28
+esperanza	-314	-609	-12	-12
+esperanza	117	1240	32	32
+esperanza	224	-801	-20	-16
+esperanza	189	-974	-24	-24
 essling	482	165
 ezzouhour	358	106
 falaise	489	-2
@@ -329,7 +344,8 @@ lai-kang-chhi	296	1051
 laknaou	268	809
 lanazu	361	1038
 lansing-westgate	438	-794
-lawrenceburg	380	-849
+lawrenceburg	380	-849	-20	-16
+lawrenceburg	352	-873	-24	-20
 leedon park	13	1038
 lees	535	-21
 lentini	373	150
@@ -377,7 +393,8 @@ mengcheng chengguanzhen	333	1166
 mennecy	486	24
 mera	238	868
 mesolongi	384	214
-mesquite	328	-966
+mesquite	328	-966	-24	-20
+mesquite	368	-1141	-32	-28
 metapán	143	-894
 metro	-51	1053
 meu-miàng-sṳ	217	1109
@@ -417,7 +434,8 @@ nanhai-hsien	230	1131
 napie	93	-56
 naranjo	101	-844
 naurskaya	436	453
-nawabganj	246	883
+nawabganj	246	883	24	24
+nawabganj	269	812	22	22
 nawagarh	219	816
 naýrobi	-13	368
 negur	254	611
@@ -437,13 +455,16 @@ novovoronezh	513	392
 nyaungdon	170	956
 nāttarasankottai	99	786
 obdam	527	49
-odessa	318	-1024
+odessa	318	-1024	-24	-20
+odessa	282	-826	-20	-16
 odăi	444	260
 ojai	344	-1192
 old jamestown	388	-903
 old tappan	410	-740
 olhao	370	-78
-olney	400	-751
+olney	400	-751	-20	-16
+olney	387	-881	-24	-20
+olney	522	-7	0	4
 ordos	396	1098
 orekhovo-borisovo severnoye	556	377
 orizânia	-205	-422
@@ -454,7 +475,8 @@ ottobeuren	479	103
 otumba de gomez farias	197	-988
 ouhu	314	1184
 ouled haddaj	367	33
-pace	306	-872
+pace	306	-872	-24	-20
+pace	481	-18	4	8
 pades	450	228
 pampa	355	-1010
 panchimalco	136	-892
@@ -471,7 +493,9 @@ pathein	168	947
 patnanungan	148	1222
 paxtakor shahri	403	680
 peka	-290	278
-pembroke	458	-771
+pembroke	458	-771	-20	-16
+pembroke	517	-49	0	4
+pembroke	359	145	4	8
 penha de frança	155	738
 penugonda	167	817
 pequim	399	1164
@@ -483,7 +507,8 @@ pineridge	511	-1139
 pino torinese	450	78
 piribebuy	-255	-570
 plano piloto	-158	-479
-pleasant view	438	-793
+pleasant view	438	-793	-20	-16
+pleasant view	413	-1120	-28	-24
 plottier	-390	-682
 plumpton	-338	1508
 poltava	496	346
@@ -497,7 +522,8 @@ prefecture de bijie	273	1053
 pretoría	-257	282
 prevost	459	-741
 priego de cordoba	374	-42
-priozersk	610	301
+priozersk	610	301	12	12
+priozersk	460	737	20	20
 puerto baquerizo moreno	-9	-896
 puerto natales	-517	-725
 puyun	231	1132
@@ -510,9 +536,13 @@ rahachow	531	300
 ras el aioun	357	56
 renwal	272	754
 riachao do dantas	-111	-377
-ringwood	-378	1452
+ringwood	-378	1452	44	40
+ringwood	508	-18	0	4
+ringwood	411	-742	-20	-16
 rio brilhante	-218	-545
-rio grande	-320	-521
+rio grande	-320	-521	-12	-12
+rio grande	238	-1030	-24	-24
+rio grande	197	-708	-16	-16
 riodejaneiro	-229	-432
 robbins	416	-877
 rourkela	222	849
@@ -686,7 +716,11 @@ wadhraf	340	100
 wangoi	247	939
 wardāmah	328	218
 wassertrüdingen	490	106
-waterloo	435	-805
+waterloo	435	-805	-20	-16
+waterloo	425	-923	-24	-20
+waterloo	83	-131	0	0
+waterloo	507	44	4	8
+waterloo	-412	1749	52	48
 waynesboro	381	-789
 wej-fang	367	1191
 williston park	408	-736
@@ -707,7 +741,8 @@ yemilchyne	509	278
 yen-t'ai-shih	375	1214
 yevpatoriya	452	334
 yung-chia	280	1207
-yuni	134	1225
+yuni	134	1225	32	32
+yuni	430	1418	36	36
 ywqwhmh	354	1396
 zalishchyky	486	257
 zaokskiy	547	374

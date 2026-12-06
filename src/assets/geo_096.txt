@@ -46,7 +46,8 @@ arcola east	504	-1045
 arrianá	411	257
 as salamiyah	350	371
 asagaya-minami	357	1396
-ascencion	311	-1080
+ascencion	311	-1080	-28	-24
+ascencion	-128	-750	-20	-20
 asfhan	327	517
 ashiya	347	1353
 awa	341	1343
@@ -97,7 +98,8 @@ birlinu	525	134
 blacktown	-338	1509
 blairmore	521	-1067
 blapleu	76	-77
-bloomingdale	279	-822
+bloomingdale	279	-822	-20	-16
+bloomingdale	420	-881	-24	-20
 bo ming han	525	-19
 boconó	93	-703
 bodelshausen	484	90
@@ -117,7 +119,8 @@ bragança paulista	-230	-465
 branford center	413	-728
 briar hill-belgravia	437	-795
 brook park	414	-818
-brookhaven	339	-843
+brookhaven	339	-843	-20	-16
+brookhaven	316	-904	-24	-20
 brukselo	509	43
 brwksl	509	43
 buchs	472	95
@@ -211,8 +214,11 @@ faraskur	313	317
 fatikrāi	242	920
 filiro	407	230
 findlay	410	-836
-flint	430	-837
-forest	508	43
+flint	430	-837	-20	-16
+flint	532	-31	0	4
+forest	508	43	4	8
+forest	374	-793	-20	-16
+forest	324	-895	-24	-20
 fossombrone	437	128
 freudenberg	509	79
 futian residential district	225	1141
@@ -273,7 +279,8 @@ ibirajuba	-86	-362
 ilic	395	386
 ilijaš	440	183
 imbituba	-282	-487
-ingenio	279	-154
+ingenio	279	-154	0	4
+ingenio	184	-662	-16	-16
 ioannesburgum	-262	280
 irtyshsk	533	755
 itaguacu da bahia	-110	-424
@@ -316,7 +323,8 @@ keskin	397	336
 keswick	443	-795
 khanchzhou	303	1202
 khangdzou	303	1202
-khanpur	286	707
+khanpur	286	707	20	20
+khanpur	247	764	22	22
 khanskaya	447	400
 khānpur	247	764
 kiba	357	1398
@@ -375,7 +383,9 @@ lo prado	-334	-707
 locust grove	333	-841
 loharda	226	766
 loqueb este	159	1204
-ludlow	422	-725
+ludlow	422	-725	-20	-16
+ludlow	524	-27	0	4
+ludlow	-247	313	8	8
 luetgendortmund	515	73
 luis eduardo magalhães	-121	-458
 lumumbashi	-117	275
@@ -533,7 +543,8 @@ rangún	168	962
 ranpuru	257	893
 rapperswil	472	88
 rathian	329	751
-requena	-51	-739
+requena	-51	-739	-20	-20
+requena	395	-11	4	8
 ripollet	415	22
 ristiina	615	272
 roanne	460	41
@@ -556,7 +567,11 @@ san agustin del guadalix	407	-36
 san bernardo del viento	94	-760
 san francisco telixtlahuaca	173	-969
 san gwann	359	145
-san miguel	135	-882
+san miguel	135	-882	-24	-24
+san miguel	-345	-587	-12	-12
+san miguel	151	1210	32	32
+san miguel	-155	-701	-20	-20
+san miguel	327	-1172	-32	-28
 san pietro clarenza	376	150
 sang-a	183	1095
 sanming	262	1176
@@ -578,7 +593,8 @@ sencsen	225	1141
 sendaj	383	1409
 seodong	335	1265
 serra ricco	445	89
-seven oaks	500	-971
+seven oaks	500	-971	-24	-20
+seven oaks	340	-811	-20	-16
 shaqqā	329	367
 shen yang shi	418	1234
 shikokuchuo	340	1335
@@ -652,8 +668,13 @@ topes de collantes	219	-800
 toppila	650	254
 toshkent shahri	413	692
 trepuzzi	404	181
-trinidad	-148	-649
-tripoli	329	132
+trinidad	-148	-649	-16	-16
+trinidad	218	-800	-20	-16
+trinidad	-335	-569	-12	-12
+trinidad	54	-717	-20	-20
+trinidad	372	-1045	-28	-24
+tripoli	329	132	8	8
+tripoli	344	358	8	12
 truong xuan	439	1253
 tuakau	-373	1749
 tumiritinga	-190	-416
@@ -699,7 +720,8 @@ wettringen	522	73
 winston-salem	361	-802
 wiset chaichan	146	1003
 wntshw	280	1207
-woodbury	449	-930
+woodbury	449	-930	-24	-20
+woodbury	414	-741	-20	-16
 wotho	102	1660
 wu-lu-mu-ch’i	438	876
 wurenlos	474	84

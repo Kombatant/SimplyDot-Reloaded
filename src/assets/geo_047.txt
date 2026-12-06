@@ -29,7 +29,8 @@ arvika	597	126
 arx vorthensis	327	-973
 asenovgrad	420	249
 asjabad	380	584
-astara	384	489
+astara	384	489	14	14
+astara	385	489	16	16
 asuncion nochixtlan	175	-972
 aïn sefra	328	-6
 ba luo da	223	732
@@ -80,17 +81,20 @@ borgoricco-san michele delle badesse-sant'eufemia	455	119
 borovskoy	538	642
 boryslav	493	234
 bow bog	431	-715
-braintree	519	6
+braintree	519	6	0	4
+braintree	422	-710	-20	-16
 brejetuba	-201	-413
 bride	544	-44
 broadmeadows	-377	1449
 bronnitsy	554	383
 budapest xxi. keruelet	474	191
 buenos-aýres	-346	-584
-bugarama	-29	305
+bugarama	-29	305	12	12
+bugarama	-27	290	8	8
 buin	-337	-707
 burabay	531	703
-buritis	-102	-638
+buritis	-102	-638	-16	-16
+buritis	-156	-464	-12	-12
 burj al ‘arab	309	296
 burleson	325	-973
 byzantion	410	289
@@ -99,7 +103,8 @@ caete	-199	-437
 caldeirão grande	-110	-403
 cambuquira	-219	-453
 campo alegre	-98	-364
-campo verde	-155	-552
+campo verde	-155	-552	-16	-16
+campo verde	-85	-748	-20	-20
 candeal	-118	-391
 canillejas	404	-36
 caogou	237	1166
@@ -134,12 +139,14 @@ coalisland	545	-67
 cocoa west	284	-808
 codegua	-340	-707
 collingswood	399	-751
-collinsville	387	-900
+collinsville	387	-900	-24	-20
+collinsville	367	-799	-20	-16
 conduaga	89	1175
 corato	412	164
 coyuca de benitez	170	-1001
 crissier	465	66
-cruz	-29	-402
+cruz	-29	-402	-12	-12
+cruz	412	-86	0	4
 cuerámaro	206	-1017
 culaba	117	1245
 czelabinsk	552	614
@@ -172,7 +179,8 @@ el‘ad	321	350
 emamzadeh 'abdollah	364	523
 eslamabad-e gharb	341	465
 espigao doeste	-115	-610
-farah	324	621
+farah	324	621	18	18
+farah	273	778	22	22
 fariman	357	599
 feisalabadas	314	731
 felsberg	511	94
@@ -198,7 +206,8 @@ ghimeş-făget	466	261
 githiga a	-11	367
 glassboro	397	-751
 glen parva	526	-12
-gombe	103	112
+gombe	103	112	4	4
+gombe	2	321	12	12
 gondizalves	415	-85
 gondiā	215	802
 gorgoram	126	107
@@ -329,8 +338,10 @@ lasologo	96	-51
 lavinio	415	126
 liesveld	519	48
 lin-ch’uan	280	1163
-linda	391	-1216
-lindsay	444	-787
+linda	391	-1216	-32	-28
+linda	566	441	12	12
+lindsay	444	-787	-20	-16
+lindsay	362	-1191	-32	-28
 lkhnw	268	809
 logoysk	542	279
 loiani	347	1124
@@ -339,7 +350,8 @@ loon-plage	510	22
 louvain-la-neuve	507	46
 lo̍k-iông-chhī	347	1124
 lubawa	535	197
-lumberton	346	-790
+lumberton	346	-790	-20	-16
+lumberton	303	-942	-24	-20
 lunnon	515	-1
 luotian	305	1086
 ma'anshan	317	1185
@@ -348,7 +360,8 @@ magaramkent	416	483
 makakilo-makaiwa hills-kunia	214	-1581
 malangas	76	1230
 mankachar	255	899
-mansa	-112	289
+mansa	-112	289	8	8
+mansa	300	754	22	22
 marcianise	410	143
 mariel	230	-828
 martins	-61	-379
@@ -523,16 +536,25 @@ salou	411	11
 salvadoras	-130	-385
 salvaleón de higüey	186	-687
 samaniego	13	-776
-samar	486	353
+samar	486	353	8	12
+samar	532	501	16	16
 san antonio huista	157	-918
-san cristóbal	78	-722
-san gabriel	341	-1181
+san cristóbal	78	-722	-16	-16
+san cristóbal	-303	-612	-12	-12
+san cristóbal	196	-990	-24	-24
+san gabriel	341	-1181	-32	-28
+san gabriel	6	-778	-20	-20
+san gabriel	136	1231	32	32
 san gabriel chilac	183	-973
 san jerónimo cuatro vientos	193	-988
 san lorenzo tlalmimilolpan	197	-989
 san matías cuijingo	191	-989
 san miguel de bolívar	-17	-790
-san pablo	141	1213
+san pablo	141	1213	32	32
+san pablo	101	-753	-20	-20
+san pablo	380	-1223	-32	-28
+san pablo	100	-841	-24	-24
+san pablo	-404	-730	-12	-16
 san pedro buenavista	161	-931
 san rafael del norte	132	-861
 sanguéya	107	-144
@@ -579,7 +601,8 @@ sjan	343	1089
 skoropuskovskiy	564	382
 sloboda	494	322
 sochi	436	397
-somerset	405	-745
+somerset	405	-745	-20	-16
+somerset	509	-1141	-28	-24
 sotsmistechko	480	378
 south boston	423	-710
 southington	416	-729
@@ -623,15 +646,18 @@ torrox	368	-40
 tosmur	365	321
 townsend	518	-3
 trajpar	228	709
-troitsk	541	616
+troitsk	541	616	20	20
+troitsk	555	373	12	12
 troyes	483	41
 trịnh châu	348	1136
-tselinnoye	531	857
+tselinnoye	531	857	28	28
+tselinnoye	545	637	20	20
 tsindiitłʼííshí	-257	282
 tsugawa	377	1395
 tsun-i-hsien	277	1069
 tujunga	343	-1183
-turin	451	77
+turin	451	77	4	8
+turin	140	-898	-24	-24
 turuvekere	132	767
 tótkomlós	464	207
 t’īs isat	115	376
@@ -660,16 +686,24 @@ warman	523	-1066
 warszawa	522	210
 wernberg-koblitz	495	122
 western springs	418	-879
-westmount	455	-736
+westmount	455	-736	-20	-16
+westmount	446	-636	-16	-12
+westmount	536	-1135	-28	-24
 whalley	492	-1229
 whitinsville	421	-717
 wielen	529	162
 wilhelmsruh	526	134
 willich	513	65
-willoughby	491	-1227
-wilmington	342	-779
+willoughby	491	-1227	-32	-28
+willoughby	416	-814	-20	-16
+willoughby	-338	1512	44	40
+wilmington	342	-779	-20	-16
+wilmington	338	-1183	-32	-28
+wilmington	413	-881	-24	-20
 witham	518	6
-worcester	423	-718
+worcester	423	-718	-20	-16
+worcester	-336	194	8	8
+worcester	522	-22	0	4
 wädenswil	472	87
 wörrstadt	498	81
 xichang	279	1023

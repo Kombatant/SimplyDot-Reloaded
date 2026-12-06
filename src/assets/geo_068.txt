@@ -125,7 +125,9 @@ cám châu	258	1149
 călăraşi	473	283
 daejon	364	1274
 dalaba	107	-122
-danville	378	-1220
+danville	378	-1220	-32	-28
+danville	366	-794	-20	-16
+danville	401	-876	-24	-20
 dattapur	208	781
 daulatabad	199	752
 davydkovo	557	375
@@ -163,7 +165,8 @@ el'ad	321	350
 elattur	114	773
 emod	479	208
 encarnacion	-273	-559
-ennis	528	-90
+ennis	528	-90	0	4
+ennis	323	-966	-24	-20
 ensjo	599	108
 ercolano	408	144
 fairborn	398	-840
@@ -202,7 +205,8 @@ hajdúböszörmény	477	215
 halifax south end	446	-636
 hamanaka-sakuraminami	432	1451
 hampton park	-380	1452
-hangu	392	1178
+hangu	392	1178	32	32
+hangu	335	711	20	20
 hanumana	248	821
 hat saraiya	268	845
 hayrat	409	404
@@ -279,7 +283,8 @@ khpob ateav	111	1052
 kietrz	501	180
 kiiminki	651	258
 kim lien	189	1053
-kirov	586	497
+kirov	586	497	12	12
+kirov	378	689	20	20
 kishanpur	256	810
 kiukiang	297	1160
 kmpynas	-229	-471
@@ -312,14 +317,18 @@ lame	104	92
 lameh	61	12
 landivisiau	485	-41
 landsmeer	524	49
-lansdowne	-340	185
+lansdowne	-340	185	8	8
+lansdowne	399	-753	-20	-16
+lansdowne	298	787	22	22
 lapaseu	-165	-682
 lapua	630	230
-lar	277	543
+lar	277	543	14	14
+lar	262	840	22	22
 lardjem	357	15
 las pinas	145	1210
 lauterach	475	97
-leninskoye	479	1326
+leninskoye	479	1326	40	40
+leninskoye	583	471	12	12
 leon-de-los-al'dama	211	-1017
 les caillols	433	54
 les mureaux	490	19
@@ -330,7 +339,8 @@ lin’e	294	1089
 lirang	307	1076
 liteni	476	262
 liǔzhōu	243	1094
-llorente	114	1255
+llorente	114	1255	32	32
+llorente	100	-842	-24	-24
 longgang	227	1143
 lopik	520	49
 los andes	-328	-706
@@ -343,7 +353,8 @@ lukaya	-1	319
 lyss	471	73
 ma'ale adummim	318	353
 machala	-33	-800
-mahe	117	755
+mahe	117	755	22	22
+mahe	343	1054	32	32
 mahomet	402	-884
 maidan garhi	285	772
 maizhokunggar	298	917
@@ -377,7 +388,8 @@ mongagua	-241	-466
 monte santo de minas	-212	-470
 montecristi	-10	-807
 montpelier	443	-726
-mori	348	1379
+mori	348	1379	36	36
+mori	459	110	4	8
 mpumalanga	-298	306
 mscislau	540	317
 muehlheim am main	501	88
@@ -399,7 +411,8 @@ nikol’skoye	557	375
 nizhnii novgorod	563	440
 nju jork	407	-740
 north arlington	408	-741
-north hills	342	-1185
+north hills	342	-1185	-32	-28
+north hills	408	-737	-20	-16
 nuakchot	181	-160
 nusaybin	371	412
 nòva york	407	-740
@@ -407,7 +420,9 @@ nāgod	246	806
 odobesti	458	271
 odzak	450	183
 ogōri	334	1305
-oktyabr’skiy	556	380
+oktyabr’skiy	556	380	12	12
+oktyabr’skiy	565	572	20	20
+oktyabr’skiy	491	1403	40	40
 olari	602	247
 oliveira do bairro	405	-85
 omuo-ekiti	78	57
@@ -424,7 +439,8 @@ ozurgeti	419	420
 pacajá	-38	-506
 paharpur	321	710
 palm springs north	259	-803
-palmerston	-125	1310
+palmerston	-125	1310	38	38
+palmerston	-352	1491	44	40
 palmácia	-42	-388
 pamel	508	41
 pan-ch’iao	251	1215
@@ -453,9 +469,11 @@ pooraka	-348	1386
 porta-au-prinsa	185	-723
 portishead	515	-28
 poręba	505	193
-princeville	462	-719
+princeville	462	-719	-20	-16
+princeville	458	-613	-16	-12
 pu ai bu la	190	-982
-puerto real	365	-62
+puerto real	365	-62	4	8
+puerto real	181	-672	-16	-16
 pulai	57	1009
 puán	-375	-628
 pélézi	73	-68
@@ -474,7 +492,8 @@ rengte	245	928
 reutov	558	379
 rijmenam	510	46
 riom	459	31
-rishton	404	713
+rishton	404	713	20	20
+rishton	538	-24	0	4
 rivoli	451	75
 romanovo	526	812
 roscrea	530	-78
@@ -503,7 +522,8 @@ sant'agata di militello	381	146
 santa iria da azoia	388	-91
 santo antonio de padua	-215	-422
 santo ovidio	411	-86
-sao martinho	326	-169
+sao martinho	326	-169	0	4
+sao martinho	-277	-540	-12	-12
 sao paulo das missoes	-280	-549
 saperna slobidka	504	305
 sarbogard	469	186
@@ -597,7 +617,10 @@ toyama	367	1372
 tremont	408	-739
 tres coroas	-295	-508
 tripole	329	132
-trujillo	-81	-790
+trujillo	-81	-790	-20	-20
+trujillo	94	-704	-16	-16
+trujillo	159	-860	-24	-24
+trujillo	395	-59	4	8
 tsagan aman	476	467
 tupã	-219	-505
 tweed heads south	-282	1535
@@ -633,16 +656,24 @@ wakabayashi	356	1397
 waldbrunn	505	81
 waldenbuch	486	91
 wanstead	516	0
-wasco	356	-1193
+wasco	356	-1193	-32	-28
+wasco	419	-884	-24	-20
 webb city	371	-945
 weilheim an der teck	486	95
-wellington	-413	1748
+wellington	-413	1748	52	48
+wellington	267	-802	-20	-16
+wellington	-336	190	8	8
+wellington	527	-25	0	4
+wellington	114	768	22	22
+wellington	373	-974	-24	-20
+wellington	407	-1050	-28	-24
 west haven-sylvan	455	-1228
 westhofen	514	75
 whalan	-338	1508
 wielsbeke	509	34
 winnipeg	499	-971
-winslow	350	-1107
+winslow	350	-1107	-28	-28
+winslow	445	-696	-20	-16
 wognum	527	50
 woodfield	341	-809
 wuhu shi	314	1184

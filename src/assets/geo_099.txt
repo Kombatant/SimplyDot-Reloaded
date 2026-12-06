@@ -21,7 +21,8 @@ alborada jaltenco	197	-991
 allentown	406	-755
 almas	-116	-472
 alvand	362	501
-ambleside	493	-1231
+ambleside	493	-1231	-32	-28
+ambleside	534	-1136	-28	-24
 ames	420	-936
 amuquhu	348	1027
 amīnpur	175	783
@@ -34,11 +35,13 @@ aracruz	-198	-403
 araquari	-264	-487
 araucária	-256	-494
 arcola	441	99
-ardmore	342	-971
+ardmore	342	-971	-24	-20
+ardmore	400	-753	-20	-16
 arganda	403	-34
 argayash	555	609
 asan-maina village	135	1447
-asau	464	264
+asau	464	264	8	12
+asau	-135	-1726	52	52
 asgharabad	327	515
 assaie-kouassikro	70	-39
 astolfo dutra	-213	-429
@@ -82,7 +85,8 @@ braco do norte	-283	-492
 brady	311	-993
 braganca paulista	-230	-465
 brookside	397	-757
-bryan	307	-964
+bryan	307	-964	-24	-20
+bryan	415	-846	-20	-16
 brzesko	500	206
 brüggen	512	62
 bu lu sai er	509	43
@@ -140,7 +144,8 @@ ciudad rio bravo	260	-981
 ciudad tecun uman	147	-921
 coatzacoalcos	181	-944
 columbio	67	1249
-columbus	400	-830
+columbus	400	-830	-20	-16
+columbus	335	-884	-24	-20
 comendador	189	-717
 consolacion	104	1240
 copala	166	-990
@@ -170,7 +175,8 @@ draganesti	458	275
 draguignan	435	65
 drohobych	494	235
 ducheng	232	1115
-dunkirk	510	24
+dunkirk	510	24	4	8
+dunkirk	425	-793	-20	-16
 dunmore town	255	-766
 duverge	184	-715
 dvory nad žitavou	480	183
@@ -191,7 +197,8 @@ esquipulas	146	-894
 estahban	291	540
 etmantan	536	-1135
 fancheng	320	1121
-fate	445	1265
+fate	445	1265	32	32
+fate	329	-964	-24	-20
 ferunabad	355	516
 figueira	-238	-504
 florida paulista	-216	-512
@@ -213,7 +220,8 @@ genzano di lucania	408	160
 gfangen	474	161
 ghazy‌pwr	240	904
 gierloz	541	215
-gjai gjong	159	1080
+gjai gjong	159	1080	28	28
+gjai gjong	401	1133	32	32
 gjai khau	359	1286
 gogri jamalpur	254	867
 gooty	151	776
@@ -339,12 +347,16 @@ lebon regis	-269	-507
 leforest	504	31
 lenauheim	459	208
 lendinara	451	116
-leon	124	-869
+leon	124	-869	-24	-24
+leon	426	-56	4	8
+leon	108	1224	32	32
 limón	100	-830
 lisse	523	46
 lièu-siàng	365	1160
 lobozoa	62	-70
-lodi	381	-1213
+lodi	381	-1213	-32	-28
+lodi	453	95	4	8
+lodi	409	-741	-20	-16
 longido	-27	367
 longshi	302	1065
 los barreros	376	-10
@@ -386,7 +398,8 @@ massafra	406	171
 matui	-48	382
 maulbronn	490	88
 mayland heights	511	-1140
-mcfarland	357	-1192
+mcfarland	357	-1192	-32	-28
+mcfarland	430	-893	-24	-20
 mederdra	169	-157
 meksikali	326	-1155
 melbournum	-378	1450
@@ -397,7 +410,8 @@ miastko	540	170
 micolene	-167	392
 middlebury (village)	440	-732
 mikkeli	617	273
-minas	-344	-552
+minas	-344	-552	-12	-12
+minas	215	-776	-20	-16
 minga	481	116
 mlbwrn	-378	1450
 molodyozhnoye	450	341
@@ -675,12 +689,15 @@ wallerfangen	493	67
 wanmu	286	1085
 wanning	188	1104
 watertown square	424	-712
-weymouth	422	-709
-williamstown	397	-750
+weymouth	422	-709	-20	-16
+weymouth	506	-25	0	4
+williamstown	397	-750	-20	-16
+williamstown	-379	1449	44	40
 wishart	-276	1531
 woelfnitz	467	143
 wommelgem	512	45
-woodland park	409	-742
+woodland park	409	-742	-20	-16
+woodland park	390	-1051	-28	-24
 wrzeszcz dolny	544	186
 wuzhou	235	1113
 xichuan	350	1061

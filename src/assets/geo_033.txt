@@ -53,7 +53,8 @@ balcani	466	266
 bankokas	138	1005
 banur	306	767
 bao ding shi	389	1155
-bara	104	107
+bara	104	107	4	4
+bara	248	848	22	22
 bashettihalli	133	776
 bat yam	320	348
 bathurst manor	438	-795
@@ -76,7 +77,8 @@ bijāwar	246	795
 bileća	429	184
 bin-houye	68	-83
 bi’r al ‘abd	310	330
-blackburn	538	-25
+blackburn	538	-25	0	4
+blackburn	-378	1452	44	40
 blerick	514	61
 blăgeşti	467	266
 bostanbuekue	412	327
@@ -89,7 +91,8 @@ brazilia	-158	-479
 brazylya	-158	-479
 bresiliya	-158	-479
 bridge of allan	562	-39
-bridgeview	418	-878
+bridgeview	418	-878	-24	-20
+bridgeview	492	-1229	-32	-28
 brookhaven-amesbury	437	-795
 broshniv-osada	490	242
 bucuresti	444	261
@@ -152,7 +155,9 @@ dannstadt-schauernheim	494	83
 darjiling	270	883
 dedemsvaart	526	65
 dedovsk	559	371
-delta	491	-1231
+delta	491	-1231	-32	-28
+delta	-200	-478	-12	-12
+delta	387	-1081	-28	-24
 denver	397	-1050
 derry village	429	-713
 dillingen	494	67
@@ -174,7 +179,8 @@ elumalai	99	777
 esenler	410	289
 etzatlán	208	-1041
 eunapolis	-164	-396
-fairfield heights	398	-864
+fairfield heights	398	-864	-20	-16
+fairfield heights	-339	1509	44	40
 fartura do piaui	-95	-428
 fayzabad	371	706
 fengyan	293	1072
@@ -194,7 +200,8 @@ goioerê	-242	-530
 golborne	535	-26
 gold tai	226	1139
 gonikoppal	122	759
-gornyy	551	839
+gornyy	551	839	28	28
+gornyy	518	485	16	16
 gouanjou	352	1269
 great malvern	521	-23
 grigny	487	24
@@ -213,7 +220,8 @@ haaga	602	249
 haitang	302	1072
 hajdarábád	174	785
 hardheim	496	95
-heath	400	-824
+heath	400	-824	-20	-16
+heath	328	-965	-24	-20
 hilden	512	69
 hisua	248	854
 hitchcock	293	-950
@@ -290,7 +298,9 @@ khalabat	341	729
 khemis el khechna	366	33
 khenichet-sur ouerrha	344	-57
 kihei	208	-1564
-kimberley	-287	248
+kimberley	-287	248	8	8
+kimberley	530	-13	0	4
+kimberley	497	-1160	-28	-24
 kin cha sa	-43	153
 kinablangan	77	1265
 kinchasa	-43	153
@@ -345,7 +355,8 @@ livoberezhnyi masyv	505	306
 liễu châu	243	1094
 ljaochehn	365	1160
 lohra	507	86
-lourdes	431	0
+lourdes	431	0	4	8
+lourdes	150	1207	32	32
 luojang	347	1124
 lwngyan	251	1170
 léogâne	185	-726
@@ -353,7 +364,8 @@ macquarie park	-338	1511
 madarounfa	133	72
 mae sai	204	999
 magdeburg	521	116
-mahdia	355	111
+mahdia	355	111	4	4
+mahdia	53	-591	-16	-16
 mahemdāvād	228	728
 mahlsdorf	525	136
 mahwa	270	769
@@ -400,7 +412,8 @@ mu bu ji ma yi	-61	236
 mucambo	-39	-407
 muggio	456	92
 muko	350	1357
-murray	407	-1119
+murray	407	-1119	-28	-24
+murray	366	-883	-24	-20
 murygino	587	495
 myslakowice	508	158
 mölln	536	107
@@ -449,9 +462,13 @@ ostrožac	449	159
 ouricuri	-79	-401
 ouréyo	60	-66
 owings mills	394	-768
-pali	258	733
+pali	258	733	22	22
+pali	489	23	4	8
 pallanza-intra-suna	459	86
-palmira	35	-763
+palmira	35	-763	-20	-20
+palmira	78	-722	-16	-16
+palmira	222	-804	-20	-16
+palmira	189	-971	-24	-24
 palmview south	262	-984
 pangoa	-121	-730
 papayal	-41	-807
@@ -473,7 +490,8 @@ pindwara	248	731
 piton saint-leu	-212	553
 pokotta	46	-741
 pole tou mexikou	194	-991
-pontiac	426	-833
+pontiac	426	-833	-20	-16
+pontiac	409	-886	-24	-20
 port elizampeth	-340	256
 port royal	324	-807
 poço das trincheiras	-93	-373
@@ -506,9 +524,11 @@ ruzomberok	491	193
 rwamwanja refugee camp	3	307
 sacriston	548	-16
 saga	332	1303
-saginaw	434	-840
+saginaw	434	-840	-20	-16
+saginaw	329	-974	-24	-20
 saint george's	121	-618
-saint kilda	-379	1450
+saint kilda	-379	1450	44	40
+saint kilda	-459	1705	52	48
 saint-gilles	508	43
 saint-girons	430	11
 saint-gregoire	482	-17
@@ -516,7 +536,8 @@ saint-just-en-chaussee	495	24
 saint-mihiel	489	56
 sainte-adresse	495	1
 sam shing	224	1140
-samba	-89	132
+samba	-89	132	4	4
+samba	326	751	22	22
 sambir	495	232
 samraong	142	1035
 san damian texoloc	193	-983
@@ -567,9 +588,11 @@ sjamun	245	1181
 slawi	-70	1091
 slinger	433	-883
 sokółka	534	235
-sol	404	-37
+sol	404	-37	4	8
+sol	376	1270	36	36
 solsumba	202	728
-songo	-74	148
+songo	-74	148	4	4
+songo	-156	328	8	8
 sonthofen	475	103
 soufriere	139	-611
 soultz-haut-rhin	479	72
@@ -579,7 +602,8 @@ spangen	519	44
 spanish springs	396	-1197
 spanish town	180	-770
 sprimont	505	57
-springwood	-276	1531
+springwood	-276	1531	40	40
+springwood	-337	1506	44	40
 spáta	380	239
 staryy cherek	435	439
 sumberpucung	-82	1125
@@ -605,7 +629,8 @@ tchaj-cung	241	1207
 tehbryz	381	463
 tell city	380	-868
 temasek	13	1039
-templeton	355	-1207
+templeton	355	-1207	-32	-28
+templeton	426	-721	-20	-16
 tenja	455	187
 teotônio vilela	-99	-364
 terrell hills	295	-985
@@ -668,7 +693,12 @@ west kirby	534	-32
 west odessa	318	-1025
 westgate on sea	514	13
 wiecbork	534	175
-windsor	423	-830
+windsor	423	-830	-20	-16
+windsor	405	-1049	-28	-24
+windsor	515	-6	0	4
+windsor	385	-1228	-32	-28
+windsor	-379	1450	44	40
+windsor	-274	1530	40	40
 woburn sands	520	-6
 woods cross	409	-1119
 worcester park	514	-2
@@ -684,7 +714,8 @@ yeşilhisar	384	351
 yirga ch’efē	62	382
 yixing shi	314	1198
 yzeure	466	34
-zamora	415	-57
+zamora	415	-57	4	8
+zamora	-41	-790	-20	-20
 zhaodong	461	1260
 zhashkiv	492	301
 zheng zhou	348	1136

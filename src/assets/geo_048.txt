@@ -30,7 +30,8 @@ anning	249	1025
 aoi	358	1398
 ap mot	98	1055
 aq qala	370	545
-ar riqqah	291	481
+ar riqqah	291	481	12	12
+ar riqqah	253	553	16	16
 araporã	-184	-492
 arba minch	60	376
 areaks tnaot	124	1056
@@ -41,7 +42,9 @@ arris	353	63
 asgabad	380	584
 aszchabad	380	584
 atca	379	282
-athens	380	237
+athens	380	237	8	12
+athens	340	-834	-20	-16
+athens	348	-870	-24	-20
 atkaracalar	408	331
 atulayan	177	1217
 australind	-333	1157
@@ -122,11 +125,13 @@ celaebinsk	552	614
 ceng-gong	248	1186
 chail	254	816
 chakai	245	864
-cham	492	127
+cham	492	127	4	8
+cham	335	363	12	12
 champagnole	467	59
 chanika	-54	380
 chany	553	768
-charleston	328	-799
+charleston	328	-799	-20	-16
+charleston	395	-882	-24	-20
 chatan	263	1278
 chen yang shi	418	1234
 chettipālaiyam	112	773
@@ -190,7 +195,8 @@ dwbyy	251	553
 dzining	354	1166
 e-mng-chhi	245	1181
 eagle pass	287	-1005
-eaton	397	-846
+eaton	397	-846	-20	-16
+eaton	-333	1157	32	32
 ekaterimburgo	569	606
 el asintal	146	-917
 el bon pastor	414	22
@@ -218,9 +224,11 @@ fray luis beltran	-330	-687
 fredericton	459	-667
 friedrichshafen	477	95
 frome	512	-23
-fruitland	383	-756
+fruitland	383	-756	-20	-16
+fruitland	440	-1169	-28	-24
 funtua	115	73
-fátima	-106	-382
+fátima	-106	-382	-12	-12
+fátima	396	-87	0	4
 gaboua	71	-65
 gakem	68	90
 galvarino	-384	-728
@@ -242,7 +250,8 @@ goczałkowice zdrój	499	190
 goddard	390	-769
 golkhera	224	757
 gorle	457	97
-graça	387	-91
+graça	387	-91	0	4
+graça	-40	-408	-12	-12
 gregbeu	68	-67
 grigiškės	547	251
 gropiusstadt	524	135
@@ -293,7 +302,8 @@ iwanai	430	1405
 jamnagar	225	701
 jamsing	239	903
 jaramānā	335	363
-jericó	58	-758
+jericó	58	-758	-20	-20
+jericó	-66	-378	-12	-12
 ji duo	-2	-785
 jiangling	304	1122
 jin bian	116	1049
@@ -366,7 +376,11 @@ köşk	379	281
 kāpas herd	285	771
 kērkandi	114	767
 kʼolkʼatʼa	226	884
-la unión	45	-761
+la unión	45	-761	-20	-20
+la unión	133	-878	-24	-24
+la unión	-403	-731	-12	-16
+la unión	-349	-585	-12	-12
+la unión	376	-9	4	8
 ladismith	-335	213
 lahoro	316	744
 lakhna	266	791
@@ -375,7 +389,8 @@ langru	369	796
 las tablas	78	-803
 lauingen	486	104
 lauri	251	800
-le plateau	147	-174
+le plateau	147	-174	0	0
+le plateau	454	-758	-20	-16
 lek xs	65	34
 leningrado	599	303
 leutkirch	478	100
@@ -389,7 +404,8 @@ liuxin	344	1171
 liuyang	282	1136
 ljudzou	243	1094
 llanelli	517	-42
-llanera	434	-59
+llanera	434	-59	4	8
+llanera	157	1210	32	32
 lokichar	24	357
 lovina	-81	1150
 ludkhijana	309	759
@@ -409,7 +425,8 @@ mamontovka	560	378
 manakunnam	99	764
 mandaluyong	146	1210
 mandapeta	169	819
-mandeville	180	-775
+mandeville	180	-775	-20	-20
+mandeville	304	-901	-24	-20
 manesar	284	769
 manesti	449	258
 manhatano	408	-740
@@ -434,7 +451,8 @@ mengman	223	1009
 menziken	472	82
 merrylands	-338	1510
 mianzhu, deyang, sichuan	313	1042
-milliken	438	-793
+milliken	438	-793	-20	-16
+milliken	403	-1049	-28	-24
 min hsien	261	1193
 mindarie	-317	1157
 minneapolis	450	-933
@@ -447,7 +465,8 @@ moscha	558	376
 moskowa	558	376
 mossoró	-52	-373
 mount cashel	476	-527
-mpanda	-63	311
+mpanda	-63	311	12	12
+mpanda	-32	294	8	8
 mtubatuba	-284	322
 mukasi pidariyur	112	776
 munhall	404	-799
@@ -532,7 +551,8 @@ portage la prairie	500	-983
 porto de mós	371	-87
 porto franco	-63	-474
 portu-alegri	-300	-512
-prairie view	505	-1047
+prairie view	505	-1047	-24	-24
+prairie view	301	-960	-24	-20
 presnenskiy	558	376
 prevalje	465	149
 puerto carreno	62	-675
@@ -555,7 +575,8 @@ ra’s bayrūt	339	355
 red bay estate	193	-813
 remagen	506	72
 rerma	240	841
-rhodes	364	282
+rhodes	364	282	8	12
+rhodes	-338	1511	44	40
 rimouski	484	-685
 rio de mouro	388	-93
 romano banco	454	91
@@ -618,7 +639,8 @@ slawharad	534	310
 smørumnedre	557	123
 solec kujawski	531	182
 somcuta mare	475	235
-soro	213	867
+soro	213	867	22	22
+soro	554	116	4	8
 sourampagia	-72	1128
 south arm	491	-1231
 south cleveland	351	-849

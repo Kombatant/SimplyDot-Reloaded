@@ -17,7 +17,8 @@ almendralejo	387	-64
 alohungari	133	-142
 alrbat	340	-68
 alsharqt	253	554
-alvarado	188	-958
+alvarado	188	-958	-24	-24
+alvarado	46	-750	-20	-20
 alzan	355	1293
 alzhir	367	31
 amatlán de los reyes	188	-969
@@ -36,7 +37,8 @@ ardakān	323	540
 armazém	-283	-490
 arnavutköy	412	287
 arno	71	1716
-arrah	256	847
+arrah	256	847	22	22
+arrah	67	-40	0	0
 auchel	505	25
 aungban	207	966
 az zahiriyah	314	350
@@ -86,7 +88,8 @@ bohinou	72	-68
 boldesti-scaeni	450	260
 bolgatanga	108	-9
 bom jesus da serra	-144	-405
-bondo	-1	343
+bondo	-1	343	12	12
+bondo	38	237	8	8
 bonnevoie-sud	496	61
 bordon	511	-9
 borgo a buggiano	439	107
@@ -103,11 +106,16 @@ bīr el maksūr	328	352
 bѣlu gradu	448	205
 calai	-179	198
 calcutá	226	884
-caldas	61	-756
+caldas	61	-756	-20	-20
+caldas	-219	-464	-12	-12
 camayen	95	-137
 cambados	425	-88
-cambridge	522	1
-canals	390	-6
+cambridge	522	1	0	4
+cambridge	434	-803	-20	-16
+cambridge	-379	1754	52	48
+cambridge	456	-932	-24	-20
+canals	390	-6	4	8
+canals	-336	-629	-12	-12
 canet-en-roussillon	427	30
 cangandala	-98	164
 capitão poço	-17	-471
@@ -120,7 +128,8 @@ catoosa	362	-957
 cekaga	419	-877
 celabinsk	552	614
 celldömölk	473	172
-central city	334	-1121
+central city	334	-1121	-28	-28
+central city	373	-871	-24	-20
 chanaje	189	730
 chansha	282	1130
 chatuchak	138	1006
@@ -190,7 +199,9 @@ durant	340	-964
 durga nagar part-v	249	929
 dursunlu	362	362
 dömsöd	471	190
-east end	476	-527
+east end	476	-527	-14	-10
+east end	346	-923	-24	-20
+east end	193	-811	-20	-20
 edeleny	483	207
 egirdir	379	309
 el estor	155	-893
@@ -280,7 +291,8 @@ jagraon	308	755
 jalalpore	209	729
 jalna	198	759
 jaltenco	198	-991
-jefferson	300	-902
+jefferson	300	-902	-24	-20
+jefferson	341	-836	-20	-16
 jeffersontown	382	-856
 ji nan	367	1170
 jiayi	369	816
@@ -339,7 +351,8 @@ kregbe	70	-40
 kulattuppālaiyam	108	776
 kumarghat	242	920
 kuruppanāyakkanpālaiyam	115	777
-kuybyshev	554	783
+kuybyshev	554	783	28	28
+kuybyshev	532	501	16	16
 kvala lumpuras	31	1017
 kwali	89	70
 kyamahungu	-5	301
@@ -369,12 +382,14 @@ lebohang	-264	289
 lentvaris	546	251
 lille	506	31
 lillebonne	495	5
-lindenhurst	407	-734
+lindenhurst	407	-734	-20	-16
+lindenhurst	424	-880	-24	-20
 linghai	412	1214
 lingxia	227	1138
 lochem	522	64
 logan city	-276	1531
-loja	-40	-792
+loja	-40	-792	-20	-20
+loja	372	-42	4	8
 londro	515	-1
 long diền	105	1072
 lordegān	315	508
@@ -402,7 +417,8 @@ margarita belen	-273	-590
 margherita di savoia	414	162
 marseille 11	433	54
 marvila	387	-91
-marysville	481	-1222
+marysville	481	-1222	-32	-28
+marysville	402	-834	-20	-16
 matías romero avendaño	169	-950
 mbandjok	44	119
 mdynh	245	396
@@ -496,11 +512,13 @@ panórama	406	230
 paris 07 palais-bourbon	489	23
 pebble creek	281	-823
 peking	399	1164
-pervomayskoye	439	467
+pervomayskoye	439	467	12	12
+pervomayskoye	526	853	28	28
 pestj	475	191
 phan thiết	109	1081
 pia	427	29
-pickering	439	-791
+pickering	439	-791	-20	-16
+pickering	542	-8	0	4
 pijiño del carmen	93	-745
 pimienta vieja	152	-880
 pindi gheb	332	723
@@ -510,7 +528,8 @@ piratininga	-224	-491
 pita	111	-124
 pivijay	105	-746
 podlehnik	463	159
-pomona	341	-1178
+pomona	341	-1178	-32	-28
+pomona	395	-746	-20	-16
 ponto belo	-181	-405
 porato alegare	-300	-512
 porsgrunn	591	97
@@ -567,7 +586,8 @@ sant feliu de llobregat	414	20
 santa inês	-37	-454
 santa maria nativitas	192	-996
 santa vitória do palmar	-335	-534
-santo andré	-237	-465
+santo andré	-237	-465	-12	-12
+santo andré	391	-82	0	4
 santo antônio dos lopes	-49	-444
 sao nicolau	-282	-553
 sapatgram	263	901
@@ -580,7 +600,9 @@ schonaich	487	91
 schotten	505	91
 schömberg	488	86
 sebes	460	236
-selma	366	-1196
+selma	366	-1196	-32	-28
+selma	324	-870	-24	-20
+selma	355	-783	-20	-16
 sereď	483	177
 setúbal	385	-89
 sewell	398	-751
@@ -655,7 +677,8 @@ toboso	107	1235
 toewriz	381	463
 tojšići	445	188
 town 'n' country	280	-826
-trenton	402	-747
+trenton	402	-747	-20	-16
+trenton	401	-936	-24	-20
 trier	498	66
 tripolis	329	132
 tsen'nkntou	307	1041
@@ -706,7 +729,8 @@ west rancho dominguez	339	-1183
 west scarborough	436	-704
 westhagen	524	107
 willow springs	417	-879
-wilson	357	-779
+wilson	357	-779	-20	-16
+wilson	-320	1159	32	32
 windy city	419	-877
 wolbrom	504	198
 wujiaqu	442	875

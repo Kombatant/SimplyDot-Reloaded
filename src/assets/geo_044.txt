@@ -17,7 +17,8 @@ al ḩamrā’	324	362
 al ḩudaydah	148	430
 albano laziale	417	127
 aldeia de paio pires	386	-91
-alicante	383	-5
+alicante	383	-5	4	8
+alicante	109	1230	32	32
 almirante	93	-824
 amalia	-272	250
 amanganj	244	800
@@ -76,7 +77,8 @@ bijuri	233	821
 bishopstoke	510	-13
 bissegem	508	32
 blacklick estates	399	-829
-blaine	452	-932
+blaine	452	-932	-24	-20
+blaine	490	-1227	-32	-28
 bohnsdorf	524	136
 borca	472	258
 boscoreale	408	145
@@ -86,7 +88,8 @@ bradley gardens	406	-747
 braço do norte	-283	-492
 brejolandia	-125	-440
 brescia	455	102
-bridgetown	131	-596
+bridgetown	131	-596	-16	-16
+bridgetown	392	-846	-20	-16
 bridgeville	404	-801
 broudoukou-kpenda	55	-55
 budapeşt	475	190
@@ -130,7 +133,9 @@ chettipalaiyam	112	773
 cheyyar	127	795
 chiang-ling-hsien	304	1122
 chikkabidarakallu	131	775
-chinatown	378	-1224
+chinatown	378	-1224	-32	-28
+chinatown	407	-740	-20	-16
+chinatown	455	92	4	8
 chinu	91	-754
 chittagon	223	918
 chơn thành	114	1066
@@ -138,12 +143,16 @@ ciego de avila	218	-788
 cisterna di latina	416	128
 city of brussels	509	43
 ciudad de jilin	438	1266
-clarkston	338	-842
+clarkston	338	-842	-20	-16
+clarkston	558	-43	0	4
+clarkston	464	-1170	-32	-28
 cochabamba	-174	-662
 comandante nicanor otamendi	-381	-578
 comercinho	-163	-418
 condor	-282	-535
-copacabana	-230	-432
+copacabana	-230	-432	-12	-12
+copacabana	63	-755	-20	-20
+copacabana	-162	-691	-16	-16
 corod	459	276
 corte	423	91
 corund	465	252
@@ -328,7 +337,8 @@ khalmion	402	716
 khoroshëvo-mnevniki	558	375
 kim-hoa-chhi	291	1196
 kinasasa	-43	153
-kinross	-264	291
+kinross	-264	291	8	8
+kinross	-317	1157	32	32
 kinşasa	-43	153
 kirchbichl	475	121
 kirgiz-miyaki	536	548
@@ -374,12 +384,14 @@ los ruisenores	207	-1037
 lower west side	419	-877
 lurnea	-339	1509
 lwsaka	-154	283
-lyndhurst	408	-741
+lyndhurst	408	-741	-20	-16
+lyndhurst	493	-1229	-32	-28
 lyon 03	458	49
 lyujeousi	243	1094
 m'bahiakro	75	-43
 macaúbas	-130	-427
-macgregor	-352	1490
+macgregor	-352	1490	44	40
+macgregor	-276	1531	40	40
 machali	-342	-706
 magistral'nyy	562	1074
 mai dịch	210	1058
@@ -419,12 +431,15 @@ mogadìsciu	20	453
 mombris	501	92
 montanhas	-65	-353
 montcalm	498	-972
-montclair	408	-742
+montclair	408	-742	-20	-16
+montclair	341	-1177	-32	-28
 monte kristal	256	-1002
 montigny-lès-metz	491	62
 montrealo	455	-736
 monéteau	478	36
-mora	110	141
+mora	110	141	4	4
+mora	212	727	22	22
+mora	610	145	4	8
 morār	262	782
 multan	302	715
 muramatsu	377	1392
@@ -441,7 +456,8 @@ nanshan residential	225	1139
 natchez	316	-914
 neufchâteau	484	57
 new port richey	282	-827
-newington	417	-727
+newington	417	-727	-20	-16
+newington	-338	1511	44	40
 nihammatsu	354	1394
 nihtaur	293	784
 nikolo-berëzovka	561	542
@@ -458,7 +474,8 @@ nový jičín	496	180
 nīlēshwar	123	751
 oefa	547	560
 oemerli	374	410
-okha	225	691
+okha	225	691	22	22
+okha	536	1430	44	44
 olmué	-330	-712
 olonne-sur-mer	465	-18
 orang	414	1297
@@ -485,7 +502,8 @@ parizo	489	23
 parnera	206	729
 pasighat	281	953
 pauri	302	788
-petersburg	372	-774
+petersburg	372	-774	-20	-16
+petersburg	599	303	12	12
 petropavlovskaya	451	405
 petrovskaya	556	378
 philipsburg	180	-630
@@ -495,7 +513,9 @@ piet retief	-270	308
 pieve di cento	447	113
 pilawa gorna	507	167
 pinotepa de don luis	164	-980
-pleasant hill	379	-1221
+pleasant hill	379	-1221	-32	-28
+pleasant hill	416	-935	-24	-20
+pleasant hill	521	-1067	-24	-24
 ploemeur	477	-34
 poio	424	-87
 polička	497	163
@@ -507,7 +527,9 @@ poté	-178	-418
 poxoréu	-158	-544
 poynton	534	-21
 predeal	455	256
-preston	538	-27
+preston	538	-27	0	4
+preston	-378	1450	44	40
+preston	421	-1119	-28	-24
 prince rupert	543	-1303
 puchi	335	1048
 pucol	396	-3
@@ -542,7 +564,8 @@ rastrick	537	-18
 reggane	267	2
 reliance complex	223	699
 rincón de la victoria	367	-43
-riverview	279	-823
+riverview	279	-823	-20	-16
+riverview	461	-648	-16	-12
 roques	435	14
 rosanzerusu	341	-1182
 rossano	396	166
@@ -555,12 +578,19 @@ sagné	152	-128
 saint augustine beach	299	-813
 saint johnsbury	444	-720
 saint-anselme	461	-647
-saint-jérôme	458	-740
+saint-jérôme	458	-740	-20	-16
+saint-jérôme	433	54	4	8
 salamba	281	770
 san juan de aznalfarache	374	-60
-san marcos	331	-1172
+san marcos	331	-1172	-32	-28
+san marcos	87	-751	-20	-20
+san marcos	299	-979	-24	-20
+san marcos	137	-892	-24	-24
 san matias cuijingo	191	-989
-san nicolas	182	1206
+san nicolas	182	1206	32	32
+san nicolas	124	-699	-16	-16
+san nicolas	280	-158	0	4
+san nicolas	205	-999	-24	-24
 san pietro in casale	447	114
 san valentino torio	408	146
 sanghae	312	1215
@@ -609,7 +639,8 @@ sivakasi	94	778
 sivaslı	385	297
 skofja loka	462	143
 smithtown	409	-732
-smithville	394	-946
+smithville	394	-946	-24	-20
+smithville	395	-745	-20	-16
 sntw dwmyngw	185	-699
 soedermalm	593	181
 sofiya	427	233
@@ -619,8 +650,12 @@ sosúa	198	-705
 soumagne	506	57
 south mackay	-212	1492
 sretensk	522	1177
-stella	409	143
-stratford	412	-731
+stella	409	143	4	8
+stella	-266	249	8	8
+stratford	412	-731	-20	-16
+stratford	515	0	0	4
+stratford	462	-631	-16	-12
+stratford	-393	1743	52	48
 sun-fa-su	165	1076
 susono	352	1389
 são joaquim de bicas	-200	-443
@@ -632,7 +667,8 @@ ta na na li fu	-189	475
 tabas	336	569
 taiohae	-89	-1401
 taito	357	1398
-tamayo	184	-712
+tamayo	184	-712	-16	-16
+tamayo	159	1203	32	32
 tambov	527	414
 tambovka	501	1281
 tamu	242	943
@@ -688,12 +724,14 @@ viana do castelo	417	-88
 vilangudi	99	781
 villa cortese	456	89
 vinča	448	206
-viterbo	424	121
+viterbo	424	121	4	8
+viterbo	51	-759	-20	-20
 vityazevo	450	373
 vun-chu-su	280	1207
 vuong loc	185	1057
 waikīkī	213	-1578
-watertown	424	-712
+watertown	424	-712	-20	-16
+watertown	432	-887	-24	-20
 waterville	446	-696
 weinfelden	476	91
 werdohl	513	78
@@ -701,7 +739,8 @@ west little river	259	-802
 west pensacola	304	-873
 westmeadows	-377	1449
 winejok	90	276
-winnetka	342	-1186
+winnetka	342	-1186	-32	-28
+winnetka	421	-877	-24	-20
 wlgwgrad	487	445
 wujiahe	347	1052
 xining	366	1018

@@ -114,7 +114,8 @@ canegrate	456	89
 cangdzi	362	1131
 cao-cching	230	1125
 carignano	449	77
-carmen	159	1206
+carmen	159	1206	32	32
+carmen	259	-1004	-24	-24
 carmen de viboral	61	-753
 cascina	437	106
 cassano delle murge	409	168
@@ -145,7 +146,8 @@ cirragean	223	918
 ciudad de córdoba	-314	-642
 ciudad juárez	317	-1065
 ciutat meridiana	415	22
-clermont	285	-818
+clermont	285	-818	-20	-16
+clermont	494	24	4	8
 comiso	369	146
 congcingas	296	1066
 conil de la frontera	363	-61
@@ -153,7 +155,8 @@ consolacao	-236	-467
 cova da moura	391	-93
 csepel-erdősor	474	191
 csepel-szabotelep	474	191
-cárdenas	230	-812
+cárdenas	230	-812	-20	-16
+cárdenas	180	-934	-24	-24
 căianu mic	472	242
 da ban	347	1355
 dabeiba	70	-763
@@ -235,11 +238,13 @@ gveiyangz	266	1067
 gyál	474	192
 hagere hiywet	90	378
 halmstad	567	129
-hammond	416	-875
+hammond	416	-875	-24	-20
+hammond	492	-1227	-32	-28
 handwāra	344	743
 hangajho'u	303	1202
 harareo	-178	311
-harlingen	262	-977
+harlingen	262	-977	-24	-20
+harlingen	532	54	4	8
 hasyurt	363	302
 haxby	540	-11
 helena valley southeast	466	-1119
@@ -309,7 +314,8 @@ katirail t.e.	249	926
 kavarna	434	283
 kawasan penempatan ulu sungai benut	18	1033
 kemsing	513	2
-kent	474	-1222
+kent	474	-1222	-32	-28
+kent	412	-814	-20	-16
 keokuk	404	-914
 khadan khak	308	677
 khalifan	366	444
@@ -323,7 +329,8 @@ kirklareli	417	272
 klaksvik	622	-66
 knutsford	533	-24
 ko'imbatora	110	770
-kochi	99	763
+kochi	99	763	22	22
+kochi	336	1335	36	36
 kokernag	336	753
 kokhav ya'ir	322	350
 komb-e moradabad	253	607
@@ -352,7 +359,10 @@ la latina	404	-37
 la riche	474	7
 la roca del vallès	416	23
 lakeburn	461	-647
-lakewood	397	-1051
+lakewood	397	-1051	-28	-24
+lakewood	339	-1181	-32	-28
+lakewood	401	-742	-20	-16
+lakewood	521	-1066	-24	-24
 lakota	58	-57
 lanham-seabrook	390	-769
 las jarretaderas	207	-1053
@@ -360,7 +370,8 @@ laurens	345	-820
 lecce	404	182
 lehrte	524	100
 lemon grove	327	-1170
-lewistown	406	-776
+lewistown	406	-776	-20	-16
+lewistown	471	-1094	-28	-24
 li long gui	-140	338
 liepaja	565	210
 lilyfield	-339	1512
@@ -393,7 +404,8 @@ makasaleu	-51	1194
 malingshan	342	1184
 mamburao	132	1206
 mangla	319	724
-mantua	452	108
+mantua	452	108	4	8
+mantua	223	-843	-20	-16
 maragogipe	-128	-389
 markaz-e hukumat-e darweshan	311	642
 markkleeberg	513	124
@@ -461,7 +473,8 @@ nijni novgorod	563	440
 nkpor	62	68
 north andover	427	-711
 north canton	409	-814
-north side	194	-812
+north side	194	-812	-20	-20
+north side	182	-630	-16	-16
 nossa senhora aparecida	-104	-375
 novyi lviv	498	240
 nwwwsbrsk	550	829
@@ -517,18 +530,24 @@ ponthierry	485	25
 poplar	515	0
 porrentruy	474	71
 port haney	492	-1226
-portland	455	-1227
+portland	455	-1227	-32	-28
+portland	437	-703	-20	-16
+portland	279	-973	-24	-20
+portland	506	-24	0	4
+portland	-383	1416	44	40
 post	332	-1014
 pradópolis	-214	-481
 pravdinskiy	561	379
 pryor	363	-953
 przemysl	498	228
-puri	198	858
+puri	198	858	22	22
+puri	-77	157	4	4
 qeshm	269	563
 qiryat shmona	332	356
 qiryat tiv‘on	327	351
 racale	400	181
-raha	-48	1227
+raha	-48	1227	32	32
+raha	262	925	22	22
 ramallah	319	352
 ramsgate	513	14
 rayevskaya	448	376
@@ -556,7 +575,8 @@ sadao	66	1004
 sagna	470	270
 sagua de tanamo	206	-752
 saida	348	2
-saint john	453	-661
+saint john	453	-661	-16	-12
+saint john	415	-875	-24	-20
 saint saviour	495	-26
 saint-etienne-au-mont	507	16
 saint-médard-en-jalles	449	-7
@@ -569,7 +589,12 @@ sam-a-chhī	183	1095
 san andrés mixquic	192	-990
 san antonio del estrecho	-25	-727
 san josé de los arroyos	-255	-567
-san pedro	144	1210
+san pedro	144	1210	32	32
+san pedro	337	-1183	-32	-28
+san pedro	258	-1030	-24	-24
+san pedro	-337	-597	-12	-12
+san pedro	94	-751	-20	-20
+san pedro	-162	-689	-16	-16
 san salvador tizatlalli	193	-996
 san sebastián xolalpa	197	-988
 sanaa	154	442
@@ -578,7 +603,13 @@ sandhausen	493	87
 sangmeshwār	205	745
 sanhoukro	58	-31
 sankt-peterburg	599	303
-santa barbara	344	-1197
+santa barbara	344	-1197	-32	-28
+santa barbara	78	-712	-16	-16
+santa barbara	-200	-434	-12	-12
+santa barbara	144	-912	-24	-24
+santa barbara	160	1204	32	32
+santa barbara	-377	-720	-12	-16
+santa barbara	59	-756	-20	-20
 santa maria de palautordera	417	24
 santa maría zacatepec	191	-984
 santarcangelo	441	124
@@ -594,7 +625,8 @@ saraipali	213	830
 sarangani	54	1255
 savarkundla	213	713
 sawa sawa	-45	395
-sayan	213	729
+sayan	213	729	22	22
+sayan	-111	-772	-20	-20
 scalby	538	-7
 schaan	472	95
 schierling	488	121
@@ -605,7 +637,8 @@ sengmai	249	939
 seskine	547	253
 settimo san pietro	393	92
 seuli	376	1270
-shahkot	316	735
+shahkot	316	735	20	20
+shahkot	311	753	22	22
 shahrak-e ja'fariyeh	357	510
 shendābād	381	456
 sherman oaks	342	-1184
@@ -673,7 +706,8 @@ tortoreto lido	428	139
 tosagua	-8	-802
 tphcm	108	1066
 trenčín	489	180
-troy	426	-831
+troy	426	-831	-20	-16
+troy	318	-860	-24	-20
 tsur itshak	322	350
 tufesti	450	278
 tupanatinga	-88	-373
@@ -685,7 +719,9 @@ ujlipotvaros	475	191
 ultimo	-339	1512
 umm ghuwaylīnah	256	511
 unch'on-up	386	1254
-university park	257	-804
+university park	257	-804	-20	-16
+university park	329	-968	-24	-20
+university park	337	-1178	-32	-28
 untsukul'	427	468
 upice	505	160
 upper grand lagoon	302	-857

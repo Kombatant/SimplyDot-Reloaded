@@ -10,7 +10,8 @@ alcântaras	-36	-405
 aleppea	362	372
 alexandra estate	13	1038
 alg·èr	367	31
-almonte	373	-65
+almonte	373	-65	4	8
+almonte	452	-762	-20	-16
 alvorada do gurgueia	-84	-439
 amarwara	223	792
 amingaon	262	917
@@ -25,7 +26,8 @@ as safirah	361	374
 asalo	599	107
 asunción ixtaltepec	165	-951
 asunsaun	-253	-576
-atakent	408	685
+atakent	408	685	20	20
+atakent	364	341	12	12
 atauro	-83	1256
 atsiaman	57	-3
 atzacan	189	-971
@@ -43,7 +45,8 @@ baqer tangeh	367	527
 baranoa	108	-749
 barharwa	249	878
 barrio de méxico	193	-998
-barro	-72	-388
+barro	-72	-388	-12	-12
+barro	406	-86	0	4
 barros cassal	-291	-526
 barua bari gaon	261	920
 basţām	365	550
@@ -82,7 +85,8 @@ borough park	406	-740
 bosansko grahovo	442	164
 bou hanifia el hamamat	353	-1
 brak	275	143
-bridgeton	394	-752
+bridgeton	394	-752	-20	-16
+bridgeton	388	-904	-24	-20
 brosteni	472	257
 bu'ayna-nujaydat	328	354
 budapest viii. keruelet	475	191
@@ -95,7 +99,8 @@ buzdyak	546	545
 bébou	64	-34
 bādepalli	168	781
 cabeceiras do piauí	-45	-423
-caceres	395	-64
+caceres	395	-64	4	8
+caceres	-161	-577	-16	-16
 calonne-ricouart	505	25
 campinas e regiao	-229	-471
 cangdzov	318	1200
@@ -207,7 +212,9 @@ godarbil	209	923
 godārbīl	209	923
 gongzhuling	435	1248
 gossas village	145	-161
-goya	-291	-593
+goya	-291	-593	-12	-12
+goya	66	-74	0	0
+goya	404	-37	4	8
 gu long	509	70
 guanica	180	-669
 guatrache	-377	-635
@@ -228,7 +235,8 @@ hatsukaichi	344	1323
 hawthorn south	-378	1450
 hfyy	319	1173
 higashiemi	351	1401
-highbury	516	-1
+highbury	516	-1	0	4
+highbury	-349	1387	42	38
 hilter	521	81
 hing tung estate	223	1142
 ho-chi-minh-stadt	108	1066
@@ -319,7 +327,8 @@ la tour-de-peilz	465	69
 laajasalo	602	250
 lagws	65	34
 laingsburg	-332	209
-lala	246	926
+lala	246	926	22	22
+lala	80	1237	32	32
 lanton	447	-10
 lasalle	422	-831
 lauwe	508	32
@@ -363,7 +372,8 @@ mamer	496	60
 manalur	105	761
 mangalagiri	164	806
 maoming	217	1109
-marco	-31	-401
+marco	-31	-401	-12	-12
+marco	260	-817	-20	-16
 maria da fe	-223	-454
 markdorf	477	94
 martonvasar	473	188
@@ -420,7 +430,8 @@ nankpour	211	791
 negūr	254	611
 neustadt an der aisch	496	106
 neustadt/sued	509	69
-new amsterdam	62	-575
+new amsterdam	62	-575	-16	-16
+new amsterdam	407	-740	-20	-16
 new bombay	190	730
 new romney	510	9
 new york kenti	407	-740
@@ -501,7 +512,8 @@ rezvanshahr	375	491
 rhoose	514	-34
 ribat al khayr	338	-44
 ribeirao do pinhal	-234	-504
-richmond heights	416	-815
+richmond heights	416	-815	-20	-16
+richmond heights	386	-903	-24	-20
 riggs park	390	-770
 ringkøbing	561	82
 rio negrinho	-263	-495
@@ -576,18 +588,21 @@ sofii	427	233
 solms	505	84
 sorokyne	483	397
 south yarmouth	417	-702
-southgate	422	-832
+southgate	422	-832	-20	-16
+southgate	516	-1	0	4
 stak'hom	593	181
 staten island	406	-741
 stokgolm	593	181
-stonegate	337	-1177
+stonegate	337	-1177	-32	-28
+stonegate	395	-1048	-28	-24
 strausberg	526	139
 subic	149	1202
 sunrise manor	362	-1151
 syktyvkar	617	508
 são josé do rio claro	-134	-567
 são joão da boa vista	-220	-468
-são roque	-235	-471
+são roque	-235	-471	-12	-12
+são roque	327	-169	0	4
 séguié	61	-41
 sāmbhar	269	752
 sėdniejos	-339	1512

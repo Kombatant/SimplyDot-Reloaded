@@ -26,7 +26,8 @@ albestii pamanteni	452	247
 alcorcón	403	-38
 aldan	586	1254
 alness	577	-43
-amesbury	429	-709
+amesbury	429	-709	-20	-16
+amesbury	512	-18	0	4
 amherstburg	421	-831
 amourj	161	-72
 ampelóna	397	224
@@ -78,7 +79,10 @@ bandarulanka	166	820
 barbezieux-saint-hilaire	455	-2
 barcanesti	449	260
 barguzin	536	1096
-barra	-111	-431
+barra	-111	-431	-12	-12
+barra	408	143	4	8
+barra	85	1246	32	32
+barra	135	-165	0	0
 bay village	415	-819
 bayt ‘awwā	315	349
 becedi	56	-46
@@ -93,7 +97,8 @@ bijeljina	448	192
 bishops cleeve	519	-21
 bloxwich	526	-20
 bndr lampwng	-54	1053
-bogota	46	-741
+bogota	46	-741	-20	-20
+bogota	409	-740	-20	-16
 bolgare	456	98
 bom principio do piaui	-32	-416
 bonyhád	463	185
@@ -119,7 +124,8 @@ cao-cuang	349	1176
 caponago	456	94
 carabacel	437	73
 carnaúba dos dantas	-66	-366
-carrollton	330	-969
+carrollton	330	-969	-24	-20
+carrollton	336	-851	-20	-16
 carugate	455	93
 casalecchio di reno	445	113
 cassis	432	55
@@ -173,14 +179,16 @@ dachang shandao	393	1226
 dado	70	1245
 daqing	466	1250
 daran	330	504
-daru	-91	1432
+daru	-91	1432	40	40
+daru	80	-108	0	0
 debica	501	214
 dembech’a	106	375
 demirkoeprue	385	271
 devinuwara	59	806
 dionisio	-198	-428
 divaca	457	140
-dixon	384	-1218
+dixon	384	-1218	-32	-28
+dixon	418	-895	-24	-20
 dohrighāt	263	835
 domene	452	58
 domodossola	461	83
@@ -189,7 +197,8 @@ donghol-sigon	118	-122
 dongling	418	1236
 dongou	20	181
 dowzeyn	371	556
-dubi	507	138
+dubi	507	138	4	8
+dubi	251	553	16	16
 dunaharaszti	474	191
 dzierzgon	539	193
 dzinanas	367	1170
@@ -209,7 +218,8 @@ florania	-61	-368
 florianópolis	-276	-485
 floro	616	50
 foiano della chiana	433	118
-forest lake	-276	1530
+forest lake	-276	1530	40	40
+forest lake	453	-930	-24	-20
 formello	421	124
 formigine	446	108
 fort payne	344	-857
@@ -236,7 +246,11 @@ goyania	-167	-493
 granito	-77	-396
 grazzanise	411	141
 groenlo	520	66
-guadalupe	257	-1003
+guadalupe	257	-1003	-24	-24
+guadalupe	-72	-795	-20	-20
+guadalupe	101	1236	32	32
+guadalupe	350	-1206	-32	-28
+guadalupe	334	-1120	-28	-28
 guanczou	231	1132
 guangxing	291	1066
 guehiebli	69	-74
@@ -252,7 +266,8 @@ hadishahr	388	457
 hailākāndi	247	926
 hansestadt stade	536	95
 harutsumu	156	325
-hawthorne	339	-1184
+hawthorne	339	-1184	-32	-28
+hawthorne	409	-742	-20	-16
 hayk'	113	397
 hazar	394	531
 heillecourt	487	62
@@ -263,11 +278,15 @@ hing man estate	223	1142
 hiroshima	344	1324
 ho ši min grad	108	1066
 ho-chi-minh-ville	108	1066
-hobart	-429	1473
+hobart	-429	1473	44	40
+hobart	415	-873	-24	-20
+hobart	474	-1220	-32	-28
 holiday	282	-827
 holly	428	-836
 hong-chu-su	303	1202
-horsham	511	-3
+horsham	511	-3	0	4
+horsham	-367	1422	44	40
+horsham	402	-751	-20	-16
 horw	470	83
 hsi-ching	343	1089
 hsia-men	245	1181
@@ -312,7 +331,8 @@ kambileyevskoye	431	448
 kamensk-ural’skiy	564	619
 kamikawa	351	1347
 kanpuru	265	803
-kant	278	798
+kant	278	798	22	22
+kant	429	749	24	24
 kanye	-250	253
 kapsztad	-339	184
 karugampattur	129	791
@@ -370,7 +390,10 @@ ledeberg	510	37
 lescar	433	-4
 li ya de	247	467
 likhoslavl’	571	355
-linares	249	-996
+linares	249	-996	-24	-24
+linares	-358	-716	-12	-16
+linares	381	-36	4	8
+linares	14	-775	-20	-20
 lindlar	510	74
 lindolfo collor	-296	-512
 linh đàm	210	1058
@@ -403,13 +426,17 @@ maravilhas	-195	-447
 marconia	404	167
 margate city	393	-745
 markgroningen	489	91
-marlborough	423	-716
+marlborough	423	-716	-20	-16
+marlborough	492	-1230	-32	-28
+marlborough	511	-1140	-28	-24
+marlborough	514	-17	0	4
 marsannay-la-cote	473	50
 maría la baja	100	-753
 mashi	130	79
 matupa	-102	-549
 mawlai-mawiong	256	919
-mayna	541	476
+mayna	541	476	16	16
+mayna	530	915	28	28
 mazamitla	199	-1030
 medieşu aurit	478	232
 meiktila	209	959
@@ -418,7 +445,8 @@ mene grande	98	-709
 mian lan	36	987
 minas de barroterán	277	-1013
 mirjhapar	232	696
-mirzāpur	251	826
+mirzāpur	251	826	22	22
+mirzāpur	241	901	24	24
 misasi	-30	331
 mittagong	-345	1504
 mixquiahuala de juárez	202	-992
@@ -514,7 +542,8 @@ port coquitlam	493	-1228
 portales	342	-1033
 prak	501	144
 presas	202	-993
-prospect park	193	-813
+prospect park	193	-813	-20	-20
+prospect park	399	-753	-20	-16
 punganūru	134	786
 pälkäne	613	243
 pērta	-320	1159
@@ -535,7 +564,8 @@ rawai	78	983
 rejon ulicy kleczkowskiej	511	170
 reserva do iguaçu	-258	-520
 reyes	-143	-673
-ribeira brava	327	-171
+ribeira brava	327	-171	0	4
+ribeira brava	166	-243	-4	-4
 rim	419	125
 rimus	169	1204
 rio de zaneiras	-229	-432
@@ -573,7 +603,8 @@ santa maria zolotepec	194	-995
 sao joao do soter	-51	-438
 sapopemba	-236	-465
 sarableh	338	466
-saratoga springs	431	-738
+saratoga springs	431	-738	-20	-16
+saratoga springs	403	-1119	-28	-24
 sarh	91	184
 satrampādu	167	811
 sbikha	359	100
@@ -609,14 +640,17 @@ sternberk	497	173
 stourport-on-severn	523	-23
 strathroy	430	-816
 strzalkowo	523	178
-swansea	516	-39
+swansea	516	-39	0	4
+swansea	417	-712	-20	-16
+swansea	385	-900	-24	-20
 szanghaj	312	1215
 szczepin	511	170
 ségou	134	-63
 słoneczne	498	190
 tailong	309	1085
 taitou	370	1186
-tajpur	292	785
+tajpur	292	785	22	22
+tajpur	240	903	24	24
 takanawa	356	1397
 taketoyo	348	1369
 talitsy	565	423
@@ -630,7 +664,8 @@ tchaj-cou	325	1199
 tefe	-34	-647
 terbanggi besar	-49	1052
 tha bo	179	1026
-thai nguyen	216	1058
+thai nguyen	216	1058	28	28
+thai nguyen	379	1126	32	32
 the parks at walter reed	390	-770
 the pinery	395	-1047
 the village of indian hill	392	-843
@@ -702,7 +737,9 @@ westbourne	515	-2
 wheelers hill	-379	1452
 winterlingen	482	91
 wollongong	-344	1509
-woodridge	417	-881
+woodridge	417	-881	-24	-20
+woodridge	-276	1531	40	40
+woodridge	389	-770	-20	-16
 xigaoshan	337	1054
 xinbei city	251	1215
 xixiang	330	1078

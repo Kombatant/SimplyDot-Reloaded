@@ -11,7 +11,8 @@ agua doce	-270	-516
 aigues-mortes	436	42
 ain beida	358	74
 ain bessem	363	37
-al qurayn	306	317
+al qurayn	306	317	8	12
+al qurayn	255	496	12	12
 alcher	367	31
 alge	367	31
 allariz	422	-78
@@ -28,7 +29,9 @@ anthem	339	-1121
 antwerp	512	44
 apolinario saravia	-244	-640
 arbela	362	440
-armadale	-321	1160
+armadale	-321	1160	32	32
+armadale	559	-37	0	4
+armadale	-379	1450	44	40
 arsi negele	74	387
 arsuz	364	359
 arvada	398	-1051
@@ -128,7 +131,8 @@ carquefou	473	-15
 castelar	-347	-586
 castelleone	453	98
 cathair alastair	312	299
-cerro azul	212	-977
+cerro azul	212	-977	-24	-24
+cerro azul	-248	-493	-12	-12
 cesena	441	122
 chadoora	339	748
 chak one hundred thirty-nine nine left	305	730
@@ -158,12 +162,14 @@ compiegne	494	28
 comstock park	430	-857
 corigliano calabro	396	165
 cornu luncii	475	262
-coronado	327	-1172
+coronado	327	-1172	-32	-28
+coronado	413	-86	0	4
 correggio	448	108
 correntes	-91	-363
 coyotepec	198	-992
 creutzwald	492	67
-crystal lake	422	-883
+crystal lake	422	-883	-24	-20
+crystal lake	280	-819	-20	-16
 csepel-belvaros	474	191
 csittagong	223	918
 cubal	-130	142
@@ -200,14 +206,17 @@ enshi	303	1095
 erwin	361	-824
 evka-uec	385	273
 fangcheng	333	1130
-farīdpur	236	898
-fatehpur	259	808
+farīdpur	236	898	24	24
+farīdpur	282	795	22	22
+fatehpur	259	808	22	22
+fatehpur	312	712	20	20
 feira nova	-80	-354
 fengxiang	309	1215
 ferndown	508	-19
 feurs	457	42
 filadelfija	400	-752
-florencia	16	-756
+florencia	16	-756	-20	-20
+florencia	221	-790	-20	-16
 fortín de las flores	189	-970
 foya	334	1053
 fu cheong estate	223	1142
@@ -232,12 +241,15 @@ gouadalachara	207	-1033
 gradsko	416	219
 grambling	325	-927
 gramoteino	545	864
-grandview	389	-945
+grandview	389	-945	-24	-20
+grandview	463	-1199	-32	-28
 grayslake	423	-880
 great missenden	517	-7
 greenbrier	364	-868
 greendale	429	-880
-greenfield	430	-880
+greenfield	430	-880	-24	-20
+greenfield	398	-858	-20	-16
+greenfield	363	-1212	-32	-28
 groß kreutz	524	128
 guadalupe victoria	244	-1041
 guaruja	-240	-463
@@ -265,7 +277,9 @@ hatsudai	357	1397
 hauzenberg	486	136
 heng yang shi	269	1126
 herdecke	514	74
-hernando	348	-900
+hernando	348	-900	-24	-20
+hernando	-324	-637	-12	-12
+hernando	289	-824	-20	-16
 heywood	536	-22
 highett	-380	1450
 honghe	364	1189
@@ -317,7 +331,8 @@ kaneyama	389	1403
 kangasniemi	620	266
 kapuskasing	494	-824
 kastel luksic	436	164
-kathu	79	983
+kathu	79	983	28	28
+kathu	-277	230	8	8
 kauhajoki	624	222
 kavkazskaya	454	407
 kawara	337	1308
@@ -420,12 +435,15 @@ minamishimabara	327	1303
 miraíma	-36	-400
 mislata	395	-4
 mistrato	53	-759
-mitcham	514	-2
+mitcham	514	-2	0	4
+mitcham	-378	1452	44	40
 mmabatho	-258	256
 mnisek pod brdy	499	143
 mogadišas	20	453
 moncloa-aravaca	404	-37
-monmouth	518	-27
+monmouth	518	-27	0	4
+monmouth	448	-1232	-32	-28
+monmouth	409	-906	-24	-20
 monsefú	-69	-799
 montego bay	185	-779
 monza	456	93
@@ -451,8 +469,10 @@ narok	-11	359
 narsingi	174	784
 nattappettai	128	797
 nawāb char	237	904
-nawābganj	246	883
-nekrasovka	484	1352
+nawābganj	246	883	24	24
+nawābganj	269	812	22	22
+nekrasovka	484	1352	40	40
+nekrasovka	557	379	12	12
 neqab	367	574
 nerubayske	465	306
 nettetal	513	63
@@ -476,10 +496,13 @@ obata	362	1389
 obonoma	47	68
 oghi	345	730
 ogushi	360	1395
-oktyabr'skiy	556	380
+oktyabr'skiy	556	380	12	12
+oktyabr'skiy	565	572	20	20
+oktyabr'skiy	491	1403	40	40
 old delhi	287	772
 old jefferson	304	-910
-oliva	389	-1
+oliva	389	-1	4	8
+oliva	-320	-636	-12	-12
 omasaka	550	734
 orchard homes	469	-1140
 orihuela	381	-9
@@ -512,7 +535,8 @@ piquete	-226	-452
 piripa	-149	-417
 pirpirituba	-68	-355
 plochingen	487	94
-po	112	-11
+po	112	-11	0	0
+po	339	1158	32	32
 po si	-320	1159
 pont cassé	154	-614
 port blair	117	927
@@ -554,7 +578,8 @@ río guayabal de yateras	204	-750
 saba	155	-862
 sacavém	388	-91
 saint-pierre-d'oléron	459	-13
-salo	604	231
+salo	604	231	8	12
+salo	456	105	4	8
 salvador de bahía	-130	-385
 samamea	-139	-1715
 samho-rodongjagu	399	1279
@@ -567,13 +592,20 @@ san zenón	92	-745
 sana'a	154	442
 sandominic	466	258
 sant boi de llobregat	413	20
-santa maria	-297	-538
+santa maria	-297	-538	-12	-12
+santa maria	350	-1204	-32	-28
+santa maria	170	1204	32	32
+santa maria	-120	-769	-20	-20
+santa maria	166	-229	-4	-4
+santa maria	-327	-707	-12	-16
 santa úrsula	284	-165
 santiago de maria	135	-885
 santjago de keretaro	206	-1004
 santo estêvão	-124	-393
 santo-domingo	185	-699
-sao domingos	-235	-467
+sao domingos	-235	-467	-12	-12
+sao domingos	124	-162	0	0
+sao domingos	150	-236	-4	-4
 sao joao do rio do peixe	-67	-384
 saransk	542	452
 saubara	-127	-388
@@ -599,7 +631,8 @@ sho'rchi	380	678
 shoreline	478	-1223
 shuganu	243	939
 shuozhou	393	1124
-sibi	295	679
+sibi	295	679	20	20
+sibi	124	-83	0	0
 sideropolis	-286	-494
 sijunjung	-7	1010
 singarva	230	727
@@ -669,7 +702,8 @@ tutzing	479	113
 tuzamapan	194	-969
 twist	526	71
 tâi-chiu-chhī	287	1214
-tây ninh	113	1061
+tây ninh	113	1061	28	28
+tây ninh	366	1018	32	32
 täbris	381	463
 törökszentmiklós	472	204
 türkan	404	502
@@ -693,7 +727,8 @@ voss	606	64
 várpalota	472	181
 wanghong	382	1062
 wanguru	-7	374
-wau	77	280
+wau	77	280	8	8
+wau	-73	1467	40	40
 weitnau	476	101
 wen-chou-shih	280	1207
 wendou borou	114	-139

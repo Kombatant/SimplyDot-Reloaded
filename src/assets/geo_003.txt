@@ -4,7 +4,8 @@ acigoel	386	345
 addisaaba	90	387
 admwntwn	536	-1135
 afikpo	59	79
-aginskoye	511	1145
+aginskoye	511	1145	36	36
+aginskoye	553	949	28	28
 aguisan	102	1229
 ajax	439	-790
 al 'awwamiyah	266	500
@@ -48,7 +49,9 @@ barddhamān	233	879
 bargny guèdj	147	-172
 barrankilya	110	-748
 batu kurau	50	1008
-bayswater	515	-2
+bayswater	515	-2	0	4
+bayswater	-319	1159	32	32
+bayswater	-378	1453	44	40
 bazarnyy karabulak	523	464
 baçorá	305	478
 behompy	-232	438
@@ -93,7 +96,8 @@ cape coral	266	-819
 capilla del senor	-343	-591
 carbonara di bari	411	169
 cariacica	-203	-404
-carrizal	103	-670
+carrizal	103	-670	-16	-16
+carrizal	279	-154	0	4
 caturaí	-164	-495
 caxito	-86	137
 ceadîr-lunga	461	288
@@ -133,7 +137,12 @@ cocalinho	-144	-510
 coelbe	509	88
 coelemu	-365	-727
 colonia lindavista	195	-991
-concepción	-368	-730
+concepción	-368	-730	-12	-16
+concepción	104	-717	-16	-16
+concepción	-234	-574	-12	-12
+concepción	404	-36	4	8
+concepción	99	-840	-24	-24
+concepción	-119	-753	-20	-20
 cornélio procópio	-232	-506
 cosmopolitan estate	223	1142
 csepel-kertvaros	474	191
@@ -215,9 +224,12 @@ halver	512	75
 hamburg-mitte	536	100
 harar	93	421
 harij	237	719
-harrison	410	-737
+harrison	410	-737	-20	-16
+harrison	362	-931	-24	-20
+harrison	-352	1492	44	40
 hassa	368	365
-hebron	315	351
+hebron	315	351	8	12
+hebron	417	-724	-20	-16
 hengbei	239	1157
 heqian	314	1085
 herval	-320	-534
@@ -294,7 +306,8 @@ kfar yasif	330	352
 khera kalan	288	771
 khlong kum	138	1007
 kill devil hills	360	-757
-kilsyth	-378	1453
+kilsyth	-378	1453	44	40
+kilsyth	560	-41	0	4
 kjóto	350	1358
 klov	504	305
 knin	440	162
@@ -345,7 +358,8 @@ lu'anda	-88	132
 lugazi	4	329
 lumbang	143	1215
 lwyangh	347	1124
-lynbrook	407	-737
+lynbrook	407	-737	-20	-16
+lynbrook	-381	1453	44	40
 lāpangā	236	854
 macaé	-224	-418
 macurure	-92	-391
@@ -379,7 +393,8 @@ mayilādi	82	775
 mazari' al 'abdali	300	477
 mckinney	332	-966
 me taw	117	986
-medellin	62	-756
+medellin	62	-756	-20	-20
+medellin	111	1240	32	32
 media	399	-754
 mejaniga	455	119
 meltham	536	-18
@@ -441,8 +456,11 @@ palakkodu	123	781
 panama city beach	302	-858
 panihati	227	884
 papanduva	-264	-501
-parkville	394	-765
-patterson	375	-1211
+parkville	394	-765	-20	-16
+parkville	-378	1450	44	40
+parkville	392	-947	-24	-20
+patterson	375	-1211	-32	-28
+patterson	297	-913	-24	-20
 patterson lakes	-381	1451
 pazar	403	363
 pearston	-326	251
@@ -450,7 +468,8 @@ pei-p'ing	399	1164
 pembroke parish	323	-648
 pencoed	515	-35
 pendencias	-53	-367
-peru	408	-861
+peru	408	-861	-20	-16
+peru	413	-891	-24	-20
 petrolina de goias	-161	-493
 petroúpolis	380	237
 phú thọ	214	1052
@@ -523,7 +542,8 @@ santa isabel do ivaí	-230	-532
 santa maría atarasquillo	193	-995
 santa rosa de cabal	49	-756
 santana do araguaia	-93	-504
-santarém	-24	-547
+santarém	-24	-547	-12	-12
+santarém	392	-87	0	4
 santiago atitlán	146	-912
 santo antônio do pinhal	-228	-457
 san’ah	154	442
@@ -549,7 +569,8 @@ shihoro	432	1432
 shilka	519	1160
 shilovo	543	409
 shymknt	423	696
-shāl	359	498
+shāl	359	498	14	14
+shāl	302	670	20	20
 siatista	403	215
 silaiman	99	782
 silva escura	413	-86
@@ -557,7 +578,8 @@ silver hill	388	-769
 siong-ciu	318	1200
 smiths falls	449	-760
 sofio	427	233
-somerville	424	-711
+somerville	424	-711	-20	-16
+somerville	-382	1452	44	40
 sonbong	424	1304
 song cau	135	1092
 songgai	291	1059
@@ -601,13 +623,16 @@ tocantinia	-96	-484
 tomé	-366	-730
 torres novas	395	-85
 torres vedras	391	-93
-tottenham	516	-1
+tottenham	516	-1	0	4
+tottenham	440	-798	-20	-16
 travagliato	455	101
 triều khúc	210	1058
 tsan'nksa	282	1130
 tumcon ilawod	109	1227
 tunasan	144	1211
-tura	255	902
+tura	255	902	22	22
+tura	476	196	4	8
+tura	643	1002	28	28
 turbigo	455	87
 tyukhtet	565	893
 tías	290	-136
@@ -635,7 +660,8 @@ vinhomes times city	210	1059
 visselhoevede	530	96
 vukovar	454	190
 vyshhorod	506	305
-várzea	149	-235
+várzea	149	-235	-4	-4
+várzea	-63	-354	-12	-12
 waging am see	479	127
 wailuku	209	-1565
 wambrechies	507	30
@@ -644,7 +670,8 @@ weilerswist	508	68
 west helena	346	-906
 west view	405	-800
 westfort	484	-893
-white rock	490	-1228
+white rock	490	-1228	-32	-28
+white rock	358	-1062	-28	-24
 wilanów	522	211
 willoughby hills	416	-814
 wipperfürth	511	74

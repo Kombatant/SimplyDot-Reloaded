@@ -39,7 +39,8 @@ arekvipa	-164	-715
 arlesey	520	-3
 artsyz	460	294
 as sulţah al jadīdah	253	515
-asaka	358	1396
+asaka	358	1396	36	36
+asaka	406	722	20	20
 ash-shariqah emiraat	253	554
 ashburnham	426	-719
 aspendale	-380	1451
@@ -77,7 +78,8 @@ bierun	501	191
 bigues i riells	417	22
 bingerville	54	-39
 bishopdale	-435	1726
-bissau	119	-156
+bissau	119	-156	0	0
+bissau	282	751	22	22
 boalo	407	-39
 bocaina	-221	-485
 boguédia	66	-65
@@ -117,7 +119,8 @@ chapada gaucha	-153	-456
 chari̇̄koṭ	277	861
 chaupāran	244	853
 chemerivtsi	490	263
-cherryville	532	-70
+cherryville	532	-70	0	4
+cherryville	354	-814	-20	-16
 chhapar	278	744
 chiang kham	195	1003
 chichimila	206	-882
@@ -158,7 +161,8 @@ devnya	432	276
 devrekani	416	338
 dhūri	304	759
 die baai	-340	256
-dieppe	499	11
+dieppe	499	11	4	8
+dieppe	461	-647	-16	-12
 dimbokro	66	-47
 dinapur nizamat	256	851
 dinhata	261	895
@@ -212,7 +216,8 @@ gaofeng	302	1074
 gattinara	456	84
 gauribidanur	136	775
 gautier	304	-886
-gay	515	585
+gay	515	585	20	20
+gay	327	517	14	14
 ghanzi	-217	216
 girardot city	43	-748
 gjinh van	118	1082
@@ -249,7 +254,10 @@ havsa	415	268
 hawr al 'anz	253	553
 heiligenhafen	544	110
 heshan qu	286	1123
-highland	341	-1172
+highland	341	-1172	-32	-28
+highland	416	-875	-24	-20
+highland	404	-1118	-28	-24
+highland	417	-740	-20	-16
 hinis	394	417
 hok-chiu-chhī	261	1193
 holesovice	501	144
@@ -292,7 +300,8 @@ jainagar	266	861
 jamjamal	355	448
 jammu cantonment	327	749
 japaratuba	-106	-369
-jardim	-76	-393
+jardim	-76	-393	-12	-12
+jardim	-215	-561	-16	-16
 jaunde	39	115
 jekabpils	565	259
 jenjya'o	348	1136
@@ -381,7 +390,12 @@ leondarion	380	239
 lequile	403	181
 lhavana	231	-824
 liang-yang	219	1120
-lincoln	408	-967
+lincoln	408	-967	-24	-20
+lincoln	532	-5	0	4
+lincoln	389	-1213	-32	-28
+lincoln	-349	-615	-12	-12
+lincoln	419	-714	-20	-16
+lincoln	-369	1746	52	48
 lingsugūr	162	765
 lisle	418	-881
 liên quan	211	1056
@@ -409,7 +423,8 @@ maynila	146	1210
 maḩalleh-ye najafābād	306	516
 mboro	151	-169
 mecapaca	-167	-680
-mecca	336	-1161
+mecca	336	-1161	-32	-28
+mecca	214	398	12	12
 medlanky	492	166
 mej-san	300	1038
 melburn	-378	1450
@@ -437,7 +452,8 @@ murraysburg	-320	238
 myitkyina	254	974
 mzuzu	-115	340
 māvelikara	93	766
-nabīnagar	239	910
+nabīnagar	239	910	24	24
+nabīnagar	246	841	22	22
 nagi	351	1342
 nakhon nayok	142	1012
 namtu	231	974
@@ -545,7 +561,8 @@ robore	-183	-598
 rochester hills	427	-831
 rochford	516	7
 rodalben	492	76
-roncesvalles	436	-795
+roncesvalles	436	-795	-20	-16
+roncesvalles	40	-756	-20	-20
 rottendorf	498	100
 rudky	497	235
 rājsamand	251	739
@@ -556,7 +573,10 @@ saint-amand-montrond	467	25
 saint-césaire	454	-730
 sainte-foy-les-lyon	457	48
 sale al jadida	340	-67
-salinas	367	-1217
+salinas	367	-1217	-32	-28
+salinas	-22	-810	-20	-20
+salinas	-162	-423	-12	-12
+salinas	180	-663	-16	-16
 san bartolome atlatlahuca	191	-996
 san francisco coacalco	196	-991
 san francisco de yojoa	150	-880
@@ -609,7 +629,10 @@ srodmiescie	522	210
 st. james-assiniboia east	499	-972
 st. marys	307	-815
 stadthagen	523	92
-stafford	528	-21
+stafford	528	-21	0	4
+stafford	296	-956	-24	-20
+stafford	420	-723	-20	-16
+stafford	-274	1530	40	40
 stanišić	459	192
 starý plzenec	497	135
 steinkjer	640	115

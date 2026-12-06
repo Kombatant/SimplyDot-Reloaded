@@ -13,7 +13,7 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 1. Open this page on another screen (a computer, for example).
 2. In the **Zepp** app on your phone, go to **Profile → your watch → Developer Mode → Scan**.
-3. Scan the QR code. The watch face downloads from the [v1.4.2 release](../../releases/tag/v1.4.2) and installs on your watch.
+3. Scan the QR code. The watch face downloads from the [v1.4.3 release](../../releases/tag/v1.4.3) and installs on your watch.
 
 If you don't see **Developer Mode**, go to **Profile → Settings → About** and tap the Zepp logo 7 times.
 Your phone and watch must be signed in to the same Zepp account, and you need Zepp app 6.6.0 or newer.
@@ -21,7 +21,7 @@ Your phone and watch must be signed in to the same Zepp account, and you need Ze
 The QR code contains:
 
 ```
-zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.2/SimplyDot_Reloaded.zip
+zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.3/SimplyDot_Reloaded.zip
 ```
 
 You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../releases) and host it anywhere. Build your own QR code from its direct-download link with `https://` replaced by `zpkd1://`.
@@ -47,7 +47,7 @@ Watch faces can't read GPS, so the globe (and the city on the weather line) uses
 - It checks again whenever the weather data changes and each time the screen wakes. Only a new city name costs a lookup.
 - If a name isn't in the list, the globe stays on the last place it found. The last place is stored in the watch's system settings with a backup file, so it survives restarts.
 - Until a first place is found (for example, right after installing with no weather synced yet), the globe stays hidden.
-- When two places share a name, the more populous one wins. `London` is London, England, not London, Ontario.
+- When several places share a name, it picks the one in your watch's time zone (summer or winter time), so `London` is London, Ontario on a watch set to Toronto time and London, England on one set to UK time. If several match, the most populous of them wins; if none do, the most populous overall. Zepp sends only the city name, with no country or coordinates.
 
 ## How the battery estimate works
 

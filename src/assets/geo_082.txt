@@ -14,7 +14,8 @@ alachua	298	-824
 alapli	412	314
 alasehir	384	285
 alem paraiba	-219	-427
-alenquer	-19	-547
+alenquer	-19	-547	-12	-12
+alenquer	391	-90	0	4
 almacelles	417	4
 almatõ	433	769
 alsayid tribe	313	349
@@ -37,10 +38,13 @@ armacao de pera	371	-84
 as sawānī	327	131
 asandh	295	766
 ashington	552	-16
-ashland	377	-1221
+ashland	377	-1221	-32	-28
+ashland	385	-826	-20	-16
+ashland	466	-909	-24	-20
 asikkala	612	255
 awtawa	454	-757
-ayacucho	-132	-742
+ayacucho	-132	-742	-20	-20
+ayacucho	-372	-585	-12	-12
 aztec	368	-1080
 bachra	237	851
 bad wuennenberg	515	87
@@ -49,7 +53,9 @@ bakhtiarpur	255	855
 balestrate	381	130
 baley	516	1166
 ban su-ngai pa di	61	1019
-bangor	547	-57
+bangor	547	-57	0	4
+bangor	448	-688	-20	-16
+bangor	-340	1510	44	40
 bantoun'nk	-69	1076
 bar rang ki ya	110	-748
 baraolt	461	256
@@ -106,7 +112,8 @@ chao-king	230	1125
 chatibor gaon	265	905
 chegutu	-181	301
 chelenko	94	416
-chelmsford	517	5
+chelmsford	517	5	0	4
+chelmsford	426	-714	-20	-16
 chenjiaba	308	1084
 cheran	197	-1020
 cherepkivtsi	480	260
@@ -170,7 +177,8 @@ elblag	542	194
 eleebana	-330	1516
 elena	429	259
 elsterberg	506	122
-eltham	515	1
+eltham	515	1	0	4
+eltham	-377	1452	44	40
 eminönü	410	290
 epinal	482	65
 estrela de alagoas	-94	-368
@@ -293,7 +301,8 @@ kelenfoeld	475	190
 keroka	-8	349
 kewdale	-320	1160
 keypmannahavn	557	126
-khajdarabad	174	785
+khajdarabad	174	785	22	22
+khajdarabad	254	684	20	20
 khuajan'	336	1190
 khāliş	338	445
 kievom	505	305
@@ -301,12 +310,14 @@ kijevas	505	305
 kili	56	1691
 kingswinford	525	-22
 kingswood park	-338	1507
-kirtland	367	-1084
+kirtland	367	-1084	-28	-24
+kirtland	416	-814	-20	-16
 kisbér	475	180
 kizilcasar	398	327
 knightsbridge and belgravia	515	-2
 kogarah	-340	1511
-kolo	522	186
+kolo	522	186	4	8
+kolo	-297	277	8	8
 konakry	95	-137
 koog aan de zaan	525	48
 koreyiz	444	341
@@ -343,7 +354,8 @@ lezignan-corbieres	432	28
 lin-i	351	1183
 linganore	394	-773
 linlithgow	560	-36
-lisbon	387	-91
+lisbon	387	-91	0	4
+lisbon	440	-701	-20	-16
 lithia springs	338	-847
 livadiya	429	1327
 lk xei yng	347	1124
@@ -414,10 +426,18 @@ nederland	300	-940
 nesttun	603	54
 neu-hohenschoenhausen	526	135
 nevel’sk	467	1419
-new brighton	-339	256
+new brighton	-339	256	8	8
+new brighton	451	-932	-24	-20
+new brighton	509	-1139	-28	-24
+new brighton	-435	1727	52	48
+new brighton	407	-803	-20	-16
 new ross	524	-69
 newburyport	428	-709
-newport	516	-30
+newport	516	-30	0	4
+newport	415	-713	-20	-16
+newport	-378	1449	44	40
+newport	446	-1241	-32	-28
+newport	356	-913	-24	-20
 newtonbrook east	438	-794
 ngọc lâm	226	1101
 niquelandia	-145	-485
@@ -449,7 +469,8 @@ papagou	380	238
 paraíso do sul	-297	-531
 pardinho	-231	-484
 parit jawa	20	1026
-parker	395	-1048
+parker	395	-1048	-28	-24
+parker	349	-825	-20	-16
 passos	-207	-466
 pasthal	198	727
 patrocinio paulista	-206	-473
@@ -457,7 +478,8 @@ paula candido	-209	-430
 paysandú	-323	-581
 pazarlar	390	291
 pematangsiantar	30	991
-peralta	186	-708
+peralta	186	-708	-16	-16
+peralta	423	-18	4	8
 peranamallūr	126	794
 perola	-238	-537
 perunad	89	766
@@ -470,7 +492,8 @@ pil’na	556	459
 pinarhisar	416	275
 pitori	-257	282
 podoli	501	144
-pombal	-68	-378
+pombal	-68	-378	-12	-12
+pombal	399	-86	0	4
 port richmond	400	-751
 powell river	498	-1245
 poznań	524	169
@@ -519,7 +542,10 @@ saint-sauveur	459	-742
 sajoszentpeter	482	207
 sales oliveira	-208	-478
 san donato	451	77
-san felipe	103	-687
+san felipe	103	-687	-16	-16
+san felipe	-327	-707	-12	-16
+san felipe	215	-1012	-24	-24
+san felipe	310	-1148	-32	-28
 san gyi wa	169	961
 san jerónimo coyula	189	-985
 san pedro de copán	146	-889
@@ -588,14 +614,16 @@ sunabeda	187	828
 sunnybank	-276	1531
 surte	578	120
 suwayr	301	404
-svobodnyy	514	1281
+svobodnyy	514	1281	36	36
+svobodnyy	580	604	20	20
 synelnykove	483	355
 szczawno-zdroj	508	163
 szekszard	463	187
 székesfehérvár	472	184
 são pedro da aldeia	-228	-421
 säffle	591	129
-tabatinga	-42	-699
+tabatinga	-42	-699	-16	-16
+tabatinga	-217	-487	-12	-12
 tacoma	473	-1224
 taijuana	379	1126
 taiyuenum	379	1126
@@ -649,8 +677,10 @@ velankanni	107	798
 vennandur	115	781
 verkhniye achaluki	433	447
 veľké kapušany	486	221
-viana	-89	134
-vicente guerrero	237	-1040
+viana	-89	134	4	4
+viana	-204	-405	-12	-12
+vicente guerrero	237	-1040	-24	-24
+vicente guerrero	307	-1160	-32	-28
 vico del gargano	419	160
 vilhena	-127	-601
 villa independencia	201	-971
@@ -667,7 +697,8 @@ west samoset	275	-826
 west town	419	-877
 wetzelsdorf	471	154
 wideopen	550	-16
-willard	411	-827
+willard	411	-827	-20	-16
+willard	373	-934	-24	-20
 wu fa	547	560
 wucheng	296	1182
 wudil	118	88

@@ -7,7 +7,8 @@ ahrensburg	537	102
 ain el bya	358	-3
 ain oulmene	359	53
 akland	-368	1748
-akra	56	-2
+akra	56	-2	0	0
+akra	272	780	22	22
 akropong	60	-1
 al qbab	327	-55
 al qiţena	149	324
@@ -70,7 +71,8 @@ blejoi	450	260
 bodenwerder	520	95
 bodītī	70	379
 bogandé	130	-1
-bogo	107	146
+bogo	107	146	4	4
+bogo	111	1240	32	32
 bogovinje	419	209
 bohodukhiv	502	355
 bokhtar	378	688
@@ -103,7 +105,8 @@ casavatore	409	143
 castelo dos sonhos	-83	-551
 castlewood	396	-1049
 caturite	-74	-360
-cedar hills	404	-1118
+cedar hills	404	-1118	-28	-24
+cedar hills	455	-1228	-32	-28
 chanal	167	-923
 chancay	-116	-773
 changam-ch’on	406	1288
@@ -195,7 +198,8 @@ gol’yanovo	558	378
 gooik	508	41
 gouriniani	72	-62
 gqswnwwyl	303	-817
-groningen	532	66
+groningen	532	66	4	8
+groningen	58	-555	-12	-12
 guanare	90	-697
 guergentepe	408	376
 gundardehi	209	813
@@ -254,7 +258,8 @@ jhanjharpur	263	863
 jhompra	218	856
 joaquin suarez	-347	-560
 joliet	415	-881
-junín	-346	-609
+junín	-346	-609	-12	-12
+junín	-112	-760	-20	-20
 junín de los andes	-399	-711
 jussara	-159	-509
 ka li	34	-765
@@ -279,7 +284,9 @@ kathmandu	277	853
 kawardha	220	812
 kawasaki-chhi	355	1397
 kayamkulam	92	765
-kenmore	478	-1222
+kenmore	478	-1222	-32	-28
+kenmore	430	-789	-20	-16
+kenmore	-275	1529	40	40
 kepa ta'una	-339	184
 kgapamadi	-246	310
 khadzhalmakhi	424	472
@@ -320,15 +327,18 @@ kānor	244	743
 kāsipur	236	905
 l'ametlla del valles	417	23
 l'amoreaux	438	-793
-la grange	418	-879
-la junta	285	-1073
+la grange	418	-879	-24	-20
+la grange	384	-854	-20	-16
+la junta	285	-1073	-24	-24
+la junta	380	-1035	-28	-24
 la possession	-209	553
 la quinta	337	-1163
 la venta del astillero	207	-1035
 labuan lombok	-85	1167
 ladário	-190	-576
 lahraouyine	335	-75
-lajas	224	-803
+lajas	224	-803	-20	-16
+lajas	180	-671	-16	-16
 lambres-lez-douai	504	31
 lamesa	327	-1020
 lang thuong	210	1058
@@ -360,7 +370,8 @@ madinat hamad	261	505
 madukkūr	105	794
 majenang	-73	1088
 majlesī	322	515
-mala	-127	-766
+mala	-127	-766	-20	-20
+mala	293	1089	32	32
 malahide	535	-62
 malekān	371	461
 manukan	85	1231
@@ -372,7 +383,8 @@ medanos	-388	-627
 medenine	334	105
 medína	245	396
 mele	-177	1683
-mendi	98	351
+mendi	98	351	12	12
+mendi	-61	1437	40	40
 meneméni	407	229
 mentor	417	-813
 merthyr tydfil	517	-34
@@ -397,7 +409,8 @@ mvanza	-25	329
 mürzzuschlag	476	157
 mānda	196	728
 nagarote	123	-866
-naila	220	826
+naila	220	826	22	22
+naila	503	117	4	8
 nanyuki	0	371
 narara	-334	1513
 nasugbu	141	1206
@@ -424,7 +437,8 @@ nur-soltan	512	714
 nyamunuka	-8	301
 nyborg	553	108
 nūa	280	753
-oakley	380	-1217
+oakley	380	-1217	-32	-28
+oakley	-249	312	8	8
 oborniki	526	168
 obuda	475	190
 oedelem	512	33
@@ -493,7 +507,8 @@ rokugo	394	1406
 roldán	-329	-609
 ruethen	515	84
 ryumaicho	363	1394
-rāipur	230	908
+rāipur	230	908	24	24
+rāipur	303	781	22	22
 sabana yegua	187	-710
 sahawar	278	788
 saint john east	453	-660
@@ -510,13 +525,20 @@ san jorge pueblo nuevo	193	-996
 san miguel duenas	145	-908
 san pablo huitzo	173	-969
 san zeno-san giuseppe	458	118
-sana	-69	-796
+sana	-69	-796	-20	-20
+sana	154	442	12	12
 sandy point	260	-774
 sandy springs	339	-844
 sangeru	451	264
 sangola	174	752
 sankaramanallur	105	774
-santa ana	337	-1179
+santa ana	337	-1179	-32	-28
+santa ana	140	-896	-24	-24
+santa ana	151	1208	32	32
+santa ana	76	-723	-16	-16
+santa ana	-129	-727	-20	-20
+santa ana	305	-1111	-28	-28
+santa ana	-274	-556	-12	-12
 santa ana maya	200	-1010
 santa ana xalmimilulco	192	-984
 santa maria de avioso	413	-86
@@ -582,7 +604,8 @@ sārni	221	782
 sępólno krajeńskie	535	175
 tabālah	200	424
 tafi viejo	-267	-653
-taft	317	542
+taft	317	542	14	14
+taft	351	-1195	-32	-28
 takapuna	-368	1748
 tallmadge	411	-814
 tampriz	381	463
@@ -626,7 +649,8 @@ utengule	-89	333
 uttukuli	107	770
 vadāli	239	730
 vaithisvarankoil	112	797
-vallehermoso	404	-37
+vallehermoso	404	-37	4	8
+vallehermoso	103	1233	32	32
 varaklani	566	268
 vegarai	111	780
 velletri	417	128

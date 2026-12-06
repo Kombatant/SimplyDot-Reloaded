@@ -38,7 +38,9 @@ arzl	473	114
 as sars	361	90
 asa	574	121
 atbara	177	340
-atherton	535	-25
+atherton	535	-25	0	4
+atherton	-173	1455	40	40
+atherton	375	-1222	-32	-28
 az zabadani	337	361
 babayevo	594	359
 bad nenndorf	523	94
@@ -48,7 +50,8 @@ bangarda chhota	227	758
 baranasi	253	830
 barjora	234	873
 barlina	525	134
-barrancas	110	-728
+barrancas	110	-728	-20	-20
+barrancas	88	-701	-16	-16
 basmat tab'un	327	352
 basra	305	478
 basrah	305	478
@@ -86,7 +89,8 @@ breclav	488	169
 brezovica pri ljubljani	460	144
 brisel	509	43
 brookdale	408	-742
-brookfield	431	-881
+brookfield	431	-881	-24	-20
+brookfield	-377	1446	44	40
 bruckberg	485	120
 bu li si ben	-275	1530
 buchen	535	106
@@ -202,7 +206,8 @@ flórida paulista	-216	-512
 fontaine-l'eveque	504	43
 fonte inês	169	-250
 franconia	388	-771
-freeport	407	-736
+freeport	407	-736	-20	-16
+freeport	423	-896	-24	-20
 fu zhou shi	261	1193
 fuentes del valle	196	-991
 gajraula	288	782
@@ -225,13 +230,15 @@ golzār	355	517
 gongheyong	228	1138
 goodlettsville	363	-867
 goshogawara	408	1404
-great falls	475	-1113
+great falls	475	-1113	-28	-24
+great falls	390	-773	-20	-16
 grobbendonk	512	47
 großenhain	513	135
 guantanamo	201	-752
 guateque	50	-735
 guemar	335	68
-gulfport	304	-891
+gulfport	304	-891	-24	-20
+gulfport	277	-827	-20	-16
 gösting	471	154
 hacienda santa fe	205	-1034
 hadong	351	1278
@@ -266,7 +273,8 @@ horadiz	395	473
 hoâi-pak-chhī	340	1168
 hrádek nad nisou	509	148
 hurmantgökje	381	580
-hurricane	372	-1133
+hurricane	372	-1133	-28	-24
+hurricane	384	-820	-20	-16
 hutan melintang	39	1009
 huyanghe	447	848
 hänigsen	525	101
@@ -292,7 +300,8 @@ januaria	-155	-444
 jaragua	-234	-467
 jardim angela	-237	-468
 jarābulus	368	380
-jasper	384	-869
+jasper	384	-869	-20	-16
+jasper	338	-873	-24	-20
 jesus maria garza	164	-933
 ji paraná	-109	-620
 jia ji an tai pu	371	374
@@ -355,7 +364,10 @@ kő	505	305
 la massana	425	15
 lac duong	347	1124
 ladyzhyn	487	292
-lafayette	302	-920
+lafayette	302	-920	-24	-20
+lafayette	404	-869	-20	-16
+lafayette	400	-1051	-28	-24
+lafayette	379	-1221	-32	-28
 lagoa d'anta	-64	-356
 lakhi	278	687
 lakkhnau shaary	268	809
@@ -370,7 +382,8 @@ leverstock green	517	-4
 levokumka	442	432
 licey al medio	194	-706
 lindisfarne	-428	1474
-linevo	545	834
+linevo	545	834	28	28
+linevo	509	448	12	12
 linh nam	210	1059
 lipany	492	210
 lishi	291	1063
@@ -381,7 +394,8 @@ lomas del sur	205	-1034
 londons	515	-1
 longsheng	291	1068
 los ruiseñores	207	-1037
-lowell	426	-713
+lowell	426	-713	-20	-16
+lowell	413	-874	-24	-20
 lozuvatka	481	333
 lungsod ng buenos aires	-346	-584
 lungsod ng caloocan	146	1210
@@ -413,7 +427,9 @@ mendip	512	-26
 mezokovesd	478	206
 micheng	253	1005
 midway	304	-870
-milford	412	-731
+milford	412	-731	-20	-16
+milford	512	-7	0	4
+milford	-368	1748	52	48
 min-hou-hsien	261	1193
 mingachevir	408	471
 miyazaki	319	1314
@@ -448,7 +464,8 @@ naaldwijk	520	42
 nabatîyé et tahta	334	355
 naesŏ	352	1285
 nafpaktos	384	218
-nagornyy	556	376
+nagornyy	556	376	12	12
+nagornyy	528	835	28	28
 nai-lo̍k-pí	-13	368
 naintre	468	5
 nairóvi	-13	368
@@ -460,7 +477,10 @@ natukhayevskaya	449	376
 navalur	128	802
 navarre	304	-869
 nazaret	290	-136
-nazareth	327	353
+nazareth	327	353	8	12
+nazareth	86	780	22	22
+nazareth	510	36	4	8
+nazareth	407	-753	-20	-16
 nevesinje	433	181
 ngemplak	-75	1107
 niamey	135	21
@@ -499,8 +519,10 @@ ottapalam	108	764
 ottweiler	494	72
 ouanderama-dioulasso	86	-44
 pachmarhi	225	784
-padua	454	119
-panjim	155	738
+padua	454	119	4	8
+padua	51	-751	-20	-20
+panjim	155	738	22	22
+panjim	440	814	24	24
 paralía	382	217
 paris 12e arrondissement	488	24
 peal de becerro	379	-31
@@ -513,7 +535,8 @@ phxrt xe li sabeth	-340	256
 phú thương	211	1058
 piedimonte matese	414	144
 pimpari cinca'oyara	186	738
-pionerskiy	550	202
+pionerskiy	550	202	8	8
+pionerskiy	612	629	20	20
 piranguçu	-225	-455
 pirojpur	226	900
 poblacion	144	1210
@@ -549,7 +572,8 @@ romny	507	335
 rosalie	154	-613
 roseburg	432	-1233
 rosà	457	118
-runaway bay	185	-773
+runaway bay	185	-773	-20	-20
+runaway bay	-279	1534	40	40
 ry	561	98
 rāmkola	269	838
 rāni khera	287	770
@@ -564,7 +588,8 @@ salesópolis	-235	-458
 samsula-spruce creek	290	-811
 san antoniyo	294	-985
 san francisco tetlanohcan	193	-982
-san jeronimo	64	-757
+san jeronimo	64	-757	-20	-20
+san jeronimo	151	-902	-24	-24
 san jose agua azul	205	-1007
 san leone mose	373	136
 san luis del palmar	-275	-586
@@ -576,7 +601,10 @@ sangre grande	106	-611
 sanitiyago de losi kabalerosi	195	-707
 sant'antonio	452	108
 santa elena de uairen	46	-611
-santa isabel	-233	-462
+santa isabel	-233	-462	-12	-12
+santa isabel	326	-1156	-32	-28
+santa isabel	180	-664	-16	-16
+santa isabel	33	-750	-20	-20
 santa rita do araguaia	-173	-532
 santiago de las vegas	230	-824
 santo ângelo	-283	-543
@@ -585,7 +613,8 @@ sao sebastiao do alto	-220	-421
 saraqib	359	368
 sarna	323	756
 satan	425	1301
-savage	448	-933
+savage	448	-933	-24	-20
+savage	391	-768	-20	-16
 saña	-69	-796
 schulzendorf	524	136
 schwarzenberg	505	128

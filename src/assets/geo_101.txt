@@ -20,7 +20,8 @@ alcalde diaz	91	-796
 aleşd	471	224
 alfonso castaneda	158	1213
 aljir	367	31
-alton	389	-902
+alton	389	-902	-24	-20
+alton	511	-10	0	4
 amancio	208	-776
 amberg	494	119
 amilly	480	28
@@ -166,9 +167,11 @@ crnici	431	179
 croulebarbe	488	24
 csorvás	466	208
 cuatro cienegas de carranza	270	-1021
-curug	-63	1066
+curug	-63	1066	28	28
+curug	455	201	4	8
 cuímba	-61	146
-dali	256	1002
+dali	256	1002	32	32
+dali	350	334	8	12
 damaska	335	363
 dammartin-en-goele	491	27
 damāvand	357	521
@@ -243,7 +246,8 @@ götzis	473	96
 gümüşhacıköy	409	352
 ha k'uo-shih	200	1103
 haidarabadi	254	684
-hajdarabad	174	785
+hajdarabad	174	785	22	22
+hajdarabad	254	684	20	20
 hallsberg	591	151
 hanchow-fu	303	1202
 harji	253	729
@@ -268,7 +272,8 @@ idappadi	116	778
 ijuí	-284	-539
 ilha de itamaraca	-77	-348
 incshon	375	1267
-indiana	406	-792
+indiana	406	-792	-20	-16
+indiana	-222	-513	-12	-12
 inseno	81	385
 iporá	-164	-511
 isafjoerdur	661	-231
@@ -405,7 +410,8 @@ mongu	-152	231
 montcada i reixac	415	22
 monte alegre de minas	-189	-489
 montevídeó	-349	-562
-montijo	387	-90
+montijo	387	-90	0	4
+montijo	389	-66	4	8
 morahalom	462	199
 mosouli	363	431
 mount royal	521	-1067
@@ -538,7 +544,8 @@ salto de pirapora	-236	-476
 san bartolomé atlatlahuca	191	-996
 san francisco tesistán	208	-1035
 san jose de las matas	193	-709
-san manuel	170	1216
+san manuel	170	1216	32	32
+san manuel	153	-879	-24	-24
 san martin caltenco	189	-978
 san martino di lupari	457	119
 san mateo atenco	193	-995
@@ -592,7 +599,8 @@ south beach	406	-741
 south miami heights	256	-804
 sovata	466	251
 sovetskaya	448	412
-spencer	431	-951
+spencer	431	-951	-24	-20
+spencer	422	-720	-20	-16
 spresiano	458	123
 st. michiel	121	-690
 standerton	-269	292
@@ -618,7 +626,8 @@ tavazzano	453	94
 tebriz	381	463
 tehnchzhou	351	1172
 teresópolis	-224	-430
-terra nova	-124	-407
+terra nova	-124	-407	-12	-12
+terra nova	492	-1232	-32	-28
 tholur	106	761
 thủ đức	108	1068
 tilarán	105	-850
@@ -682,7 +691,10 @@ warsop	532	-12
 west elsdon	418	-877
 white settlement	328	-975
 willebroek	511	44
-winchester	511	-13
+winchester	511	-13	0	4
+winchester	361	-1151	-32	-28
+winchester	392	-782	-20	-16
+winchester	352	-861	-24	-20
 witney	518	-15
 wynyard	-410	1457
 xonacatlán	194	-995
@@ -777,7 +789,8 @@ zépréguhé	69	-64
 咸阳市	343	1087
 川崎	355	1397
 昆明	250	1027
-海得拉巴	174	785
+海得拉巴	174	785	22	22
+海得拉巴	254	684	20	20
 深セン市	225	1141
 潍坊	367	1191
 烟台市	375	1214

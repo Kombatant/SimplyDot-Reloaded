@@ -38,7 +38,9 @@ azatan	407	438
 bad staffelstein	501	110
 badeggi	91	61
 bagru	268	755
-baki	-76	1108
+baki	-76	1108	28	28
+baki	99	434	12	12
+baki	404	499	16	16
 balatonalmadi	470	180
 banigbé	66	27
 barf anbar	330	502
@@ -47,10 +49,15 @@ barton upon humber	537	-4
 batavuia	-62	1068
 bayt furik	322	353
 beacon square	282	-828
-beaumont	301	-941
+beaumont	301	-941	-24	-20
+beaumont	339	-1170	-32	-28
+beaumont	458	31	4	8
+beaumont	534	-62	0	4
+beaumont	534	-1134	-28	-24
 belas	388	-93
 bell ville	-326	-627
-bellavista	-71	-766
+bellavista	-71	-766	-20	-20
+bellavista	204	-1036	-24	-24
 bellbowrie	-276	1529
 beltangadi	130	753
 ben thuy	186	1057
@@ -213,17 +220,20 @@ hannō	359	1393
 hathras	276	781
 hechi	247	1081
 hekimhan	388	379
-helena	466	-1120
+helena	466	-1120	-28	-24
+helena	333	-868	-24	-20
 heris	382	471
 hermantown	468	-922
 hessisch oldendorf	522	92
-hidden valley	511	-1141
+hidden valley	511	-1141	-28	-24
+hidden valley	392	-848	-20	-16
 highland heights	416	-815
 holešov	493	176
 holmen	440	-913
 homagama	68	800
 hongkou	312	1215
-howrah	226	883
+howrah	226	883	22	22
+howrah	-429	1474	44	40
 hoyland nether	535	-14
 huamuxtitlán	178	-986
 huichou-fu	231	1144
@@ -250,7 +260,8 @@ iztapalapan	194	-991
 jagadapatnam	100	792
 janów lubelski	507	224
 jesup	316	-819
-jesús maría	220	-1023
+jesús maría	220	-1023	-24	-24
+jesús maría	-310	-641	-12	-12
 jiang men	226	1131
 jimaní	185	-719
 jinjing	246	1186
@@ -406,7 +417,9 @@ nedumpana	89	767
 nedumpura	107	763
 negril	183	-783
 neikianghsien	296	1051
-nelson	-413	1733
+nelson	-413	1733	52	48
+nelson	538	-22	0	4
+nelson	495	-1173	-32	-28
 newbridge	517	-31
 nharêa	-115	170
 ni'u iyarka siti	407	-740
@@ -417,7 +430,8 @@ niu yue shi	407	-740
 noblesville	400	-860
 nongpoh	259	919
 north college hill	392	-846
-north haven	414	-729
+north haven	414	-729	-20	-16
+north haven	-348	1385	42	38
 north miami beach	259	-802
 norīa	325	748
 nov	402	694
@@ -434,14 +448,17 @@ okromodou	54	-57
 omva	550	734
 oras	121	1254
 ostankinskiy	558	376
-ostrov	573	284
+ostrov	573	284	12	12
+ostrov	503	129	4	8
+ostrov	441	274	8	12
 ostrow mazowiecka	528	219
 ouargla	319	53
 ovada	446	86
 pak tin estate	223	1142
 palangue	143	1208
 pallini	380	239
-palma	396	27
+palma	396	27	4	8
+palma	-214	-423	-12	-12
 panindicuaro	200	-1018
 pao-shan-hsien	314	1215
 parede	387	-94
@@ -452,7 +469,8 @@ paya lebar	14	1039
 pazarcık	375	373
 pchenjanas	390	1258
 pedra branca do amapari	8	-519
-pelham	333	-868
+pelham	333	-868	-24	-20
+pelham	427	-713	-20	-16
 pendang	60	1005
 pervari	379	425
 petropavl	549	692
@@ -477,7 +495,9 @@ porto príncipe	185	-723
 pottōr	106	762
 preiļi	563	267
 project 6	147	1210
-punta gorda	269	-820
+punta gorda	269	-820	-20	-16
+punta gorda	103	-714	-16	-16
+punta gorda	161	-888	-24	-24
 puyang chengguanzhen	357	1150
 pūndri	298	766
 quan nam	108	1067
@@ -507,7 +527,8 @@ rongjiang	266	1012
 royal kunia	214	-1580
 rybnik	501	185
 ryuo	356	1385
-sabanagrande	108	-748
+sabanagrande	108	-748	-20	-20
+sabanagrande	138	-873	-24	-24
 saint clairsville	401	-809
 saint-pierre-de-feric	437	72
 saint-vaast	505	42
@@ -552,7 +573,8 @@ shang-ch’in	344	1157
 shangyu	300	1209
 shanhecun	457	1286
 shawnessy	509	-1141
-shelton	413	-731
+shelton	413	-731	-20	-16
+shelton	472	-1231	-32	-28
 shen-chen	225	1141
 shido	343	1342
 shizhjazhuan	380	1145
@@ -666,13 +688,15 @@ vise	507	57
 vokhtoga	588	411
 vysokovsk	563	366
 vĩnh yên	213	1056
-waikiki	213	-1578
+waikiki	213	-1578	-40	-40
+waikiki	-323	1158	32	32
 wankyi	77	-21
 wanqiao zhen	258	1001
 warden	-279	290
 weddington	350	-808
 weil am rhein	476	76
-wembley	516	-3
+wembley	516	-3	0	4
+wembley	-319	1158	32	32
 wenjiang	284	1046
 wiernsheim	489	88
 wilhelmshaven	535	81

@@ -16,7 +16,8 @@ ahmadpur	187	769
 aizu-wakamatsu	375	1399
 ajiki	358	1402
 akiéni	-12	139
-aksu	520	769
+aksu	520	769	20	20
+aksu	401	380	12	12
 al hurshah	328	127
 al matlin	372	100
 al mavsil al dzhadidakh	363	431
@@ -24,7 +25,8 @@ al qanatir al khayriyah	302	311
 alard	355	511
 alba iulia	461	236
 algermissen	523	100
-alhambra	335	-1121
+alhambra	335	-1121	-28	-28
+alhambra	341	-1181	-32	-28
 alphen aan den rijn	521	47
 alpiarça	393	-86
 ambositra	-205	472
@@ -113,7 +115,8 @@ cerkezkoey	413	280
 ch'ao-chou	237	1166
 chaeryŏng-ŭp	384	1256
 chamba	326	761
-chambly	455	-733
+chambly	455	-733	-20	-16
+chambly	492	22	4	8
 chandāpuram	82	774
 changle	367	1188
 channahon	414	-882
@@ -169,7 +172,9 @@ dois riachos	-94	-371
 dong-gyeong	357	1397
 donkamokam	259	927
 dornbirn	474	97
-downtown	535	-1135
+downtown	535	-1135	-28	-24
+downtown	213	-1579	-40	-40
+downtown	393	-766	-20	-16
 drean	367	78
 dubayy	251	553
 dubreka	98	-135
@@ -182,8 +187,10 @@ ecka	453	204
 eichstaett	489	112
 eimsbüttel	536	100
 ekibastuz	517	753
-el dorado	332	-927
-elmhurst	407	-739
+el dorado	332	-927	-24	-20
+el dorado	67	-616	-16	-16
+elmhurst	407	-739	-20	-16
+elmhurst	419	-879	-24	-20
 emiliano zapata (santo domingo)	196	-998
 enriquillo	179	-712
 es senia	356	-6
@@ -234,7 +241,14 @@ haapajaervi	638	253
 hablah	322	350
 habra	228	887
 hacilar	386	355
-hamilton	433	-798
+hamilton	433	-798	-20	-16
+hamilton	-378	1753	52	48
+hamilton	558	-40	0	4
+hamilton	-377	1420	44	40
+hamilton	-274	1531	40	40
+hamilton	341	-880	-24	-20
+hamilton	492	-1230	-32	-28
+hamilton	323	-648	-16	-12
 hamina	606	272
 hammerfest	707	237
 hartlepool	547	-12
@@ -353,7 +367,8 @@ liesti	456	275
 liliha - kapalama	213	-1579
 limburgerhof	494	84
 limena	455	118
-linëvo	545	834
+linëvo	545	834	28	28
+linëvo	509	448	12	12
 lipsko	512	216
 londar	515	-1
 loutráki	380	230
@@ -363,7 +378,8 @@ luduş	465	241
 lueshun	388	1213
 macalong	160	1207
 machhlishahr	257	824
-madras	446	-1211
+madras	446	-1211	-32	-28
+madras	131	803	22	22
 madrido	404	-37
 maetinga	-147	-415
 mahallat	339	505
@@ -372,7 +388,9 @@ maiu-ming	217	1109
 majano	462	131
 makakilo city	213	-1581
 malanpur	264	783
-mango	228	862
+mango	228	862	22	22
+mango	104	5	0	0
+mango	280	-823	-20	-16
 manjhanpur	255	814
 mankhul	252	553
 manningtree	519	11
@@ -389,7 +407,8 @@ matinkylä	602	247
 matwla	-260	325
 maşīrah	207	589
 mbalmayo	35	115
-mcgregor	266	-819
+mcgregor	266	-819	-20	-16
+mcgregor	314	-974	-24	-20
 meerbeke	508	40
 mehraban	381	471
 mehrābād	357	519
@@ -461,7 +480,10 @@ ozherel'ye	548	383
 p'u-t'ien	254	1190
 pacifico	404	-37
 pale	438	186
-palermo	381	134
+palermo	381	134	4	8
+palermo	-346	-584	-12	-12
+palermo	29	-754	-20	-20
+palermo	394	-1215	-32	-28
 palladam	110	773
 pando	-347	-560
 pančevo	449	206
@@ -636,7 +658,8 @@ thekkumkara	103	762
 thi tran na duong	217	1070
 thi tran viet quang	224	1048
 thiệu hưng	300	1206
-thornhill	438	-794
+thornhill	438	-794	-20	-16
+thornhill	515	-32	0	4
 thu gjuc	108	1068
 tidāvūr	115	787
 timashyovsk	456	389

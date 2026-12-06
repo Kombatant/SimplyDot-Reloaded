@@ -55,7 +55,8 @@ beebe	351	-919
 bel air rivière sèche	-203	577
 berleno	525	134
 betim	-200	-442
-betong	14	1115
+betong	14	1115	32	32
+betong	58	1011	28	28
 bexbach	493	73
 bezenchuk	530	494
 bhavani	114	777
@@ -136,7 +137,8 @@ ciudad melchor múzquiz	279	-1015
 clanwilliam	-322	189
 clark	406	-743
 claver	96	1257
-clearfield	411	-1120
+clearfield	411	-1120	-28	-24
+clearfield	410	-784	-20	-16
 colbún	-357	-714
 colônia	509	70
 congkinga	296	1066
@@ -151,7 +153,9 @@ curacaví	-334	-711
 cutler bay	256	-803
 daegu kong-hek-chhi	359	1286
 daga	271	899
-damascus	335	363
+damascus	335	363	12	12
+damascus	393	-772	-20	-16
+damascus	454	-1225	-32	-28
 damashq	335	363
 danguira	57	-38
 dar el beida	367	32
@@ -164,7 +168,8 @@ dellys	369	39
 demirci	390	287
 dimtu	69	381
 dipalpur	307	737
-doncaster	535	-11
+doncaster	535	-11	0	4
+doncaster	-378	1451	44	40
 dorāha	308	760
 doverlândia	-167	-523
 downtown fredericton	460	-666
@@ -209,7 +214,8 @@ georgiyevsk	441	435
 ghugus	199	791
 giánnouli	397	224
 glenside	401	-752
-gloucester	454	-756
+gloucester	454	-756	-20	-16
+gloucester	519	-22	0	4
 gonaté	69	-62
 gordonvale	-171	1458
 gorleston-on-sea	526	17
@@ -261,7 +267,9 @@ itaguatins	-58	-475
 itaiçaba	-47	-378
 itō	350	1391
 jacareacanga	-62	-578
-jackson	323	-902
+jackson	323	-902	-24	-20
+jackson	398	-749	-20	-16
+jackson	435	-1108	-28	-24
 jagannāthpur	222	856
 james city	351	-770
 jamirdia	243	904
@@ -286,7 +294,8 @@ kalārdasht	365	512
 kamien pomorski	540	148
 kampung simpang renggam	18	1033
 kanahooka	-345	1508
-kano	120	85
+kano	120	85	4	4
+kano	345	1356	36	36
 kanpwr	265	803
 kanwala	303	768
 kara-kul'	416	727
@@ -339,7 +348,9 @@ kölle	509	70
 kīkāna	124	751
 kīānābād	295	525
 l'alcora	401	-2
-la carlota	104	1229
+la carlota	104	1229	32	32
+la carlota	377	-49	4	8
+la carlota	-334	-633	-12	-12
 la cite-limoilou	468	-712
 la gloria	86	-738
 la grand-croix	455	46
@@ -412,7 +423,9 @@ moscardó	404	-37
 moulay driss zerhoun	341	-55
 mullsjoe	579	139
 myllypuro	602	251
-mérida	210	-896
+mérida	210	-896	-24	-24
+mérida	86	-712	-16	-16
+mérida	389	-63	4	8
 māndalgarh	252	751
 mīt ghamr	307	313
 nai-ledri	232	822
@@ -440,7 +453,8 @@ nāsriganj	251	843
 ocoee	286	-815
 oleksiyivka	500	362
 olovyannaya	509	1156
-orange city	289	-813
+orange city	289	-813	-20	-16
+orange city	430	-961	-24	-20
 oranjeville	-270	282
 osinovo	559	489
 osnabrueck	523	81
@@ -484,7 +498,9 @@ ponte sasso	438	131
 port augusta	-325	1378
 porte saint-denis	489	24
 portomaggiore	447	118
-portsmouth	508	-11
+portsmouth	508	-11	0	4
+portsmouth	368	-763	-20	-16
+portsmouth	156	-615	-16	-16
 potim	-228	-453
 prachuap khiri khan	118	998
 presidente epitacio	-218	-521
@@ -497,7 +513,8 @@ qaryat sulūq	317	203
 qing yang zhen	248	1186
 qingshuping	274	1120
 qorasuv	407	729
-quintana	404	-36
+quintana	404	-36	4	8
+quintana	-221	-503	-12	-12
 radcliff	378	-859
 radolfzell	477	90
 rangāpāra	268	927
@@ -550,7 +567,8 @@ santiago tianguistenco de galeana	192	-995
 santo antonio do retiro	-153	-426
 sao miguel do couto	413	-85
 sao pedro da agua branca	-51	-484
-sao roque	-235	-471
+sao roque	-235	-471	-12	-12
+sao roque	327	-169	0	4
 sarayi	537	410
 sars	566	571
 sascut	462	271
@@ -582,7 +600,9 @@ soeke	377	274
 sokołów podlaski	524	223
 son roca	396	26
 songshu	349	1061
-sparta	410	-746
+sparta	410	-746	-20	-16
+sparta	371	224	8	12
+sparta	439	-908	-24	-20
 staraya mayna	546	489
 starcevo	448	207
 starý lískovec	492	166
@@ -670,7 +690,8 @@ vellūr	86	768
 viena	482	164
 vihari	300	724
 villa maría	-324	-632
-villa nueva	145	-906
+villa nueva	145	-906	-24	-24
+villa nueva	-324	-632	-12	-12
 villach-innere stadt	466	138
 vilsbiburg	485	124
 vitré	481	-12

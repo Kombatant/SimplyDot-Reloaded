@@ -60,7 +60,8 @@ beilen	529	65
 belcesti	473	271
 belogradchik	436	227
 belyayevka	514	564
-belyy yar	613	732
+belyy yar	613	732	20	20
+belyy yar	536	914	28	28
 ben	325	507
 benedito leite	-72	-446
 benin by	63	56
@@ -113,7 +114,8 @@ caiua	-218	-520
 camp pendleton south	332	-1174
 campos de júlio	-139	-591
 capo d'orlando	381	147
-caracol	-93	-433
+caracol	-93	-433	-12	-12
+caracol	-220	-570	-16	-16
 carnaubais	-53	-368
 carrieres-sous-poissy	489	20
 carta	465	258
@@ -178,13 +180,15 @@ emba	348	324
 emkhuze	-276	320
 envira	-74	-700
 everton hills	-274	1530
-fairview park	225	1140
+fairview park	225	1140	32	32
+fairview park	414	-819	-20	-16
 farkhar	366	699
 farrokhābād	357	509
 feira	409	-85
 felahiye	391	356
 fokvaros	-339	184
-franklin park	419	-879
+franklin park	419	-879	-24	-20
+franklin park	406	-801	-20	-16
 fraser heights	492	-1228
 fulnek	497	179
 fuzhou	261	1193
@@ -199,14 +203,16 @@ gelendzhik	446	381
 gjat chau	312	1075
 glanerbrug	522	70
 glenrothes	562	-32
-gonzález	228	-984
+gonzález	228	-984	-24	-24
+gonzález	84	-734	-20	-20
 gorgota	448	261
 gornji milanovac	440	205
 goryachevodskiy	440	431
 gotvand	322	488
 gracanica	447	183
 grand cay	272	-783
-grimsby	536	-1
+grimsby	536	-1	0	4
+grimsby	432	-796	-20	-16
 großbeeren	524	133
 guanajuato	210	-1013
 guntakal	152	774
@@ -238,7 +244,8 @@ hryhoriopol	472	293
 hsü-ch’ang	340	1139
 hu shan jie dao	302	1212
 huafla	66	-58
-hudson	412	-814
+hudson	412	-814	-20	-16
+hudson	450	-928	-24	-20
 hurlingham	-346	-586
 hòng-ciŭ	303	1202
 hörstel	523	76
@@ -432,7 +439,8 @@ oisterwijk	516	52
 oistins	131	-595
 okayama	346	1339
 oktyabr'sk	532	487
-olbia	409	95
+olbia	409	95	4	8
+olbia	369	307	12	12
 old trafford	535	-23
 olsztynek	536	203
 onguday	507	861
@@ -509,7 +517,10 @@ sakaouo	65	-57
 sakaridani	343	1329
 salon	260	815
 salto	-232	-473
-san clemente	334	-1176
+san clemente	334	-1176	-32	-28
+san clemente	-355	-715	-12	-16
+san clemente	-137	-762	-20	-20
+san clemente	394	-24	4	8
 san martín jilotepeque	148	-908
 san miguel de tucuman	-268	-652
 san miguel topilejo	192	-991
@@ -558,9 +569,11 @@ south san francisco	377	-1224
 spanish lake	388	-902
 st. george parish	171	-618
 stonegate-queensway	436	-795
-stoughton	421	-711
+stoughton	421	-711	-20	-16
+stoughton	429	-892	-24	-20
 strogino	558	374
-sturgis	418	-854
+sturgis	418	-854	-20	-16
+sturgis	444	-1035	-28	-24
 stuttgart muehlhausen	488	92
 suciu de sus	474	240
 sunan	392	1257
@@ -603,14 +616,16 @@ túxpam de rodríguez cano	210	-974
 týrnavos	397	223
 tētyan	364	1274
 tīkri khurd	288	771
-umarkot	254	697
+umarkot	254	697	20	20
+umarkot	197	822	22	22
 umberto i	-309	-613
 umm al arānib	261	147
 unión de reyes	228	-815
 urumi city	438	876
 uzès	440	44
 vaghodia	223	734
-valenza	450	86
+valenza	450	86	4	8
+valenza	420	-86	0	4
 vallam	107	791
 valletta	359	145
 vama	476	257
@@ -626,12 +641,14 @@ vila prudente	-236	-466
 vilholi	199	737
 villa cañás	-340	-616
 villa yapacaní	-174	-638
-villarrica	-393	-722
+villarrica	-393	-722	-12	-16
+villarrica	-257	-564	-12	-12
 villemur-sur-tarn	439	15
 voronej	517	392
 văcăreşti	448	255
 warnbro	-323	1157
-warsaw	522	210
+warsaw	522	210	4	8
+warsaw	412	-859	-20	-16
 westhausen	489	102
 wieluń	512	186
 wismar	539	115

@@ -36,10 +36,13 @@ aras-asan	89	1263
 arconate	455	88
 ardatov	552	431
 aristobulo del valle	-271	-549
-arouca	409	-82
+arouca	409	-82	0	4
+arouca	106	-613	-16	-16
 arroyito	-314	-631
 asheboro	357	-798
-astorga	-232	-517
+astorga	-232	-517	-12	-12
+astorga	425	-61	4	8
+astorga	69	1255	32	32
 attimarappatti	87	781
 ayvalik	393	267
 az zaynīyah qiblī	258	327
@@ -54,12 +57,15 @@ ballarat	-376	1438
 ban na hy	196	1045
 banfield	-347	-584
 banka	249	869
-bannockburn	561	-39
+bannockburn	561	-39	0	4
+bannockburn	-380	1442	44	40
 bannūr	123	769
 barreiros	-88	-352
 barysh	536	471
-batalha	-40	-421
-beausoleil	437	74
+batalha	-40	-421	-12	-12
+batalha	397	-88	0	4
+beausoleil	437	74	4	8
+beausoleil	463	-646	-16	-12
 bellefontaine neighbors	387	-902
 bercy	488	24
 berezan	503	315
@@ -67,7 +73,9 @@ berlīne	525	134
 berrotarán	-324	-644
 bethamangala	130	783
 betheny	493	41
-beverly hills	341	-1184
+beverly hills	341	-1184	-32	-28
+beverly hills	425	-832	-20	-16
+beverly hills	-339	1511	44	40
 bi lu xi	509	43
 bijeraghogarh	240	806
 bindki	260	806
@@ -82,7 +90,8 @@ borgholzhausen	521	83
 borgomanero	457	85
 borpukhuri	260	928
 bourg-la-reine	488	23
-bridlewood	453	-759
+bridlewood	453	-759	-20	-16
+bridlewood	509	-1141	-28	-24
 brotas de macaubas	-120	-426
 brushy creek	305	-977
 budapest xii. keruelet	475	190
@@ -137,11 +146,13 @@ clondalkin	533	-64
 codajas	-38	-621
 college	649	-1478
 compiègne	494	28
-conway	351	-924
+conway	351	-924	-24	-20
+conway	338	-790	-20	-16
 copainalá	171	-932
 countesthorpe	526	-11
 couzeix	459	12
-cranford	407	-743
+cranford	407	-743	-20	-16
+cranford	515	-4	0	4
 călineşti	448	250
 dakbayan sa manila	146	1210
 damama	264	501
@@ -159,7 +170,9 @@ doun yay	108	1044
 drăguţeşti	450	232
 dubovskoye	474	428
 dunnville	429	-796
-durham	360	-789
+durham	360	-789	-20	-16
+durham	548	-16	0	4
+durham	396	-1218	-32	-28
 dutse	118	93
 déhli	287	772
 dŭstí	373	687
@@ -169,21 +182,26 @@ eghezee	506	49
 eisleben lutherstadt	515	115
 el granada	375	-1225
 elassóna	399	222
-ellerslie	-369	1748
+ellerslie	-369	1748	52	48
+ellerslie	534	-1135	-28	-24
 emkhomazi	-302	308
 ensisheim	479	74
-enterprise	360	-1152
+enterprise	360	-1152	-32	-28
+enterprise	313	-859	-24	-20
 entre folhas	-196	-422
-esmeraldas	10	-797
+esmeraldas	10	-797	-20	-20
+esmeraldas	-198	-443	-12	-12
 espirito santo do pinhal	-222	-467
 estcourt	-290	299
 euless	328	-971
 eupen	506	60
-eureka	408	-1242
+eureka	408	-1242	-32	-28
+eureka	385	-906	-24	-20
 evreux	490	12
 fairless hills	402	-749
 faridabado	284	773
-farnham	512	-8
+farnham	512	-8	0	4
+farnham	453	-730	-20	-16
 fazilpur	322	751
 fiddlesticks	434	-803
 focșani	457	272
@@ -245,7 +263,8 @@ horki	543	310
 horovice	498	139
 hosszupalyi	474	217
 hougang new town	14	1039
-howick	-295	302
+howick	-295	302	8	8
+howick	-369	1749	52	48
 hoàn kiếm	210	1059
 hu hxt	408	1117
 huong khe	182	1057
@@ -281,7 +300,8 @@ josé da penha	-63	-383
 juruti	-22	-561
 kabwl	345	692
 kadayanallur	91	773
-kadoma	347	1356
+kadoma	347	1356	36	36
+kadoma	-183	299	8	8
 kagal'nitskaya	469	401
 kahna nau	314	744
 kai-fêng fu	348	1143
@@ -355,7 +375,8 @@ lilonve	-140	338
 limache	-330	-713
 limbach-oberfrohna	509	128
 limeil-brevannes	487	25
-livorno	435	103
+livorno	435	103	4	8
+livorno	58	-552	-12	-12
 lodhīkheda	216	789
 lohārdagā	234	847
 lome	61	12
@@ -377,7 +398,9 @@ makabe	363	1401
 makole	463	157
 mambang di awan	43	1012
 mambulo	137	1230
-manatí	104	-750
+manatí	104	-750	-20	-20
+manatí	184	-665	-16	-16
+manatí	213	-769	-20	-16
 manaŭso	-31	-600
 mandalgarh	252	751
 mankato	442	-940
@@ -394,7 +417,9 @@ masdar city	244	546
 maserà di padova	453	119
 maslova pristan'	505	367
 mathba	223	900
-mayfield	559	-30
+mayfield	559	-30	0	4
+mayfield	367	-886	-24	-20
+mayfield	-329	1517	44	40
 mazarrón	376	-13
 mbanza kongo	-63	142
 mbuzhy-mai	-61	236
@@ -484,7 +509,9 @@ periyakkurichchi	115	795
 petrusburg	-291	254
 peña grande	405	-37
 phasi charoen	137	1004
-philadelphia	400	-752
+philadelphia	400	-752	-20	-16
+philadelphia	328	-891	-24	-20
+philadelphia	320	359	12	12
 phuc chau	261	1193
 phuoc hoa	121	1071
 phú quý	105	1089
@@ -494,7 +521,8 @@ plain city	413	-1121
 plainedge	407	-735
 pobé	70	27
 poddebice	519	190
-pokrovsk	483	372
+pokrovsk	483	372	8	12
+pokrovsk	615	1291	36	36
 pontinha	388	-92
 port hedland	-203	1186
 port of spain	107	-615
@@ -526,7 +554,8 @@ repalle	160	808
 rezh	574	614
 rhyl	533	-35
 ribeira grande	385	-287
-ribeirao	-85	-354
+ribeirao	-85	-354	-12	-12
+ribeirao	414	-86	0	4
 ridley park	399	-753
 rinconada	194	-966
 rio-de-zaneyro	-229	-432
@@ -604,7 +633,8 @@ shyqgw	419	-877
 siakakro	69	-32
 sidi rahhal	317	-75
 sierra vista southeast	315	-1102
-sinop	-119	-555
+sinop	-119	-555	-16	-16
+sinop	420	352	12	12
 sioux lookout	501	-919
 sironcha	188	800
 sittingbourne	513	7

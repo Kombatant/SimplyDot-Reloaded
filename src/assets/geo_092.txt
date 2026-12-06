@@ -7,7 +7,8 @@ acayucan	179	-949
 addisz-abeba	90	387
 adjarra	65	27
 adria	451	121
-aguadulce	368	-26
+aguadulce	368	-26	4	8
+aguadulce	82	-805	-20	-20
 aidamatana	536	-1135
 al aşābi‘ah	320	129
 al fallūjah	333	438
@@ -31,8 +32,10 @@ aracena	379	-66
 araguatins	-57	-481
 arasūr	111	771
 arbuzynka	479	313
-arcadia	341	-1180
-archidona	371	-44
+arcadia	341	-1180	-32	-28
+arcadia	272	-819	-20	-16
+archidona	371	-44	4	8
+archidona	-9	-778	-20	-20
 arco	459	109
 arenys de munt	416	25
 arhribs	368	43
@@ -40,7 +43,8 @@ aruanã	-149	-511
 aruja	-234	-463
 arwmchy	438	876
 as samū‘	314	351
-asadābād	348	481
+asadābād	348	481	14	14
+asadābād	349	711	18	18
 asasa	71	392
 asounsion	-253	-576
 atherstone	526	-15
@@ -121,7 +125,8 @@ casebrook	-435	1726
 caselle	454	118
 castel san giovanni	451	94
 catia la mar	106	-670
-cedar park	305	-978
+cedar park	305	-978	-24	-20
+cedar park	400	-752	-20	-16
 ceret	425	27
 chagoda	592	353
 chalk farm	515	-1
@@ -140,7 +145,8 @@ chuan qi	355	1397
 chung-wei	375	1052
 chwianjeou si	249	1186
 ciudad benito juárez	256	-1001
-ciudad bolivar	81	-635
+ciudad bolivar	81	-635	-16	-16
+ciudad bolivar	59	-760	-20	-20
 ciudad guzmán	197	-1035
 ciutat de goiânia	-167	-493
 ciòng-ciŭ	249	1186
@@ -149,7 +155,13 @@ coconut creek	263	-802
 codroipo	460	130
 colchani	-203	-669
 comstock northwest	423	-855
-concepcion	-368	-730
+concepcion	-368	-730	-12	-16
+concepcion	153	1207	32	32
+concepcion	104	-717	-16	-16
+concepcion	-234	-574	-12	-12
+concepcion	404	-36	4	8
+concepcion	99	-840	-24	-24
+concepcion	-119	-753	-20	-20
 coquimatlán	192	-1038
 coral terrace	257	-803
 corigliano scalo	396	165
@@ -239,7 +251,9 @@ hamden	414	-729
 hancheum	303	1202
 haokou	291	1078
 hap-pui-chhi	319	1173
-happy valley	454	-1225
+happy valley	454	-1225	-32	-28
+happy valley	223	1142	32	32
+happy valley	-351	1385	42	38
 hard	475	97
 haringhata	230	886
 haripad	93	765
@@ -317,12 +331,17 @@ katzrin	330	357
 kavaklidere	399	329
 kavasaki	355	1397
 kayao	-121	-771
-kenilworth	523	-16
+kenilworth	523	-16	0	4
+kenilworth	407	-743	-20	-16
 kerkera	369	66
 kiangtu	324	1194
 kilbirnie	558	-47
 kilimatinde	-58	350
-kingston	180	-768
+kingston	180	-768	-20	-20
+kingston	442	-765	-20	-16
+kingston	-277	1531	40	40
+kingston	-430	1473	44	40
+kingston	-291	1680	48	44
 kireka	3	326
 kirensk	578	1081
 kithor	289	779
@@ -399,13 +418,18 @@ mamoudzou	-128	452
 manaws	-31	-600
 mandouri	108	8
 manjanādi	128	749
-mao	141	153
+mao	141	153	4	4
+mao	195	-711	-16	-16
+mao	399	43	4	8
 marabá	-54	-491
 maranding	79	1238
 marbletown	419	-741
 marcala	142	-880
 marcq-en-baroeul	507	31
-margate	514	14
+margate	514	14	0	4
+margate	262	-802	-20	-16
+margate	-309	304	8	8
+margate	-272	1531	40	40
 maria elena	-223	-697
 marilia	-222	-499
 marinha grande	397	-89
@@ -538,7 +562,8 @@ rebola	37	88
 redwood city	375	-1222
 reyhanabad	376	451
 ribera	375	133
-ridgefield	408	-740
+ridgefield	408	-740	-20	-16
+ridgefield	458	-1227	-32	-28
 rinkan	355	1394
 rio grande do piauí	-78	-431
 rio rancho	352	-1067
@@ -557,13 +582,16 @@ rāichūr	162	774
 rāīwāla bara	300	782
 sa ma la	532	501
 sadamitsu	340	1341
-saint johns	430	-846
+saint johns	430	-846	-20	-16
+saint johns	387	-903	-24	-20
+saint johns	-369	1748	52	48
 saint-etienne-de-montluc	473	-18
 saint-leu-la-forêt	490	22
 saint-louis-de-terrebonne	457	-738
 saint-mande	488	24
 salehieh	355	512
-sam	110	27
+sam	110	27	4	4
+sam	335	363	12	12
 samtse	269	891
 san antonio de pale	-14	56
 san francisco de borja	-121	-770
@@ -601,7 +629,8 @@ severoural’sk	602	600
 shaffa	105	123
 shahr-e sadra	298	525
 shangzhao	285	1179
-shefford	520	-3
+shefford	520	-3	0	4
+shefford	453	-726	-20	-16
 shui chuen o	224	1142
 shēnzhèn	225	1141
 si chiang mai	180	1026
@@ -624,7 +653,8 @@ stene	512	29
 stillwater	361	-971
 stockelsdorf	539	106
 stockton-on-tees	546	-13
-strathcona	493	-1231
+strathcona	493	-1231	-32	-28
+strathcona	535	-1135	-28	-24
 strawberry	379	-1225
 strzelno	526	182
 suchedniow	510	208
@@ -638,7 +668,8 @@ svetlograd	453	429
 são francisco de itabapoana	-213	-410
 são francisco do maranhão	-63	-429
 são josé do campestre	-63	-357
-são mamede	-69	-371
+são mamede	-69	-371	-12	-12
+são mamede	387	-91	0	4
 sāter	226	758
 săsciori	459	236
 sīlappādi	104	780
@@ -725,7 +756,9 @@ weitramsdorf	503	109
 weru	-67	1085
 west derby	534	-29
 west lawn	418	-877
-west point	336	-887
+west point	336	-887	-24	-20
+west point	411	-1121	-28	-24
+west point	414	-740	-20	-16
 west springs	511	-1142
 winder	340	-837
 wola	522	210
@@ -744,7 +777,8 @@ xuhui	312	1214
 xuân trùng	211	1053
 yakassé-attobrou	62	-37
 yamena	121	150
-yanggu	361	1158
+yanggu	361	1158	32	32
+yanggu	381	1280	36	36
 yapraklı	408	338
 yauya	-90	-773
 yellāreddi	182	780

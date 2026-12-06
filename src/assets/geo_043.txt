@@ -47,7 +47,9 @@ bai sha wa	340	716
 bairro da penha	-234	-463
 balaka	-150	350
 bale robe	71	400
-bali	226	883
+bali	226	883	22	22
+bali	59	100	4	4
+bali	343	1044	32	32
 ban xénô	167	1050
 bandar seri begawan	49	1149
 banyumas	-75	1093
@@ -85,7 +87,8 @@ borovsk	552	365
 botoroaga	441	255
 braives	506	51
 breña	-121	-771
-bridgeport	412	-732
+bridgeport	412	-732	-20	-16
+bridgeport	418	-877	-24	-20
 bridport	507	-28
 brodnica	533	194
 bronkso	408	-739
@@ -105,7 +108,9 @@ campos do jordão	-227	-456
 canalicchio	375	151
 caniço	327	-168
 carora	102	-701
-cartagena	104	-755
+cartagena	104	-755	-20	-20
+cartagena	376	-10	4	8
+cartagena	-336	-716	-12	-16
 casabianca	51	-751
 casarea	387	355
 castaños	268	-1014
@@ -180,7 +185,8 @@ ensley	305	-873
 er-rijad	247	467
 erin woods	510	-1140
 espartinas	374	-61
-evanston	420	-877
+evanston	420	-877	-24	-20
+evanston	512	-1141	-28	-24
 evry	486	24
 ezequiel montes	207	-999
 falciu	463	281
@@ -236,7 +242,8 @@ gīdolē	56	374
 hacienda blanca	171	-968
 hakuba	367	1379
 hamakita	348	1378
-hamburg	536	100
+hamburg	536	100	4	8
+hamburg	427	-788	-20	-16
 hargeysa	96	441
 harsūd	221	767
 haykw	200	1103
@@ -300,7 +307,8 @@ karlshuld	487	113
 kavali	149	800
 kebili	337	90
 kelishad va sudarjan	326	515
-kelvin grove	-403	1756
+kelvin grove	-403	1756	52	48
+kelvin grove	-274	1530	40	40
 kempten (allgaeu)	477	103
 khanzhou	303	1202
 khewra	326	730
@@ -334,17 +342,20 @@ labangan	79	1235
 lages	-278	-503
 laghws	65	34
 lagoa do barro do piaui	-85	-415
-lander	102	-667
+lander	102	-667	-16	-16
+lander	428	-1087	-28	-24
 lanuvio	417	127
 laranjal paulista	-230	-478
 laubach	505	90
-lebyazh’ye	553	665
+lebyazh’ye	553	665	20	20
+lebyazh’ye	600	294	12	12
 lermontov	441	430
 letcani	472	274
 levanger	637	113
 levice	482	186
 lim-ki-chhi	351	1183
-limay	146	1206
+limay	146	1206	32	32
+limay	490	17	4	8
 littlefield	339	-1023
 lobakuya	51	-63
 lubuklinggau	-33	1029
@@ -426,7 +437,8 @@ novaya balakhna	565	436
 nowy sacz	496	207
 nüziders	472	98
 n’gaous	356	56
-oakwood	529	-14
+oakwood	529	-14	0	4
+oakwood	406	-741	-20	-16
 ogura	365	1390
 ohligs	512	70
 ohringen	492	95
@@ -445,7 +457,8 @@ pakhai	226	1131
 pal lahara	214	852
 palanisettipatti	100	775
 palapag	125	1251
-para	55	-73
+para	55	-73	0	0
+para	-15	-485	-12	-12
 païta	-221	1664
 pechea	456	278
 peddanāyakkanpālaiyam	117	785
@@ -490,7 +503,8 @@ rosto de cão	377	-256
 rovinari	449	232
 roxel	520	75
 rusko	605	222
-sabaudia	413	130
+sabaudia	413	130	4	8
+sabaudia	-233	-516	-12	-12
 safita	348	361
 saiha	225	930
 saint-ambroise	489	24
@@ -498,7 +512,11 @@ saint-hippolyte	459	-740
 saint-loubes	449	-4
 saint-léonard	456	-736
 salgar	60	-760
-salisbury	511	-18
+salisbury	511	-18	0	4
+salisbury	357	-805	-20	-16
+salisbury	-348	1386	42	38
+salisbury	-276	1530	40	40
+salisbury	-178	311	8	8
 salto do lontra	-258	-533
 salug	81	1228
 salvador de bahia	-130	-385
@@ -515,8 +533,12 @@ sanary-sur-mer	431	58
 sandūr	151	765
 sant agustí	396	26
 santa ernestina	-215	-484
-santa fe	-316	-607
-santana	0	-512
+santa fe	-316	-607	-12	-12
+santa fe	357	-1059	-28	-24
+santa fe	294	-951	-24	-20
+santana	0	-512	-12	-12
+santana	464	215	8	12
+santana	328	-169	0	4
 sao felix da marinha	410	-86
 sao miguel do guama	-16	-475
 saray	405	497
@@ -526,7 +548,8 @@ sarıyahşi	390	338
 schwanewede	532	86
 schöppingen	521	72
 selb	502	121
-seminole	278	-828
+seminole	278	-828	-20	-16
+seminole	352	-967	-24	-20
 seng-to-chhi	307	1041
 shahrak-e ‘alā’īn	356	515
 shakargarh	323	752
@@ -535,7 +558,8 @@ shao guan shi	248	1136
 shayan	430	694
 shenkursk	621	429
 shih-men-shih	380	1145
-shima	290	1059
+shima	290	1059	32	32
+shima	343	1368	36	36
 shrirangapattana	124	767
 shurash	355	448
 shykaghw	419	-877
@@ -619,7 +643,8 @@ unjha	238	724
 urbs pulchri horizontis	-199	-439
 urupes	-212	-493
 valentín gómez farías	294	-1077
-valley center	332	-1170
+valley center	332	-1170	-32	-28
+valley center	378	-974	-24	-20
 varsak	370	307
 vedi	399	447
 vengou	280	1207
@@ -631,7 +656,8 @@ vohipaho	-236	475
 volokolamsk	560	360
 vomvai	191	729
 vosselaar	513	49
-vostochnyy	558	379
+vostochnyy	558	379	12	12
+vostochnyy	588	618	20	20
 vu han	306	1143
 vânători	457	272
 vānsada	208	734

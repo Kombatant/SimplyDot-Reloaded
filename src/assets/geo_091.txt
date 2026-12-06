@@ -2,7 +2,8 @@
 'ārdamatā	135	225
 a yun pa	134	1084
 aalsmeer	523	48
-abalak	155	63
+abalak	155	63	4	4
+abalak	581	686	20	20
 abba	53	152
 abiko	359	1400
 agrolândia	-274	-498
@@ -37,7 +38,8 @@ ayas	400	323
 aŭklando	-368	1748
 ba dan dao	11	1040
 ba sa long na	414	22
-bada	261	750
+bada	261	750	22	22
+bada	514	1099	36	36
 bahcelievler	410	289
 baileys crossroads	389	-771
 baishishan	436	1276
@@ -63,7 +65,8 @@ bayanan	144	1210
 bedevlya	480	237
 bedigoazon	66	-78
 beiwangli	386	1154
-belgrade	448	205
+belgrade	448	205	4	8
+belgrade	458	-1112	-28	-24
 belle vale	534	-29
 benina siti	63	56
 berching	491	114
@@ -126,7 +129,8 @@ cherthala	97	763
 chetouane	349	-13
 chiang-tu-hsien	324	1194
 chitato	-73	207
-chornomorske	455	327
+chornomorske	455	327	12	12
+chornomorske	466	309	8	12
 chosica	-119	-767
 chrudim	500	158
 chungju	370	1279
@@ -148,7 +152,8 @@ dachau	483	114
 daleville	313	-857
 dalny	389	1216
 damwâld	533	60
-dartmouth	447	-636
+dartmouth	447	-636	-16	-12
+dartmouth	504	-36	0	4
 darya khan marri	267	683
 dashahe	345	1166
 daugavpils	559	265
@@ -174,7 +179,9 @@ dry run	391	-843
 düdingen	468	72
 east rockaway	406	-737
 eastern passage	446	-635
-edgewater	420	-877
+edgewater	420	-877	-24	-20
+edgewater	290	-809	-20	-16
+edgewater	398	-1051	-28	-24
 einhausen	497	85
 el molar	407	-36
 el pueblo del rio de nuestra senora	341	-1182
@@ -212,7 +219,9 @@ gothara	281	758
 govardhan	275	775
 grace-berleur	506	55
 gramercy park	407	-740
-green valley	319	-1110
+green valley	319	-1110	-28	-28
+green valley	-339	1509	44	40
+green valley	393	-773	-20	-16
 greenway-chaplin	434	-803
 grevesmuehlen	539	112
 grosseto	428	111
@@ -285,7 +294,8 @@ khairī	226	804
 kharaghoda	232	717
 kharkov	500	363
 kheri nangal	294	770
-khor	479	1350
+khor	479	1350	40	40
+khor	246	748	22	22
 khum ansaong	111	1055
 kilattingal	87	768
 kinarut	58	1160
@@ -308,7 +318,8 @@ l'île-bizard–sainte-geneviève	455	-739
 la ferte-bernard	482	7
 la iguala	146	-885
 la pineda	411	12
-la rinconada	375	-60
+la rinconada	375	-60	4	8
+la rinconada	-146	-694	-20	-20
 la troncal	-24	-793
 lake havasu city	345	-1143
 lambayeque	-67	-799
@@ -337,7 +348,8 @@ lykovrysi	381	238
 lâm nghi	351	1183
 lâm-thong-chhī	320	1209
 léguevin	436	12
-madang	-52	1458
+madang	-52	1458	40	40
+madang	353	1028	32	32
 mahale	101	-66
 maiquetia	106	-670
 mandya	125	769
@@ -395,7 +407,9 @@ nasikeu	200	738
 naţanz	335	519
 ngaruawahia	-377	1752
 niederstetten	494	99
-nikolayevka	531	472
+nikolayevka	531	472	16	16
+nikolayevka	486	1348	40	40
+nikolayevka	541	451	12	12
 nilsiä	632	281
 niño jesús	404	-37
 none	449	75
@@ -411,7 +425,9 @@ nyimba	-146	308
 nānda	198	791
 nīsang	297	768
 o'fallon	388	-907
-oakland	378	-1223
+oakland	378	-1223	-32	-28
+oakland	410	-743	-20	-16
+oakland	352	-895	-24	-20
 olching	482	113
 olesnica	512	174
 omalur	117	780
@@ -427,7 +443,8 @@ palpalá	-243	-652
 pampas	-124	-749
 paranavaí	-231	-525
 pariyāram	121	753
-patra	382	217
+patra	382	217	8	12
+patra	250	878	22	22
 pattaya	129	1009
 pechino	399	1164
 pennsylvania avenue se	389	-770
@@ -456,7 +473,8 @@ purāini	251	870
 putra heights	30	1016
 pwsʼn	351	1290
 péronne	499	29
-pātan	277	853
+pātan	277	853	23	23
+pātan	239	721	22	22
 qing yang shi	357	1076
 qinting	347	1064
 qiongshan	200	1104
@@ -481,7 +499,8 @@ repelón	105	-751
 repy	501	143
 rio-de-žaneiro	-229	-432
 rognac	435	52
-romanovka	517	428
+romanovka	517	428	16	16
+romanovka	600	307	12	12
 royal palm beach	267	-802
 rublëvo	558	374
 russellville	353	-931
@@ -489,7 +508,8 @@ rāmgarh	236	855
 rāmsīn	250	725
 safapur	343	747
 sagauli	268	847
-saint cloud	456	-942
+saint cloud	456	-942	-24	-20
+saint cloud	282	-813	-20	-16
 saint-pierre-de-féric	437	72
 saint-étienne-de-montluc	473	-18
 sampla	288	768
@@ -523,18 +543,24 @@ sereflikochisar	389	335
 sertao	-280	-523
 setamai	391	1416
 setana	425	1399
-sevilla	374	-60
-seymour	390	-859
+sevilla	374	-60	4	8
+sevilla	43	-759	-20	-20
+seymour	390	-859	-20	-16
+seymour	-370	1451	44	40
 shalkar	480	489
-sheng de ya ge	-335	-706
+sheng de ya ge	-335	-706	-12	-16
+sheng de ya ge	327	-1172	-32	-28
+sheng de ya ge	195	-707	-16	-16
 shenyan	418	1234
-sheridan	448	-1070
+sheridan	448	-1070	-28	-24
+sheridan	451	-1234	-32	-28
 shibata	380	1393
 shijan'	326	1108
 shimen	291	1060
 shiukuan	248	1136
 sibassor	142	-162
-silver lake	341	-1183
+silver lake	341	-1183	-32	-28
+silver lake	341	-779	-20	-16
 simonesia	-201	-420
 sindou	107	-52
 sirazo	296	525
@@ -557,7 +583,8 @@ stoccholm	593	181
 strib	555	98
 stuokhuolms	593	181
 suan luang	137	1007
-sudbury	520	7
+sudbury	520	7	0	4
+sudbury	424	-714	-20	-16
 suket	246	760
 sumbuya	76	-120
 surabaya	-72	1128
@@ -587,7 +614,9 @@ tchaj-nan	230	1202
 telc	492	155
 tepeapulco	198	-986
 thap ha	336	1140
-thornton	399	-1050
+thornton	399	-1050	-28	-24
+thornton	-328	1516	44	40
+thornton	538	-19	0	4
 tianzhong	239	1206
 tierra amarilla	-275	-703
 tirunelaveli	87	777
@@ -641,7 +670,11 @@ waasmunster	511	41
 waltendorf	471	155
 wangaratta	-364	1463
 warskou	522	210
-washington	389	-770
+washington	389	-770	-20	-16
+washington	549	-15	0	4
+washington	455	92	4	8
+washington	371	-1135	-28	-24
+washington	407	-894	-24	-20
 wattens	473	116
 waukee	416	-939
 welchman hall	132	-596
@@ -649,7 +682,8 @@ wen-chou	280	1207
 west modesto	376	-1210
 west somerville/davis square	424	-711
 wetumpka	325	-862
-white oak	392	-846
+white oak	392	-846	-20	-16
+white oak	325	-949	-24	-20
 whitehorn	511	-1140
 winmalee	-337	1506
 wwsy	316	1203

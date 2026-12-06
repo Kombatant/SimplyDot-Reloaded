@@ -10,7 +10,8 @@ agalatovo	602	303
 ahamadabad	230	726
 ajaokuta	76	67
 ajdovscina	459	139
-akara	399	329
+akara	399	329	12	12
+akara	56	-2	0	0
 aklnd	-368	1748
 al mawsil al jadidah	363	431
 al-fāw	141	341
@@ -48,7 +49,12 @@ askarovo	533	585
 atatürk	392	429
 atequiza	204	-1031
 atima	149	-885
-aurora	397	-1048
+aurora	397	-1048	-28	-24
+aurora	418	-883	-24	-20
+aurora	440	-795	-20	-16
+aurora	-69	-390	-12	-12
+aurora	451	77	4	8
+aurora	133	1225	32	32
 aurora do pará	-21	-476
 avignon	439	48
 ayamé	56	-32
@@ -84,7 +90,9 @@ biyala	312	312
 biyalā	312	312
 blankenese	536	98
 bliss corner	416	-709
-bloomington	448	-933
+bloomington	448	-933	-24	-20
+bloomington	392	-865	-20	-16
+bloomington	341	-1174	-32	-28
 bodrī	220	821
 bogatoye	531	513
 bois-colombes	489	23
@@ -116,7 +124,9 @@ canuelas	-351	-588
 caramutan	159	1206
 castelo do piaui	-53	-416
 castle pines north	395	-1049
-castro	-248	-500
+castro	-248	-500	-12	-12
+castro	-425	-738	-12	-16
+castro	428	-76	4	8
 celjabinsk	552	614
 chalimbana	-154	287
 charters towers	-201	1463
@@ -158,7 +168,8 @@ dashkasan	405	461
 dataganj	280	794
 davrapada	188	731
 dealesville	-287	258
-decatur	398	-890
+decatur	398	-890	-24	-20
+decatur	338	-843	-20	-16
 delogožda	413	207
 diamantina	-182	-436
 dimāpur	259	937
@@ -187,7 +198,9 @@ east ballina	-289	1536
 east grand rapids	429	-856
 edelaid	-349	1386
 el campello	384	-4
-el paso	318	-1065
+el paso	318	-1065	-28	-24
+el paso	287	-179	0	4
+el paso	97	-737	-20	-20
 el putxet i el farró	414	21
 elewijt	510	45
 elghabra	166	-127
@@ -212,7 +225,8 @@ florentino ameghino	-348	-625
 floresta azul	-149	-397
 flöha	509	131
 fo tan	224	1142
-fort bragg	351	-790
+fort bragg	351	-790	-20	-16
+fort bragg	394	-1238	-32	-28
 fort wellington	64	-576
 fort-uehrt	327	-973
 fos-sur-mer	434	49
@@ -252,14 +266,16 @@ hashtgerd	360	507
 heishan	417	1221
 herculândia	-220	-504
 hermanni	602	250
-high wycombe	516	-7
+high wycombe	516	-7	0	4
+high wycombe	-319	1160	32	32
 hillcrest village	438	-794
 hinton	534	-1176
 hirobaba	364	1390
 hiroshu	231	1132
 hirschberg an der bergstraße	495	87
 hispanoamerica	405	-37
-holly springs	357	-788
+holly springs	357	-788	-20	-16
+holly springs	313	-900	-24	-20
 hong kong island	223	1142
 hsi-an	343	1089
 hsu-chia-t'ang	312	1214
@@ -344,7 +360,8 @@ lasko	462	152
 latacunga	-9	-786
 lawrence park south	437	-794
 leaside-bennington	437	-794
-leicester	526	-11
+leicester	526	-11	0	4
+leicester	422	-719	-20	-16
 lents	455	-1226
 leondárion	380	239
 lespezi	474	267
@@ -380,7 +397,13 @@ masul	363	431
 matabhanga	263	892
 maymana	359	648
 medgidia	442	283
-medina	411	-819
+medina	411	-819	-20	-16
+medina	-162	-415	-12	-12
+medina	211	-1016	-24	-24
+medina	89	1250	32	32
+medina	45	-733	-20	-20
+medina	450	-936	-24	-20
+medina	245	396	12	12
 medvezh'yegorsk	629	345
 mendes	-225	-437
 mexicopolis	194	-991
@@ -443,7 +466,8 @@ nyíradony	477	219
 obalende	64	34
 omdoerman	156	325
 ometepec	167	-984
-oneonta	425	-751
+oneonta	425	-751	-20	-16
+oneonta	339	-865	-24	-20
 orbassano	450	75
 orillia	446	-794
 osiedle henrykowskie	511	171
@@ -467,9 +491,11 @@ patnagarh	207	831
 peddaboddepalle	177	826
 pedrinhas	-112	-377
 pekino	399	1164
-pereiro	-60	-385
+pereiro	-60	-385	-12	-12
+pereiro	412	-87	0	4
 periya semur	114	777
-perry	325	-837
+perry	325	-837	-20	-16
+perry	418	-941	-24	-20
 peruvila	82	774
 perþ	-320	1159
 peskovka	590	524
@@ -527,8 +553,12 @@ sa dec	103	1058
 saanen	465	73
 sadikyuezi	439	816
 safidon	294	767
-saint joseph	398	-948
-saint peters	514	14
+saint joseph	398	-948	-24	-20
+saint joseph	421	-865	-20	-16
+saint joseph	154	-614	-16	-16
+saint peters	514	14	0	4
+saint peters	388	-906	-24	-20
+saint peters	168	-622	-16	-16
 saint-augustin-de-desmaures	467	-715
 saint-maur-des-fosses	488	25
 sainte-geneviève-des-bois	486	23
@@ -543,9 +573,15 @@ san josé de colinas	150	-883
 san martín cuautlalpan	193	-988
 san mateo huitzilzingo	192	-989
 san miguel panixtlahuaca	163	-974
-sanger	367	-1196
+sanger	367	-1196	-32	-28
+sanger	334	-972	-24	-20
 santa maria de jesus	145	-907
-santa rosa	143	1211
+santa rosa	143	1211	32	32
+santa rosa	384	-1227	-32	-28
+santa rosa	-366	-643	-12	-12
+santa rosa	-35	-800	-20	-20
+santa rosa	258	-1002	-24	-24
+santa rosa	121	-689	-16	-16
 santiagu di querétaro	206	-1004
 santo antonio do jacinto	-165	-402
 sao joao da madeira	409	-85
@@ -564,7 +600,10 @@ shi'an	306	1080
 si li na jia	341	748
 siana	343	1089
 sicuani	-143	-712
-sidney	403	-842
+sidney	403	-842	-20	-16
+sidney	486	-1234	-32	-28
+sidney	411	-1030	-28	-24
+sidney	-339	1512	44	40
 sieraków	527	161
 silchar part-x	248	928
 silivri	411	282
@@ -578,9 +617,11 @@ solenzo	122	-41
 sonargaon	236	906
 sophia	427	233
 sorada	198	844
-south gate	340	-1182
+south gate	340	-1182	-32	-28
+south gate	391	-766	-20	-16
 south horizons (estate)	222	1141
-southampton	509	-14
+southampton	509	-14	0	4
+southampton	422	-727	-20	-16
 so͘-chiu-chhī	313	1206
 spodnje hoče	465	156
 spring lake park	451	-932
@@ -594,7 +635,8 @@ suhum	60	-5
 sukagawa	373	1404
 sukhpar	232	696
 sumbe	-112	138
-sunbury	-376	1447
+sunbury	-376	1447	44	40
+sunbury	409	-768	-20	-16
 sunderland	549	-14
 suo wei tuo	-263	279
 suvani	191	847
@@ -654,7 +696,8 @@ tuy	140	1207
 tweed heads	-282	1535
 tápiószele	473	199
 týn nad vltavou	492	144
-tājpur	292	785
+tājpur	292	785	22	22
+tājpur	240	903	24	24
 tīr pul	346	613
 ubstadt-weiher	492	86
 ueruemqi-chhi	438	876

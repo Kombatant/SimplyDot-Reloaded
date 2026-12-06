@@ -19,7 +19,9 @@ al qāhirah	301	312
 alfredo chaves	-206	-407
 alingsås	579	125
 allschwil	476	75
-alpine	328	-1168
+alpine	328	-1168	-32	-28
+alpine	405	-1118	-28	-24
+alpine	304	-1037	-24	-20
 alsórákos	475	191
 alto alegre do pindaré	-37	-458
 amagi	334	1307
@@ -36,7 +38,8 @@ anyama	55	-41
 applewood	398	-1052
 ar rujbān	320	122
 aragona	374	136
-arak	341	497
+arak	341	497	14	14
+arak	256	842	22	22
 arataca	-153	-394
 araçagi	-69	-354
 arbaa laaounate	327	-82
@@ -80,7 +83,9 @@ başakşehir	411	288
 beilstein	490	93
 belluru	130	767
 belovo	544	863
-belén	-276	-670
+belén	-276	-670	-12	-12
+belén	178	-926	-24	-24
+belén	60	-729	-20	-20
 berbera	104	450
 berezivka	472	309
 berliin	525	134
@@ -130,7 +135,8 @@ catanduva	-211	-490
 caterham	513	-1
 cchin-cou	220	1087
 ceará	-37	-385
-cedral	-209	-493
+cedral	-209	-493	-12	-12
+cedral	238	-1007	-24	-24
 cendu	307	1041
 central moncton	461	-648
 centretown	454	-757
@@ -149,7 +155,10 @@ churapcha	620	1324
 cinkansé	111	0
 cittanova	384	161
 ciudad juarez	317	-1065
-clinton	388	-769
+clinton	388	-769	-20	-16
+clinton	418	-902	-24	-20
+clinton	411	-1121	-28	-24
+clinton	-239	1512	40	40
 coihueco	-366	-718
 comanesti	464	264
 commack	408	-733
@@ -188,7 +197,8 @@ doschatoye	554	421
 driekoppies	-257	316
 dubai	251	553
 dubasari	473	292
-dunedin	-459	1705
+dunedin	-459	1705	52	48
+dunedin	280	-828	-20	-16
 duxbury	420	-707
 dzhamshehdpur	228	862
 dāvūdābād	354	516
@@ -222,8 +232,11 @@ fernambucum	-81	-349
 fisksaetra	593	183
 forres	576	-36
 fort meade	391	-767
-francisco i. madero	258	-1033
-fremont	375	-1220
+francisco i. madero	258	-1033	-24	-24
+francisco i. madero	216	-1048	-28	-28
+fremont	375	-1220	-32	-28
+fremont	414	-965	-24	-20
+fremont	414	-831	-20	-16
 fu shun shi	419	1239
 fukuchiyama	353	1351
 furth	497	88
@@ -241,7 +254,8 @@ geldermalsen	519	53
 gerstetten	486	100
 gjan phuong	211	1057
 glashütten	502	84
-glen innes	-369	1749
+glen innes	-369	1749	52	48
+glen innes	-297	1517	44	40
 glücksburg	548	96
 goba	70	400
 golwayn	65	458
@@ -279,20 +293,23 @@ hošimina	108	1066
 hsin-hui-hsien	226	1131
 hulu langat	31	1018
 hummelsbüttel	536	100
-hydr abad	174	785
+hydr abad	174	785	22	22
+hydr abad	254	684	20	20
 hyrum	416	-1119
 i-ch’eng-chen	314	1198
 iereván	402	445
 ijohannesburg	-262	280
 imaricho-ko	333	1299
-independencia	-54	-403
+independencia	-54	-403	-12	-12
+independencia	189	-991	-24	-24
 indiantown	270	-805
 ipua	-204	-480
 itatinga	-231	-486
 itegem	511	47
 jacundá	-44	-491
 jand	334	720
-japura	-18	-666
+japura	-18	-666	-16	-16
+japura	-235	-526	-12	-12
 jenipapo de minas	-171	-423
 jiadingzhen jiedao	314	1212
 jiangtai	341	1044
@@ -321,12 +338,15 @@ karatina	-5	371
 karimangalam	123	782
 kariya	350	1370
 kars	406	431
-kew	-378	1450
+kew	-378	1450	44	40
+kew	515	-3	0	4
 kharod	217	826
 kharovsk	600	402
-khash	282	612
+khash	282	612	14	14
+khash	315	628	18	18
 khulays	222	393
-khāsh	282	612
+khāsh	282	612	14	14
+khāsh	315	628	18	18
 ki ep	505	305
 kingswood	515	-25
 kitob	391	669
@@ -436,8 +456,14 @@ mossley hill	534	-29
 mosula	363	431
 mothihari	266	849
 mount druitt	-338	1508
-mount pleasant	328	-799
-mount vernon	409	-738
+mount pleasant	328	-799	-20	-16
+mount pleasant	493	-1231	-32	-28
+mount pleasant	427	-879	-24	-20
+mount pleasant	-320	1158	32	32
+mount pleasant	511	-1141	-28	-24
+mount vernon	409	-738	-20	-16
+mount vernon	484	-1223	-32	-28
+mount vernon	383	-889	-24	-20
 mountain ash	517	-34
 mqsyqw syty	194	-991
 mremani	-123	445
@@ -461,7 +487,8 @@ nea michaniona	405	229
 nerang	-280	1533
 neufchateau	484	57
 nevada	378	-944
-new albany	383	-858
+new albany	383	-858	-20	-16
+new albany	345	-890	-24	-20
 nirobi	-13	368
 nishni-nowgorod	563	440
 nizhny tagil	579	600
@@ -484,7 +511,9 @@ nui-kong-su	296	1051
 nunoa	-334	-706
 nur-sultan	512	714
 nyvky	505	304
-oakdale	450	-930
+oakdale	450	-930	-24	-20
+oakdale	378	-1208	-32	-28
+oakdale	423	-738	-20	-16
 oberndorf bei salzburg	479	130
 oberschoeneweide	525	135
 odendaalsrus	-279	267
@@ -500,13 +529,15 @@ ovelgonne	533	84
 pader palwo	28	331
 paipa	58	-731
 palaiseau	487	22
-palmer	422	-723
+palmer	422	-723	-20	-16
+palmer	616	-1491	-36	-32
 pandhāna	217	762
 pansol	139	1212
 paraeis	489	23
 paris 14 observatoire	488	23
 pascoe vale	-377	1449
-pea ridge	384	-823
+pea ridge	384	-823	-20	-16
+pea ridge	365	-941	-24	-20
 pengpu	313	1214
 pereyaslovskaya	458	390
 phayuha khiri	155	1001
@@ -559,7 +590,8 @@ ruhabad	308	565
 ruqi	100	434
 rāmamangalam	99	765
 rāwalpindi	336	730
-sabaneta	62	-756
+sabaneta	62	-756	-20	-20
+sabaneta	88	-699	-16	-16
 sabinas	279	-1011
 saint louis	434	-846
 saint pierre du bois parish	495	-26
@@ -589,7 +621,8 @@ scunthorpe	536	-7
 selva alegre	-164	-715
 semaran'nk	-70	1104
 serro	-186	-434
-sharan	548	540
+sharan	548	540	20	20
+sharan	332	687	18	18
 sharypovo	555	892
 shunan	341	1318
 shāriqah	253	554
@@ -659,7 +692,8 @@ vigo	422	-87
 villa de san nicolas coatepec de las bateas	191	-994
 villa ángela	-276	-607
 villena	386	-9
-vista alegre	404	-37
+vista alegre	404	-37	4	8
+vista alegre	89	-797	-20	-20
 votkinsk	570	540
 vrhnika	460	143
 vuhledar	478	372
@@ -690,7 +724,8 @@ yoch'im-dong	404	1267
 yocón	150	-867
 yorktown	402	-855
 ytrebygda	603	53
-yungay	-371	-720
+yungay	-371	-720	-12	-16
+yungay	-91	-777	-20	-20
 yurgamysh	554	645
 zagazig	306	315
 zangguy	373	788

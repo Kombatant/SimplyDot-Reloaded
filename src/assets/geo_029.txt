@@ -20,7 +20,8 @@ altadena	342	-1181
 alto rio novo	-191	-410
 aluminio	-235	-473
 ampara	73	817
-an nāşirīyah	272	312
+an nāşirīyah	272	312	8	12
+an nāşirīyah	326	129	8	8
 ang thong	146	1005
 antoing	506	34
 anápolis	-163	-490
@@ -117,7 +118,8 @@ chaklasi	227	729
 chalco	412	-962
 chalfont st giles	516	-6
 changtan	307	1086
-chapel hill	359	-791
+chapel hill	359	-791	-20	-16
+chapel hill	-275	1530	40	40
 chasetown	527	-19
 chasŏng	415	1266
 chatswood	-338	1512
@@ -140,11 +142,19 @@ city beach	-319	1158
 ciudad serdán	190	-974
 clacton-on-sea	518	12
 cocorote	103	-688
-colchester	519	9
+colchester	519	9	0	4
+colchester	445	-731	-20	-16
 concepción de la sierra	-280	-555
-concordia	-314	-580
+concordia	-314	-580	-12	-12
+concordia	60	-759	-20	-20
+concordia	233	-1061	-28	-28
+concordia	258	-1031	-24	-24
+concordia	181	-631	-16	-16
+concordia	396	-977	-24	-20
 copainala	171	-932
-corinto	32	-763
+corinto	32	-763	-20	-20
+corinto	-184	-445	-12	-12
+corinto	125	-872	-24	-24
 coronel freitas	-269	-527
 cossato	456	82
 csongrád	467	201
@@ -181,7 +191,8 @@ el dorado hills	387	-1211
 elivala	124	765
 elk	538	224
 erlun	238	1204
-ermelo	-265	300
+ermelo	-265	300	8	8
+ermelo	523	56	4	8
 estrella	404	-37
 eunjamena	121	150
 eybens	451	58
@@ -252,7 +263,8 @@ jerevani	402	445
 jestetten	476	86
 jilin shi	438	1266
 joao monlevade	-198	-432
-johnstown	403	-789
+johnstown	403	-789	-20	-16
+johnstown	403	-1049	-28	-24
 johor bahru	15	1038
 juan diaz	90	-794
 kabaw	318	113
@@ -342,13 +354,15 @@ little lever	536	-24
 little red dot	13	1039
 liuping	349	1057
 lo cayiro	301	312
-logan square	419	-877
+logan square	419	-877	-24	-20
+logan square	400	-752	-20	-16
 lomianki	523	209
 long nham	251	1170
 longjing	428	1294
 los palacios	226	-832
 lurate caccivio	458	90
-lynchburg	374	-791
+lynchburg	374	-791	-20	-16
+lynchburg	353	-864	-24	-20
 länsi-pasila	602	249
 ma`arratmisrin	360	367
 madhavaram	131	802
@@ -375,12 +389,14 @@ middleborough center	419	-709
 mihalgazi	400	306
 mijdrecht	522	49
 milevsko	495	144
-milán	13	-755
+milán	13	-755	-20	-20
+milán	455	92	4	8
 minamiminowa	359	1380
 minning	382	1060
 mirai	-212	-426
 miribel	458	50
-mirzapur	251	826
+mirzapur	251	826	22	22
+mirzapur	241	901	24	24
 mmadinare	-219	278
 mo si ke	558	376
 mocímboa	-113	404
@@ -388,7 +404,8 @@ modakkurichchi	112	778
 mohács	460	187
 mondovì	444	78
 montecorvino rovella	407	150
-montevideo	-349	-562
+montevideo	-349	-562	-12	-12
+montevideo	449	-957	-24	-20
 montgat	415	23
 moorslede	509	31
 morsang-sur-orge	487	24
@@ -430,13 +447,16 @@ olímpia	-207	-489
 opfikon	474	86
 orbottyan	477	193
 oshodi	66	33
-ottawa	454	-757
+ottawa	454	-757	-20	-16
+ottawa	413	-888	-24	-20
+ottawa	57	-63	0	0
 ouaké	97	14
 pagalungan	71	1244
 parasgaon	199	816
 parkwood manor	401	-750
 partizanske	486	184
-patan	277	853
+patan	277	853	23	23
+patan	239	721	22	22
 patur	205	769
 pau-thau-chhi	407	1098
 peabody	425	-709
@@ -459,7 +479,8 @@ pozo de gamboa	229	-1026
 pragae	501	144
 pravokumskoye	448	446
 primrose place	526	-1
-princeton	255	-804
+princeton	255	-804	-20	-16
+princeton	332	-965	-24	-20
 psebay	441	408
 puerto suárez	-190	-578
 pulivendla	144	782
@@ -485,7 +506,10 @@ roka khnaor	122	1058
 roldanillo	44	-762
 rosanna	-377	1451
 rosaryville	388	-768
-royal oak	425	-831
+royal oak	425	-831	-20	-16
+royal oak	511	-1142	-28	-24
+royal oak	485	-1234	-32	-28
+royal oak	-369	1748	52	48
 rubi	415	20
 rubiera	447	108
 rákoskeresztúr	475	193
@@ -502,7 +526,8 @@ samjiyŏn-ŭp	418	1283
 samut sakhon	135	1003
 san gil	66	-731
 san giovanni in marignano	439	127
-san josecito	77	-722
+san josecito	77	-722	-16	-16
+san josecito	100	-841	-24	-24
 san josé del quince	205	-1033
 san josé el vidrio	197	-994
 san pauluw	-235	-466
@@ -622,7 +647,8 @@ veľký šariš	490	212
 vicuna mackenna	-339	-644
 vikramgad	198	731
 villa angela	-276	-607
-villa juárez	271	-1098
+villa juárez	271	-1098	-28	-28
+villa juárez	255	-1036	-24	-24
 village park	214	-1580
 vilvoorde	509	44
 virugambakkam	130	802

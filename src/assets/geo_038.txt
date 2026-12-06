@@ -4,7 +4,9 @@ abu-dabi khot	245	544
 acará	-20	-482
 achikulak	446	448
 acilia-castel fusano-ostia antica	418	123
-acton	515	-3
+acton	515	-3	0	4
+acton	425	-714	-20	-16
+acton	345	-1182	-32	-28
 adjumani	34	318
 admiralty	14	1038
 agioi anargyroi	380	237
@@ -29,14 +31,17 @@ antananaryww	-189	475
 apam	53	-7
 apiaca	-212	-416
 arantāngi	102	790
-arauco	-372	-733
+arauco	-372	-733	-12	-16
+arauco	-286	-668	-12	-12
 arroio do sal	-296	-499
 arverne	406	-738
 arévalo	411	-47
 as sinbillawayn	309	315
-asadabad	348	481
+asadabad	348	481	14	14
+asadabad	349	711	18	18
 ascona	462	88
-ashburn	390	-775
+ashburn	390	-775	-20	-16
+ashburn	417	-877	-24	-20
 assafarge	402	-84
 assiniboine south	499	-973
 atafu village	-85	-1725
@@ -61,7 +66,8 @@ ban da nan bang	-54	1053
 bandung	-69	1076
 banket	-174	304
 banovici	444	185
-banyo	68	118
+banyo	68	118	4	4
+banyo	-274	1531	40	40
 banī suwayf	291	311
 barberà del vallès	415	21
 bayou boeuf	299	-906
@@ -81,7 +87,8 @@ bilohirya	500	264
 binagadi	405	498
 biny selo	405	501
 birkenau	496	87
-blantyre	-158	350
+blantyre	-158	350	8	8
+blantyre	558	-41	0	4
 blolequin	66	-80
 bobruwada	147	743
 bol'shoye murashkino	558	448
@@ -104,14 +111,16 @@ byn ہwa	109	1068
 bystrice	496	187
 cagdas	385	271
 calbe	519	118
-calcutta	-250	312
+calcutta	-250	312	8	8
+calcutta	226	884	22	22
 calonge	419	31
 calvi	426	88
 cambrai	502	32
 cambé	-233	-513
 campinápolis	-145	-528
 campo de criptana	394	-31
-campo florido	-198	-486
+campo florido	-198	-486	-12	-12
+campo florido	228	-810	-20	-16
 caotang	311	1096
 capinota	-177	-663
 capri	406	142
@@ -302,7 +311,8 @@ kailāshahar	243	920
 kalifornsky	604	-1513
 kallithea	380	237
 kalugumalai	91	777
-kandi	111	29
+kandi	111	29	4	4
+kandi	240	880	22	22
 kangāvar	345	480
 kapa'a	221	-1593
 kapehngagen	557	126
@@ -424,7 +434,8 @@ molochnoye	593	397
 mooroobool	-169	1457
 morondava	-203	443
 morro bay	354	-1208
-motherwell	-338	256
+motherwell	-338	256	8	8
+motherwell	558	-40	0	4
 motril	368	-35
 mount dora	288	-816
 mountain creek	-267	1531
@@ -547,7 +558,8 @@ quận bốn	108	1067
 rabigh	228	390
 rachitoasa	464	274
 radovljica	463	142
-rama	122	-842
+rama	122	-842	-24	-24
+rama	329	354	8	12
 rancheria netzahualcoyotl	194	-990
 ravne na koroškem	465	150
 rawatbhata	249	756
@@ -555,7 +567,9 @@ raybwr	212	816
 rayduzhnyi masyv	505	306
 reduto	-202	-420
 rejon placu świętego macieja	511	170
-renfrew	559	-44
+renfrew	559	-44	0	4
+renfrew	455	-767	-20	-16
+renfrew	511	-1140	-28	-24
 rio de oro	83	-734
 rogatec	462	157
 rondebosch	-340	185
@@ -567,11 +581,16 @@ sabt alalayah	196	420
 sacele	456	257
 saint heliers	-368	1749
 saint petersbourg	599	303
-saint-raphael	194	-722
+saint-raphael	194	-722	-20	-16
+saint-raphael	434	68	4	8
 sainte-anne-des-plaines	458	-738
 sakete	67	27
 samayac	146	-915
-san cristobal	78	-722
+san cristobal	78	-722	-16	-16
+san cristobal	227	-831	-20	-16
+san cristobal	403	-37	4	8
+san cristobal	-303	-612	-12	-12
+san cristobal	196	-990	-24	-24
 san francisco de la paz	149	-862
 san josé del rincón	-316	-606
 san juanito de escobedo	208	-1040
@@ -639,7 +658,8 @@ srikandamangalam	97	764
 st george's parish	324	-647
 st. paul	540	-1113
 stamboul	410	289
-stephenville	322	-982
+stephenville	322	-982	-24	-20
+stephenville	486	-586	-14	-10
 stepnogorsk	524	719
 stony plain	535	-1140
 suga-inadazutsumi	356	1395
@@ -726,7 +746,8 @@ wathlingen	525	102
 waw	175	967
 weifang	367	1191
 wete	-51	397
-wexford	406	-801
+wexford	406	-801	-20	-16
+wexford	523	-65	0	4
 wieliczka	500	201
 wishaw	558	-39
 witnica	527	149

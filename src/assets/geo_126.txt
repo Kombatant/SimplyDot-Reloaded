@@ -20,7 +20,8 @@ al qahirah al jadidah	300	314
 al qaţrānah	313	360
 al wajh	262	365
 al ḩāmūl	313	311
-aleksandrovskoye	447	430
+aleksandrovskoye	447	430	12	12
+aleksandrovskoye	567	854	28	28
 altinkum	374	273
 alwa tirunagari	86	779
 amadora	388	-92
@@ -57,7 +58,8 @@ balykchy	425	762
 balykshi	471	519
 ban kèngkok	164	1052
 bansud	129	1215
-baracoa	203	-745
+baracoa	203	-745	-20	-16
+baracoa	158	-879	-24	-24
 barpathar	263	939
 barra de santana	-75	-360
 barsێlۆna	414	22
@@ -128,7 +130,8 @@ circoiscrizione v	451	77
 ciudad cuauhtémoc	222	-978
 clemencia	106	-753
 cocos	-142	-445
-colares	-9	-483
+colares	-9	-483	-12	-12
+colares	388	-94	0	4
 coldwater	419	-850
 cologna	509	70
 colonial park	403	-768
@@ -169,7 +172,8 @@ doukouya	64	-56
 douéra	367	29
 downtown dieppe	461	-647
 doxey	201	-992
-duarte	341	-1180
+duarte	341	-1180	-32	-28
+duarte	211	-1015	-24	-24
 dubai motor city	250	552
 dugny	490	24
 dzindzou	411	1211
@@ -242,7 +246,8 @@ hebertshausen	483	115
 heijo	390	1258
 heliópolis	-107	-383
 heong-yang si	269	1126
-hereford	521	-27
+hereford	521	-27	0	4
+hereford	348	-1024	-24	-20
 heroyiv mariupolya	491	334
 hlanganani	-250	312
 hohota	408	1117
@@ -250,7 +255,8 @@ hollinwood	535	-21
 hsuchow	340	1139
 hui-chou-ch’eng	231	1144
 hāthras	276	781
-iguatemi	-236	-464
+iguatemi	-236	-464	-12	-12
+iguatemi	-237	-546	-16	-16
 ilongero	-47	349
 ilovays’k	479	382
 imarui	-283	-488
@@ -266,7 +272,8 @@ itabaianinha	-113	-378
 itaja	-56	-369
 itapema	-271	-486
 itaperuçu	-252	-493
-ivanteyevka	560	379
+ivanteyevka	560	379	12	12
+ivanteyevka	523	491	16	16
 jacobsdal	-291	248
 jalhay	506	60
 jennings lodge	454	-1226
@@ -316,7 +323,8 @@ kloten	475	86
 ko samui	95	999
 kodiébouman	62	-45
 kolasib	242	927
-koni	221	821
+koni	221	821	22	22
+koni	379	325	12	12
 kot isa khan	309	751
 kotamangalam	101	766
 kozhukkallur	115	757
@@ -382,7 +390,8 @@ mbekenyera	-100	390
 mediolanum	455	92
 mei shan	300	1038
 mellouleche	352	110
-melrose park	419	-879
+melrose park	419	-879	-24	-20
+melrose park	261	-802	-20	-16
 melsele	512	43
 merta road	267	739
 meshkīn dasht	357	509
@@ -393,12 +402,14 @@ mision san pablo	257	-1001
 misrikh	274	805
 miyata	337	1307
 mombassa	-41	397
-moncao	-35	-453
+moncao	-35	-453	-12	-12
+moncao	421	-85	0	4
 montefrio	373	-40
 montereau-fault-yonne	484	30
 moonee ponds	-378	1449
 moratalla	382	-19
-morton	406	-895
+morton	406	-895	-24	-20
+morton	400	-752	-20	-16
 mosoel	363	431
 muecheln	513	118
 murtosa	407	-86
@@ -436,7 +447,10 @@ novodvinsk	644	408
 novolukoml’	547	292
 nowy jork	407	-740
 néa péramos	380	234
-oak park	419	-878
+oak park	419	-878	-24	-20
+oak park	425	-832	-20	-16
+oak park	342	-1188	-32	-28
+oak park	-377	1449	44	40
 oberwinterthur (kreis 2) / talacker	475	88
 obolensk	550	372
 ochsenfurt	497	101
@@ -518,16 +532,20 @@ ronciglione	423	122
 roslindale	423	-711
 rostov ved don	472	397
 rosário do ivaí	-243	-512
-rothwell	524	-8
+rothwell	524	-8	0	4
+rothwell	-272	1530	40	40
 rozzano	454	92
 rudarpur	264	836
 rumbeke	509	32
 rumonge	-40	294
 rutana	-39	300
-rutherford	408	-741
+rutherford	408	-741	-20	-16
+rutherford	-327	1515	44	40
+rutherford	534	-1135	-28	-24
 rychvald	499	184
 rūnīz	292	538
-sabha	270	144
+sabha	270	144	8	8
+sabha	323	365	12	12
 sabroom	230	917
 saginaw township north	435	-840
 saint-cloud	488	22
@@ -544,7 +562,12 @@ san lucas tolimán	146	-911
 san mateo xoloc	197	-993
 san miniato	437	108
 san pedro garza garcía	257	-1004
-san rafael	-346	-683
+san rafael	-346	-683	-12	-12
+san rafael	380	-1225	-32	-28
+san rafael	110	-717	-16	-16
+san rafael	99	-841	-24	-24
+san rafael	63	-750	-20	-20
+san rafael	-353	-715	-12	-16
 san ġiljan	359	145
 san'yanga	418	1234
 san-dieqo	327	-1172
@@ -592,7 +615,8 @@ straja	479	256
 strzegom	510	164
 sukheke mandi	319	735
 sunshine coast	-267	1531
-superior	467	-921
+superior	467	-921	-24	-20
+superior	400	-1052	-28	-24
 svilengrad	418	262
 swartz creek	430	-838
 swnjyangh	418	1234
@@ -611,7 +635,8 @@ tchang-šan	396	1182
 te aro	-413	1748
 telenesti	475	284
 teocelo	194	-970
-thái nguyên	216	1058
+thái nguyên	216	1058	28	28
+thái nguyên	379	1126	32	32
 tian jin shi	391	1172
 tie-jang	235	1164
 tiete	-231	-477
@@ -620,7 +645,8 @@ tiong bahru estate	13	1038
 tonnerre	479	40
 torbay	477	-527
 tounfit	325	-52
-tres marias	-182	-452
+tres marias	-182	-452	-12	-12
+tres marias	191	-992	-24	-24
 troitske	499	383
 truchiljas	-81	-790
 trélissac	452	8
@@ -663,9 +689,14 @@ wei-hsien	367	1191
 wendlingen am neckar	487	94
 west end of london	515	-2
 west village	407	-740
-westminster	398	-1050
-williams lake	521	-1221
-willowbrook	339	-1183
+westminster	398	-1050	-28	-24
+westminster	338	-1180	-32	-28
+westminster	396	-770	-20	-16
+westminster	-319	1158	32	32
+williams lake	521	-1221	-32	-28
+williams lake	446	-636	-16	-12
+willowbrook	339	-1183	-32	-28
+willowbrook	418	-879	-24	-20
 wshakھ pٹnm	177	832
 wu xi shi	316	1203
 wu zhong zhen	380	1062

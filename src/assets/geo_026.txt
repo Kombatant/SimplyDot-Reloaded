@@ -25,7 +25,8 @@ amīngarh	161	759
 anjira	208	860
 ar rāshidīyah	252	554
 arendal	585	88
-ares	-62	-352
+ares	-62	-352	-12	-12
+ares	434	-82	4	8
 arıcak	386	401
 ashkabad	380	584
 ashkhabad	380	584
@@ -45,11 +46,14 @@ bambamarca	-67	-785
 bamunpara	227	881
 bankimnagar	238	914
 banovići	444	185
-bar	421	191
+bar	421	191	4	8
+bar	491	277	8	12
+bar	232	734	22	22
 barcelone	414	22
 barzanò	457	93
 bassila	90	17
-bay city	436	-839
+bay city	436	-839	-20	-16
+bay city	290	-960	-24	-20
 bay roberts	476	-533
 bay shore	407	-732
 bayt lāhyā	315	345
@@ -116,7 +120,8 @@ castellarano	445	107
 catarina	-61	-399
 catharinoburgum	569	606
 caturai	-164	-495
-caxias	-49	-434
+caxias	-49	-434	-12	-12
+caxias	387	-93	0	4
 cegléd	472	198
 ceu-gong	293	1048
 ch'ang-chih	362	1131
@@ -133,14 +138,16 @@ chene-bougeries	462	62
 chia-hsing	308	1208
 chiang mai	188	990
 chikiti	192	846
-chino	340	-1177
+chino	340	-1177	-32	-28
+chino	360	1382	36	36
 cho lon	108	1067
 chockli	117	756
 chrastava	508	150
 chuan qi shi	355	1397
 chuanchowfu	249	1186
 chulissheri	106	762
-cicero	418	-878
+cicero	418	-878	-24	-20
+cicero	432	-761	-20	-16
 cirencester	517	-20
 ciudad de huajuapan de leon	178	-978
 cividale del friuli	461	134
@@ -213,7 +220,8 @@ gladenbach	508	86
 gongdanglegi kulon	-82	1126
 gordon head	485	-1233
 governador nunes freire	-21	-459
-gray	474	56
+gray	474	56	4	8
+gray	297	-908	-24	-20
 gryfów śląski	510	154
 gu-ilin si	253	1103
 guangming	226	1139
@@ -255,7 +263,8 @@ ile-des-soeurs	455	-735
 ilgaz	409	336
 irati	-255	-507
 isangel	-195	1693
-isen	277	1289
+isen	277	1289	36	36
+isen	482	121	4	8
 itajuipe	-147	-394
 itororó	-151	-401
 ittiri	406	86
@@ -429,7 +438,9 @@ nianzishan	475	1229
 niefern-oschelbronn	489	88
 nishiwaki	350	1350
 nkhata bay	-116	343
-nogales	313	-1109
+nogales	313	-1109	-28	-28
+nogales	188	-972	-24	-24
+nogales	-327	-712	-12	-16
 north delta	492	-1229
 nova bombaim	190	730
 novokuz'minki	557	378
@@ -444,7 +455,8 @@ oak bay	484	-1233
 obigarm	387	697
 obukhovo	598	305
 ocean grove	-383	1445
-oceanside	332	-1174
+oceanside	332	-1174	-32	-28
+oceanside	406	-736	-20	-16
 ohain	507	45
 oke ila	80	50
 oldbawn	533	-64
@@ -465,7 +477,8 @@ pantai remis	45	1006
 paris 01 louvre	489	23
 parizh'	489	23
 park slope	407	-740
-parma	448	103
+parma	448	103	4	8
+parma	414	-817	-20	-16
 parîs	489	23
 passage west	519	-83
 pavlohrad	485	359
@@ -512,9 +525,15 @@ rindge	428	-720
 rio bueno	-403	-730
 risāmā	214	804
 river grove	419	-878
-riverside	340	-1174
+riverside	340	-1174	-32	-28
+riverside	398	-841	-20	-16
+riverside	418	-878	-24	-20
+riverside	-414	1471	44	40
 rosenberg	296	-958
-roseville	388	-1213
+roseville	388	-1213	-32	-28
+roseville	425	-829	-20	-16
+roseville	450	-932	-24	-20
+roseville	-338	1512	44	40
 rucăr	454	252
 rui an	278	1207
 rumphi	-110	339
@@ -531,7 +550,8 @@ saint-avé	477	-27
 saint-felix-de-valois	462	-734
 saint-jean-d'illac	448	-8
 saint-lambert	433	54
-sainte-anne	162	-614
+sainte-anne	162	-614	-16	-16
+sainte-anne	433	54	4	8
 salford	535	-23
 salgado de sao felix	-74	-354
 saltaire	538	-18
@@ -646,7 +666,8 @@ thu dau mot	110	1067
 thổ tăng	213	1055
 tias	290	-136
 tidavur	115	787
-timbo	-268	-493
+timbo	-268	-493	-12	-12
+timbo	106	-118	0	0
 tin hau	223	1142
 tiszafoldvar	470	202
 toubakoura	135	-74
@@ -729,7 +750,8 @@ zorya	460	297
 zsambek	475	187
 zun yi shi	277	1069
 zé doca	-33	-457
-água boa	-140	-522
+água boa	-140	-522	-16	-16
+água boa	-180	-424	-12	-12
 água doce do norte	-185	-410
 čačak	439	203
 ōfunato	391	1417

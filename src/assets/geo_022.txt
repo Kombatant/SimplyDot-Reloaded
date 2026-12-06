@@ -30,7 +30,8 @@ ar-rawdah	313	318
 arachchalūr	112	777
 arcoverde	-84	-371
 arezzo	435	119
-arona	281	-167
+arona	281	-167	0	4
+arona	458	86	4	8
 aroor	99	763
 artigas	-304	-565
 aspropyrgos	381	236
@@ -46,7 +47,8 @@ bagnacavallo	444	120
 baldim	-193	-440
 bambanglipuro	-80	1103
 ban'nu	330	706
-banga	64	1248
+banga	64	1248	32	32
+banga	312	760	22	22
 bansgaon	266	833
 baonli	263	762
 baras	145	1213
@@ -70,7 +72,8 @@ bléniméouin	71	-72
 bo rai	126	1025
 bocaiuva do sul	-252	-491
 bol	135	147
-bolivar	376	-934
+bolivar	376	-934	-24	-20
+bolivar	60	-738	-20	-20
 bom jesus do itabapoana	-211	-417
 borehamwood	517	-3
 boufarik	366	29
@@ -186,7 +189,9 @@ fort-vort	327	-973
 fowyang	329	1158
 franceville	-16	136
 frankenmuth	433	-837
-frankfort	-273	285
+frankfort	-273	285	8	8
+frankfort	382	-849	-20	-16
+frankfort	415	-878	-24	-20
 friedeburg	535	78
 frýdek-místek	497	184
 făcăeni	446	279
@@ -198,7 +203,8 @@ garrā	218	801
 general roca	-390	-676
 ghedi	454	103
 gnato	44	-75
-good hope	338	-1173
+good hope	338	-1173	-32	-28
+good hope	-255	254	8	8
 gori	420	441
 goronyo	134	57
 gospić	445	154
@@ -212,7 +218,8 @@ grävenwiesbach	504	85
 guaiba	-301	-513
 guayanilla	180	-668
 gudauta	431	406
-guimarães	414	-83
+guimarães	414	-83	0	4
+guimarães	-21	-446	-12	-12
 gurun	58	1005
 guruvāyūr	106	760
 gvadalakhara	207	-1033
@@ -428,7 +435,8 @@ nioro du rip	138	-158
 nishi-tokyo-shi	357	1395
 nor adalia	369	307
 nordstadt	524	97
-norfolk	368	-763
+norfolk	368	-763	-20	-16
+norfolk	420	-974	-24	-20
 nova ubiratã	-130	-553
 nowdezh	275	575
 nowy dwór mazowiecki	524	207
@@ -501,7 +509,8 @@ rahuri	194	746
 reino de antula	119	-156
 reisbach	486	126
 reutlingen	485	92
-rio segundo	-317	-639
+rio segundo	-317	-639	-12	-12
+rio segundo	102	-843	-24	-24
 riofrío	42	-763
 rios rosas	404	-37
 ronchetto sul naviglio	454	91
@@ -574,7 +583,8 @@ south san gabriel	340	-1181
 spaichingen	481	87
 sran-belakro	74	-56
 srisailain	161	789
-st leonards	-338	1512
+st leonards	-338	1512	44	40
+st leonards	508	-18	0	4
 st.-petersburg	599	303
 stare strasnice	501	145
 staroaleyskoye	510	820
@@ -585,8 +595,10 @@ stocolm	593	181
 su-ay	101	1228
 suihua	466	1270
 suofeje	427	233
-sylvania	417	-837
-são romão	-164	-451
+sylvania	417	-837	-20	-16
+sylvania	-340	1511	44	40
+são romão	-164	-451	-12	-12
+são romão	404	-77	0	4
 sî-nèn-sṳ	366	1018
 söul	376	1270
 tafalla	425	-17
@@ -662,7 +674,8 @@ west sedona	349	-1118
 whitehouse	322	-952
 wigram	-436	1726
 wijhe	524	61
-williston	481	-1036
+williston	481	-1036	-24	-20
+williston	444	-731	-20	-16
 willow oak	279	-820
 willowmore	-333	235
 wjedzyn	482	164
@@ -679,7 +692,8 @@ yolbasi	374	413
 yonggwang-up	400	1275
 yono	359	1396
 youghal	520	-79
-yura	355	1338
+yura	355	1338	36	36
+yura	-163	-717	-20	-20
 yuzhno-sakhalinsk	470	1427
 yŏnan-ŭp	379	1262
 zamoskvorech’ye	557	376
@@ -711,7 +725,8 @@ znng	366	1018
 сан пауло	-235	-466
 стамбул	410	289
 сіань	343	1089
-хайдарабад	174	785
+хайдарабад	174	785	22	22
+хайдарабад	254	684	20	20
 хох хот	408	1117
 хуэйчжоу	231	1144
 хэнъян	269	1126
@@ -757,7 +772,8 @@ znng	366	1018
 เมดาน	36	987
 ပါ့သ်မြို့	-320	1159
 လော့စ်အိန်ဂျယ်လိစ်မြို့	341	-1182
-ሀኖይ	210	1058
+ሀኖይ	210	1058	28	28
+ሀኖይ	231	-824	-20	-16
 ሞቃዲሾ	20	453
 ኩዌታ	302	670
 ካዛን	558	491

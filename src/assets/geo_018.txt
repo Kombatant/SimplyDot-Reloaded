@@ -11,7 +11,8 @@ agrate brianza	456	93
 ai ha mai da ba de	230	726
 al 'ashir min ramadan	303	317
 alcanede	394	-88
-aldergrove	491	-1225
+aldergrove	491	-1225	-32	-28
+aldergrove	535	-1136	-28	-24
 alexandroupoli	408	259
 alfafar	394	-4
 alvorada do sul	-228	-512
@@ -23,7 +24,8 @@ ang-ka-la	399	329
 antas	-104	-383
 anzegem	508	35
 aoyama-hane	347	1362
-apia	-138	-1718
+apia	-138	-1718	52	52
+apia	51	-759	-20	-20
 ar chab	-339	184
 ar-rabāṭ	340	-68
 ardanuç	411	421
@@ -166,7 +168,8 @@ edinet	482	273
 effretikon	474	87
 eibenstock	505	126
 el baix guinardó	414	22
-el bordo	21	-770
+el bordo	21	-770	-20	-20
+el bordo	-247	-651	-12	-12
 el palomar	-346	-586
 elsfleth	532	85
 elvas	389	-72
@@ -174,13 +177,16 @@ embi	488	582
 eratap	-178	1684
 erbaa	407	366
 failsworth	535	-22
-fairwood	474	-1222
+fairwood	474	-1222	-32	-28
+fairwood	390	-768	-20	-16
 ferraz de vasconcelos	-235	-464
 fort portal	7	303
 foz do douro	412	-87
 foz do iguaçu	-255	-546
 fraser	425	-829
-fresno	367	-1198
+fresno	367	-1198	-32	-28
+fresno	295	-954	-24	-20
+fresno	52	-750	-20	-20
 frydabad	284	773
 frýdlant	509	151
 fubao	225	1140
@@ -194,7 +200,9 @@ ghorawal	248	828
 gien	477	26
 gikongoro	-25	296
 go'anni'a	-167	-493
-gonzaga	450	108
+gonzaga	450	108	4	8
+gonzaga	183	1220	32	32
+gonzaga	-188	-425	-12	-12
 goodings grove	416	-879
 gornji petrovci	468	162
 gosnells	-321	1160
@@ -251,7 +259,8 @@ iwŏn-ŭp	403	1287
 jaeaeli	651	257
 jaguara	-235	-467
 jalostotitlán	212	-1025
-jamul	212	814
+jamul	212	814	22	22
+jamul	327	-1169	-32	-28
 jangon khot	168	962
 jar	599	106
 jarash	323	359
@@ -286,7 +295,8 @@ khjue	165	1076
 kian	323	509
 kiat-lîm-chhī	438	1266
 kilkeel	541	-60
-kingsland	308	-817
+kingsland	308	-817	-20	-16
+kingsland	307	-984	-24	-20
 knottsville	378	-869
 knurów	502	187
 knyaze-volkonskoye	485	1355
@@ -376,8 +386,10 @@ moires	351	249
 mollerussa	416	9
 mont-saint-aignan	495	11
 montecchio maggiore-alte ceccato	455	114
-monterey park	341	-1181
-montgomery	324	-863
+monterey park	341	-1181	-32	-28
+monterey park	511	-1139	-28	-24
+montgomery	324	-863	-24	-20
+montgomery	392	-844	-20	-16
 mooinooi	-257	276
 mordelles	481	-18
 morinville	538	-1137
@@ -393,7 +405,8 @@ mykilske	472	373
 mykytivskyi	483	380
 mûsil	363	431
 münchberg	502	118
-nabinagar	239	910
+nabinagar	239	910	24	24
+nabinagar	246	841	22	22
 nalbach	494	68
 nalundan	98	1231
 nan-ching	321	1188
@@ -434,14 +447,16 @@ oudorp	526	48
 overbrook	400	-752
 p'yongyang	390	1258
 pains	-204	-457
-pal	159	-163
+pal	159	-163	0	0
+pal	214	759	22	22
 palakkad	108	767
 palmeira das missões	-279	-533
 palmeirandia	-26	-449
 palmeirândia	-26	-449
 palombara sabina	421	128
 pamekasan	-72	1135
-panorama	406	230
+panorama	406	230	8	12
+panorama	-214	-519	-12	-12
 papër	411	200
 paranaita	-97	-565
 paris 03 temple	489	24
@@ -486,20 +501,24 @@ ranci	233	853
 repatriacion	-255	-560
 resiፌ	-81	-349
 reuleuet	52	963
-rincon	323	-812
+rincon	323	-812	-20	-16
+rincon	191	-704	-16	-16
 rio bananal	-193	-403
 rio-de-zaneiro	-229	-432
 rio-de-zhaneiro	-229	-432
 riobamba	-17	-787
-ripley	530	-14
+ripley	530	-14	0	4
+ripley	357	-895	-24	-20
 roche-la-moliere	454	43
 rolim de moura do guaporé	-131	-623
-roosevelt	407	-736
+roosevelt	407	-736	-20	-16
+roosevelt	403	-1100	-28	-24
 roth	492	111
 rubino	61	-43
 ruda slaska	503	189
 runnemede	399	-751
-sada	434	-83
+sada	434	-83	4	8
+sada	-129	451	12	12
 sadat	257	833
 saint-die-des-vosges	483	69
 saint-michel de l'atalaye	194	-723
@@ -547,7 +566,8 @@ sodo	69	378
 solana beach	330	-1173
 solrod strand	555	122
 sol’tsy	581	303
-somerton	401	-750
+somerton	401	-750	-20	-16
+somerton	326	-1147	-28	-28
 sonnenberg	501	83
 south bay	267	-807
 southern pines	352	-794
@@ -578,7 +598,8 @@ tambacounda	138	-137
 tananaribe	-189	475
 tarapur vii	248	928
 taschkent	413	692
-taylor	422	-833
+taylor	422	-833	-20	-16
+taylor	306	-974	-24	-20
 tayyzhw jyangsw	325	1199
 tehuacan	185	-974
 tel sheva'	312	349
@@ -646,7 +667,9 @@ walnut creek	379	-1221
 wandlitz	527	135
 wankaner	226	709
 wentsjou	280	1207
-whitby	439	-789
+whitby	439	-789	-20	-16
+whitby	545	-6	0	4
+whitby	-411	1749	52	48
 wittichenau	514	142
 woodward	364	-994
 wu-hsi-hsien	316	1203

@@ -1,5 +1,6 @@
 a-pu-that-pi	245	544
-abala	142	370
+abala	142	370	12	12
+abala	149	34	4	4
 abbots langley	517	-4
 abiyán	54	-40
 abram	535	-26
@@ -25,7 +26,8 @@ altinsehir	377	382
 americano do brasil	-163	-500
 amizour	366	49
 ampahana	-148	502
-anahuac	272	-1001
+anahuac	272	-1001	-24	-20
+anahuac	222	-979	-24	-24
 anapskaya	449	374
 anjangaon	212	773
 arish	311	338
@@ -35,7 +37,10 @@ arroio dos ratos	-301	-517
 arroyo de la miel	366	-45
 ascencion de guarayos	-159	-632
 attaleia	369	307
-auburn	473	-1222
+auburn	473	-1222	-32	-28
+auburn	326	-855	-24	-20
+auburn	-338	1510	44	40
+auburn	429	-766	-20	-16
 avanur	106	762
 avvocata	409	142
 ayaviri	-149	-706
@@ -128,7 +133,8 @@ changleng	287	1158
 chantonnay	467	-11
 charmahin	323	512
 chaumont-gistoux	507	47
-chela	341	1045
+chela	341	1045	32	32
+chela	-123	154	4	4
 chestnut ridge	411	-741
 chhong-chhun-su	439	1253
 chhāwāla	286	770
@@ -152,7 +158,8 @@ conacri	95	-137
 conel	62	1252
 confresa	-106	-516
 corzuela	-270	-610
-cove	72	23
+cove	72	23	4	4
+cove	571	-21	0	4
 crailsheim	491	101
 crawley	511	-2
 crevillente	382	-8
@@ -200,7 +207,8 @@ eibergen	521	66
 einfeld	541	100
 el amria	355	-10
 el besòs i el maresme	414	22
-el cerrito	37	-763
+el cerrito	37	-763	-20	-20
+el cerrito	379	-1223	-32	-28
 el naranjito	180	-946
 el nino	325	-1168
 el penon	90	-739
@@ -314,8 +322,10 @@ kemeragzi	371	304
 kendall	257	-803
 kerkdriel	518	53
 kesennuma	389	1416
-kettering	524	-7
-khalīlābād	268	831
+kettering	524	-7	0	4
+kettering	397	-842	-20	-16
+khalīlābād	268	831	22	22
+khalīlābād	353	583	14	14
 khanh vinh yen	185	1057
 kherdi	175	736
 khikali	-19	301
@@ -324,12 +334,16 @@ khmilnyk	496	280
 kievskiy	554	369
 kiiv	505	305
 kikinda	458	205
-killarney	492	-1230
+killarney	492	-1230	-32	-28
+killarney	250	-774	-20	-16
+killarney	521	-95	0	4
+killarney	510	-1141	-28	-24
 kirchrode	524	98
 kirin	438	1266
 kiryas joel	413	-742
 kisra - sume'a	330	353
-klyuchi	563	1608
+klyuchi	563	1608	48	48
+klyuchi	523	792	28	28
 koekxot shehiri	408	1117
 kolyvan’	553	827
 konstancin-jeziorna	521	211
@@ -341,7 +355,8 @@ krotovka	533	512
 kuala lipis	42	1020
 kuchesfahan	373	498
 kulpsville	402	-753
-kulu	391	331
+kulu	391	331	12	12
+kulu	320	771	22	22
 kunszentmiklos	470	191
 kuoh-ceng	255	1038
 kuybyshevo	478	389
@@ -361,7 +376,8 @@ le poinçonnet	468	17
 lehliu-gară	444	268
 lensk	607	1149
 leopoldsdorf	481	164
-león	124	-869
+león	124	-869	-24	-24
+león	426	-56	4	8
 lien-chiang	216	1103
 lilon'nkoue	-140	338
 limoeiro de anadia	-97	-365
@@ -398,7 +414,8 @@ malabag	142	1210
 maluñgun	63	1253
 mamers	484	4
 manathas	408	-740
-mani	133	-2
+mani	133	-2	0	0
+mani	48	-723	-20	-20
 manoel urbano	-88	-693
 mantongouiné	73	-80
 maozhou	228	1138
@@ -489,7 +506,8 @@ parksville	493	-1243
 pathum wan	137	1005
 paula cândido	-209	-430
 pauli-brousse	50	-62
-pavia	452	92
+pavia	452	92	4	8
+pavia	108	1225	32	32
 pazhanji	107	761
 pedersöre	636	227
 pedras de maria da cruz	-156	-444
@@ -543,7 +561,8 @@ san lucas sacatepequez	146	-907
 san nicolás galeana	186	-992
 san rafael de onoto	97	-690
 san rafael tlanalapan	193	-985
-sande	535	80
+sande	535	80	4	8
+sande	417	-84	0	4
 santa albertina	-200	-507
 santa ignacia	156	1204
 santiago de surco	-121	-770
@@ -591,13 +610,17 @@ sterkstroom	-316	266
 stilfontein	-268	268
 stokcholme	593	181
 stowbtsy	535	267
-strathmore	511	-1134
+strathmore	511	-1134	-28	-24
+strathmore	-377	1449	44	40
+strathmore	404	-742	-20	-16
 sulingen	527	88
 sultan naga dimaporo	78	1237
 sumedang utara	-68	1079
 sunari kalan	289	766
 sunch'on	394	1259
-sunnyvale	374	-1220
+sunnyvale	374	-1220	-32	-28
+sunnyvale	-369	1746	52	48
+sunnyvale	328	-966	-24	-20
 susehri	402	381
 são gonçalo do rio abaixo	-198	-434
 são vicente férrer	-76	-355
@@ -642,7 +665,8 @@ tomashpil	485	285
 tomblaine	487	62
 tongjiaxi	297	1064
 toss	475	87
-tres rios	-221	-432
+tres rios	-221	-432	-12	-12
+tres rios	99	-840	-24	-24
 trinitapoli	414	161
 trukhil'o	-81	-790
 três marias	-182	-452
@@ -707,7 +731,8 @@ wolgast	541	138
 woolston	509	-14
 wormhout	509	25
 worringen	511	69
-worthington	401	-830
+worthington	401	-830	-20	-16
+worthington	436	-956	-24	-20
 wulumuqi	438	876
 wwlgwgrd	487	445
 wé	-209	1673

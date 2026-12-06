@@ -48,7 +48,8 @@ beauvais	494	21
 beerse	513	49
 belaga	27	1138
 belišće	457	184
-bellaire	297	-955
+bellaire	297	-955	-24	-20
+bellaire	407	-738	-20	-16
 bemis	424	-712
 benesov	498	147
 benevento	411	148
@@ -80,12 +81,15 @@ bricolo	58	-65
 broni	451	93
 bryndwr	-435	1726
 buhimba	13	313
-burlington	434	-798
+burlington	434	-798	-20	-16
+burlington	408	-911	-24	-20
+burlington	485	-1223	-32	-28
 busto arsizio	456	88
 butajira	81	384
 buñol	394	-8
 bwrt harkwrt	48	70
-byron	440	-926
+byron	440	-926	-24	-20
+byron	327	-838	-20	-16
 bytów	542	175
 byumba	-16	301
 béoumi	77	-56
@@ -110,7 +114,8 @@ caucagueito	105	-667
 caucete	-317	-683
 cehegín	381	-18
 central islip	408	-732
-cerano	201	-1014
+cerano	201	-1014	-24	-24
+cerano	454	88	4	8
 cernay	478	72
 cesário lange	-232	-480
 chak one hundred forty nine left	305	730
@@ -118,7 +123,8 @@ chalé	-200	-417
 chamgordān	324	513
 changwn	352	1287
 chaochow	237	1166
-chaparral	37	-755
+chaparral	37	-755	-20	-20
+chaparral	320	-1064	-28	-24
 charhoi	333	740
 chatellerault	468	5
 chatillon-sur-seine	479	46
@@ -162,7 +168,8 @@ doctor mora	211	-1003
 dodóni	395	208
 dongshi	235	1202
 downey	339	-1181
-dumbarton	559	-46
+dumbarton	559	-46	0	4
+dumbarton	376	-775	-20	-16
 dumbea	-222	1665
 dunboyne	534	-65
 dupont circle	389	-770
@@ -170,7 +177,8 @@ eagan	448	-932
 east franklin	405	-745
 east hemet	337	-1169
 ebreichsdorf	480	164
-ede	77	44
+ede	77	44	4	4
+ede	520	57	4	8
 efpalio	384	219
 el trébol	-322	-617
 elamkunnapuzha	100	762
@@ -314,7 +322,8 @@ krasnozatonskiy	617	510
 kratie	125	1060
 krblaʾ almqdst	326	440
 kropyvnytskyi	485	323
-kudus	-68	1108
+kudus	-68	1108	28	28
+kudus	195	731	22	22
 kullattur	129	802
 kurino	320	1307
 kutha pekanbaru	5	1014
@@ -470,7 +479,8 @@ poteuwoseu	327	-973
 pozzuoli	408	141
 prenzlauer berg	525	134
 primorsko-akhtarsk	460	382
-progresso	446	114
+progresso	446	114	4	8
+progresso	-292	-523	-12	-12
 provaglio d'iseo	456	100
 puvenas airis	-346	-584
 pwrٹ ہarkwrٹ	48	70
@@ -520,7 +530,9 @@ samayanallur	100	780
 sammamish	476	-1221
 san dimas	341	-1178
 san josé teacalco	193	-981
-san martín	-331	-685
+san martín	-331	-685	-12	-12
+san martín	138	-889	-24	-24
+san martín	37	-737	-20	-20
 san matias tlalancaleca	193	-985
 san pedro del pinatar	378	-8
 san vittore olona	456	89
@@ -595,7 +607,8 @@ taftan	289	616
 tai hang	223	1142
 taippei	251	1215
 takoreagui	58	-68
-tamworth	526	-17
+tamworth	526	-17	0	4
+tamworth	-311	1509	44	40
 tan binh	108	1067
 tangua	-227	-427
 taquarana	-96	-365
@@ -605,13 +618,15 @@ tbeng meanchey	138	1050
 teleneşti	475	284
 teterow	538	126
 thomazeau	187	-721
-thomson	13	1038
+thomson	13	1038	32	32
+thomson	335	-825	-20	-16
 tidaholm	582	140
 tihuatlan	207	-975
 tileagd	471	222
 timizart	368	43
 tišnov	493	164
-todi	428	124
+todi	428	124	4	8
+todi	251	743	22	22
 tolentino	432	133
 tomondo	346	1358
 torontó	437	-794

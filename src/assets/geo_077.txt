@@ -146,7 +146,8 @@ colceag	450	264
 colonia menno	-224	-598
 colyton	-338	1508
 conceicao de macabu	-221	-419
-constantina	-277	-530
+constantina	-277	-530	-12	-12
+constantina	379	-56	4	8
 coolum beach	-265	1531
 corbie	499	25
 cosolapa	186	-967
@@ -202,7 +203,10 @@ erevana	402	445
 eruandawan	402	445
 escanaba	457	-871
 fair oaks ranch	297	-986
-fairfield	382	-1220
+fairfield	382	-1220	-32	-28
+fairfield	411	-733	-20	-16
+fairfield	-339	1510	44	40
+fairfield	335	-869	-24	-20
 flaxmere	-396	1768
 flórina	408	214
 forrest hill	-368	1747
@@ -253,7 +257,8 @@ herrenhausen	524	97
 hlevakha	503	303
 hoevelaken	522	55
 hombruch	515	74
-hove	508	-2
+hove	508	-2	0	4
+hove	512	45	4	8
 hsu-chou	340	1139
 huetamo de núñez	186	-1009
 hunts cross	534	-29
@@ -323,7 +328,8 @@ kosterevo	559	396
 kota ho chi minh	108	1066
 kota tangerang	-62	1066
 krasno nad kysucou	494	188
-kratovo	421	222
+kratovo	421	222	4	8
+kratovo	556	382	12	12
 kremsmünster	481	141
 kreuztal	510	80
 kuei-te	344	1157
@@ -331,7 +337,8 @@ kungsaengen	595	177
 kurattissery	93	765
 kuttankuli	82	778
 kvaңdzhu	352	1269
-kwale	57	64
+kwale	57	64	4	4
+kwale	-42	395	12	12
 kyosai	349	1286
 köln	509	70
 külsheim	497	95
@@ -385,7 +392,10 @@ melbeon	-378	1450
 menila	146	1210
 metsamor	401	441
 meyzieu	458	50
-middleton	536	-22
+middleton	536	-22	0	4
+middleton	431	-895	-24	-20
+middleton	426	-710	-20	-16
+middleton	437	-1166	-28	-24
 milazzo	382	152
 minglanilla	102	1238
 mirpur model thana	238	904
@@ -416,8 +426,14 @@ nea taipei	251	1215
 neckargemünd	494	88
 new caney	302	-952
 new lenox	415	-880
-new london	414	-721
-newcastle	-329	1518
+new london	414	-721	-20	-16
+new london	444	-887	-24	-20
+newcastle	-329	1518	44	40
+newcastle	-278	299	8	8
+newcastle	475	-1222	-32	-28
+newcastle	352	-976	-24	-20
+newcastle	542	-59	0	4
+newcastle	172	-626	-16	-16
 ngaio	-413	1748
 ngambe	42	106
 nikolo-berezovka	561	542
@@ -428,8 +444,11 @@ north bay shore	408	-733
 north bergen	408	-740
 north central	505	-1046
 north walsham	528	14
-norton	-179	307
-norwood	422	-712
+norton	-179	307	8	8
+norton	420	-712	-20	-16
+norton	541	-8	0	4
+norwood	422	-712	-20	-16
+norwood	-349	1386	42	38
 nova odesa	473	318
 nova petrópolis	-294	-511
 nova xavantina	-147	-524
@@ -512,7 +531,8 @@ rodeo del medio	-330	-687
 rojales	381	-7
 roseti	442	274
 rotenburg an der fulda	510	97
-rotterdam	519	45
+rotterdam	519	45	4	8
+rotterdam	428	-740	-20	-16
 rovnoye	508	460
 rumburk	510	146
 rundu	-179	198
@@ -532,13 +552,18 @@ saint-pol-sur-ternoise	504	23
 sainte-anne-de-bellevue	454	-739
 sainte-julie	456	-733
 sakrand	261	683
-salamina	380	235
+salamina	380	235	8	12
+salamina	54	-755	-20	-20
 salinas da margarida	-129	-388
-saltillo	254	-1010
+saltillo	254	-1010	-24	-24
+saltillo	344	-887	-24	-20
 samarkand	397	670
 san andres itzapa	146	-908
 san antonio del coyote	257	-1033
-san diego	327	-1172
+san diego	327	-1172	-32	-28
+san diego	404	-37	4	8
+san diego	103	-732	-20	-20
+san diego	99	-840	-24	-24
 san jose de feliciano	-304	-588
 san juan chamelco	154	-903
 san lan gang	-68	393
@@ -590,7 +615,8 @@ songcheng	269	1200
 sonzacate	137	-897
 soubre	58	-66
 spokane valley	477	-1172
-springs	-262	284
+springs	-262	284	8	8
+springs	410	-722	-20	-16
 srinagaro	341	748
 star dojran	412	227
 statenkwartier	521	43
@@ -646,9 +672,12 @@ vaslui	466	277
 vendome	478	11
 ventnor	506	-12
 verin	419	-74
-vernon	503	-1193
+vernon	503	-1193	-32	-28
+vernon	491	15	4	8
+vernon	342	-993	-24	-20
 vicuna	-300	-707
-villa del rosario	78	-725
+villa del rosario	78	-725	-20	-20
+villa del rosario	-316	-635	-12	-12
 vladikavkaz	430	447
 vodiane	475	345
 volendam	525	51

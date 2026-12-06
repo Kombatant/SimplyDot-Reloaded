@@ -1,7 +1,9 @@
-abingdon	517	-13
+abingdon	517	-13	0	4
+abingdon	367	-820	-20	-16
 abreus	223	-806
 abu dhabi	245	544
-adamstown	-329	1517
+adamstown	-329	1517	44	40
+adamstown	-251	-1301	-32	-32
 adigrat	143	395
 affiénou	54	-29
 agua de dios	44	-747
@@ -17,7 +19,8 @@ alatyr'	548	466
 albizzate	457	88
 alla abba habab	254	818
 altenkirchen	507	76
-altoona	405	-784
+altoona	405	-784	-20	-16
+altoona	416	-935	-24	-20
 ambikapuram	108	767
 amirtacaras	316	749
 ampang	32	1018
@@ -51,7 +54,8 @@ bad tölz	478	116
 bad voeslau	480	162
 badarpur railway town	249	926
 badiyah	224	588
-baiao	-28	-497
+baiao	-28	-497	-12	-12
+baiao	412	-80	0	4
 bajna	279	777
 bala cynwyd	400	-752
 balrāmpur	274	822
@@ -85,7 +89,8 @@ bijrauni	249	776
 biral	256	885
 birstein	504	93
 bisee	140	-610
-bloemhof	-276	256
+bloemhof	-276	256	8	8
+bloemhof	519	45	4	8
 bnglwr	130	776
 bom jesus das selvas	-45	-469
 bondi	-339	1513
@@ -110,7 +115,8 @@ cabbagetown-south st.james town	437	-794
 calcot	514	-11
 camalau	-79	-368
 camenca	480	287
-camp hill	-275	1531
+camp hill	-275	1531	40	40
+camp hill	402	-769	-20	-16
 campo belo	-236	-467
 campo real	403	-34
 canovelles	416	23
@@ -119,7 +125,8 @@ carepa	78	-767
 carlos barbosa	-293	-515
 carrollwood village	281	-825
 casamicciola terme	407	139
-castries	140	-610
+castries	140	-610	-16	-16
+castries	437	40	4	8
 centennial place	461	-648
 centennial scarborough	438	-792
 central do maranhão	-22	-448
@@ -215,7 +222,8 @@ ghazipur	256	836
 giok-lim-chhi	226	1101
 gizycko	540	218
 gjøvik	608	107
-glenfield	526	-12
+glenfield	526	-12	0	4
+glenfield	-340	1509	44	40
 golubovci	423	192
 gossau	474	93
 grabels	436	38
@@ -248,7 +256,8 @@ heung chau	223	1136
 heythuysen	512	59
 himora	143	366
 hindoria	239	796
-holbrook	408	-731
+holbrook	408	-731	-20	-16
+holbrook	349	-1102	-28	-28
 hommersåk	589	59
 huai-yin-hsien	336	1190
 hualane	-350	-718
@@ -349,7 +358,9 @@ lake elmo	450	-929
 lakemoor	423	-882
 lakeshore village	435	-806
 lan'zhou	361	1038
-landen	508	51
+landen	508	51	4	8
+landen	393	-843	-20	-16
+landen	515	-1	0	4
 langmusi	341	1026
 laracha	433	-86
 le bouscat	449	-6
@@ -395,7 +406,9 @@ maloyaroslavets	550	365
 manp’o	412	1263
 mao ming shi	217	1109
 mapleton	401	-1116
-maplewood	450	-930
+maplewood	450	-930	-24	-20
+maplewood	407	-743	-20	-16
+maplewood	474	-1226	-32	-28
 maraba	-54	-491
 maricao	182	-670
 maricá	-229	-428
@@ -468,7 +481,8 @@ neufahrn bei freising	483	117
 neustadt an der weinstraße	494	81
 new farm	-275	1530
 new mirpur city	331	738
-new windsor	415	-740
+new windsor	415	-740	-20	-16
+new windsor	-369	1747	52	48
 newala	-109	393
 newtownards	546	-57
 nilanga	181	768
@@ -481,7 +495,9 @@ nueil-les-aubiers	469	-6
 nurmijaerven kirkonkylae	605	248
 nykobing falster	548	119
 o carballino	424	-81
-ocana	82	-734
+ocana	82	-734	-20	-20
+ocana	101	1236	32	32
+ocana	400	-35	4	8
 ocotlan	204	-1028
 olavanna	112	758
 oleksandrivsk	486	392
@@ -528,7 +544,10 @@ pommelsbrunn	495	115
 pordenone	460	127
 portel	-19	-508
 pristen'	512	367
-pueblo nuevo	404	-36
+pueblo nuevo	404	-36	4	8
+pueblo nuevo	234	-1054	-24	-24
+pueblo nuevo	119	-699	-16	-16
+pueblo nuevo	-57	-799	-20	-20
 puerto príncipe	185	-723
 pugalur agraharam	111	780
 purfleet-on-thames	515	2
@@ -539,7 +558,8 @@ qarek	384	770
 quarto oggiaro	455	91
 quetigny	473	51
 quinzano d'oglio	453	100
-rabat	340	-68
+rabat	340	-68	4	4
+rabat	359	144	4	8
 rabkavi-banhatti	165	751
 rabāt	340	-68
 rambouillet	486	18
@@ -555,7 +575,8 @@ rivière-pilote	145	-609
 romans-sur-isere	450	51
 rosana	-226	-531
 rosh pinah	-280	168
-roswell	340	-844
+roswell	340	-844	-20	-16
+roswell	334	-1045	-28	-24
 rákosszentmihály	475	192
 rāmīān	370	551
 saevsjoe	574	147
@@ -567,12 +588,15 @@ san dijego	327	-1172
 san fermín	404	-37
 san nicolo a tordino	427	138
 san pelayo	90	-758
-san ramón	-111	-754
+san ramón	-111	-754	-20	-20
+san ramón	101	-845	-24	-24
+san ramón	-343	-560	-12	-12
 sanchursk	569	472
 sancti spíritus	219	-794
 santa cruz del quiché	150	-911
 santa helena de goias	-178	-506
-santa luzia	-198	-439
+santa luzia	-198	-439	-12	-12
+santa luzia	327	-169	0	4
 santa maria de belém	387	-92
 santiponce	374	-60
 sao felipe	-128	-391
@@ -580,7 +604,8 @@ sao vicente do serido	-69	-364
 sardarpur	227	750
 satka	550	590
 sawo palo	-235	-466
-seabrook	390	-768
+seabrook	390	-768	-20	-16
+seabrook	296	-950	-24	-20
 sefidar	355	511
 sewon	-79	1104
 shagamu	68	36
@@ -594,7 +619,8 @@ shikohabad	271	786
 shimonita	362	1388
 shjya jھwang	380	1145
 shuangshi	294	1058
-siano	408	147
+siano	408	147	4	8
+siano	343	1089	32	32
 sidhpura	276	789
 silver city	328	-1083
 simoes filho	-128	-384
@@ -683,7 +709,8 @@ vattiyūrkāvu	85	770
 veparāla	149	783
 vijayavādā	165	806
 villa madero	194	-1013
-villa unión	232	-1062
+villa unión	232	-1062	-28	-28
+villa unión	240	-1040	-24	-24
 villaricca	409	142
 vinales	226	-837
 virnur	118	778

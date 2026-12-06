@@ -47,13 +47,16 @@ balenzia	102	-680
 bandar	20	998
 banjarmasin	-33	1146
 baoziba	331	1046
-baraki	367	31
+baraki	367	31	4	4
+baraki	339	689	18	18
+baraki	357	1400	36	36
 barking	515	1
 barkuhi	222	787
 barmstedt	538	98
 barnsbury	515	-1
 barra de sao francisco	-188	-409
-barrington	417	-713
+barrington	417	-713	-20	-16
+barrington	422	-881	-24	-20
 bartin	416	323
 bastia	427	95
 baïbokoum	77	157
@@ -66,7 +69,8 @@ benin	63	56
 bentonville	364	-942
 bera	241	896
 betanzos	433	-82
-bethel	414	-734
+bethel	414	-734	-20	-16
+bethel	608	-1618	-36	-32
 biddulph	531	-22
 bihpuria	270	939
 bijinga	399	1164
@@ -90,7 +94,8 @@ buenaventura	36	-770
 buerarema	-150	-393
 bundibugyo	7	301
 burpengary east	-271	1530
-buzi	242	1206
+buzi	242	1206	32	32
+buzi	-199	345	8	8
 byzanz	410	289
 bönen	516	78
 bījār	359	476
@@ -134,7 +139,8 @@ cobh	519	-83
 codcod	105	1232
 colonia nicolich	-348	-560
 comoapan	184	-952
-cornelius	355	-809
+cornelius	355	-809	-20	-16
+cornelius	455	-1231	-32	-28
 corroios	386	-92
 cortês	-85	-355
 cosmeşti	459	273
@@ -247,7 +253,8 @@ hucknall	530	-12
 hui-yang	231	1144
 huitzila	198	-990
 huánuco	-99	-762
-hyderābād	174	785
+hyderābād	174	785	22	22
+hyderābād	254	684	20	20
 hāsimāra	267	894
 ibiara	-75	-384
 iduvay	111	773
@@ -288,7 +295,8 @@ karuva	90	766
 kashin	574	376
 kastel sucurac	436	164
 kayo	58	-65
-keene	429	-723
+keene	429	-723	-20	-16
+keene	324	-973	-24	-20
 keiptauns	-339	184
 kelkit	401	394
 kenley	513	-1
@@ -305,7 +313,8 @@ kibondo	-36	307
 kilbride	475	-528
 kimokawa	349	1354
 kindberg	475	154
-king city	362	-1211
+king city	362	-1211	-32	-28
+king city	439	-795	-20	-16
 kirchheim am neckar	490	91
 kisesa	-26	330
 kisi	91	39
@@ -313,7 +322,8 @@ kiskőrös	466	193
 kisvárda	482	221
 kitim	324	359
 kleinmachnow	524	132
-knoxville	360	-839
+knoxville	360	-839	-20	-16
+knoxville	413	-931	-24	-20
 kochkor-ata	410	725
 kodaň	557	126
 kodikkulam	96	776
@@ -340,7 +350,13 @@ kānota	269	759
 kłodawa	523	189
 l'assomption	458	-734
 la mana	-9	-792
-la paz	-165	-682
+la paz	-165	-682	-16	-16
+la paz	241	-1103	-28	-28
+la paz	154	1207	32	32
+la paz	405	-37	4	8
+la paz	-307	-596	-12	-12
+la paz	143	-877	-24	-24
+la paz	104	-732	-20	-20
 lake munmorah	-332	1516
 lan-chiu-chhi	361	1038
 langenselbold	502	90
@@ -348,7 +364,8 @@ lanivtsi	499	261
 lapão	-114	-418
 laudio / llodio	431	-30
 lautaro	-385	-724
-lazaro cardenas	305	-1159
+lazaro cardenas	305	-1159	-32	-28
+lazaro cardenas	284	-1056	-24	-24
 le canet	433	54
 le cendre	457	32
 le crès	436	39
@@ -379,11 +396,13 @@ manhattanville	408	-740
 manohar thana	242	768
 marayong	-337	1509
 marina di andora	440	82
-marino	418	127
+marino	418	127	4	8
+marino	534	-62	0	4
 marizópolis	-68	-383
 marseille 15	434	54
 martan-chu	431	456
-maule	-355	-717
+maule	-355	-717	-12	-16
+maule	489	19	4	8
 mecheria	335	-3
 meksikas	194	-991
 melissa	333	-966
@@ -411,7 +430,8 @@ moscova	558	376
 mount juliet	362	-865
 muong cha	218	1031
 muslyumovo	553	532
-mustafabad	287	773
+mustafabad	287	773	22	22
+mustafabad	309	735	20	20
 muyinga	-28	303
 mwene	-98	229
 mykolaivka	489	378
@@ -452,10 +472,13 @@ nöykkiö	602	247
 o'rumchi	438	876
 oak hills place	304	-911
 oak ridge	360	-843
-ocaña	82	-734
+ocaña	82	-734	-20	-20
+ocaña	101	1236	32	32
+ocaña	400	-35	4	8
 ogunimachi	381	1397
 ola	596	1513
-old city	318	352
+old city	318	352	8	12
+old city	399	-751	-20	-16
 olpe	510	79
 olten	473	79
 onex	462	61
@@ -470,8 +493,10 @@ palmas	-102	-483
 papireddippatti	119	784
 parakad	105	762
 paranagua	-255	-485
-parbatipur	257	889
-paredes	412	-83
+parbatipur	257	889	24	24
+parbatipur	227	882	22	22
+paredes	412	-83	0	4
+paredes	-86	147	4	4
 paris 11 popincourt	489	24
 parnamirim	-59	-353
 pasay	145	1210
@@ -487,13 +512,16 @@ perama	380	236
 peramangalam	106	762
 perpignan	427	29
 pfronten	476	105
-piedmont	378	-1222
+piedmont	378	-1222	-32	-28
+piedmont	356	-977	-24	-20
+piedmont	347	-825	-20	-16
 pin-chiang	458	1266
 pinar del río	224	-837
 pindoretama	-40	-383
 pinerolo	449	73
 piratuba	-274	-518
-pittsburg	380	-1219
+pittsburg	380	-1219	-32	-28
+pittsburg	374	-947	-24	-20
 plewiska	524	168
 polgardi	471	183
 polva	581	271
@@ -604,7 +632,9 @@ sirsi	146	748
 sisli	411	290
 sivunipalli	178	794
 snellville	339	-840
-southport	536	-30
+southport	536	-30	0	4
+southport	-280	1534	40	40
+southport	421	-768	-20	-16
 spa	505	59
 spinaceto	418	124
 squinzano	404	180
@@ -618,7 +648,10 @@ su-chu-su	313	1206
 sulkowice	498	198
 sur bahir	317	352
 sura ba ya	-72	1128
-svetlyy	547	201
+svetlyy	547	201	8	8
+svetlyy	517	456	16	16
+svetlyy	508	609	20	20
+svetlyy	569	860	28	28
 svirsk	531	1033
 são gonçalo do amarante	-58	-353
 sāmalkot	171	822
@@ -659,13 +692,15 @@ truong tri	362	1131
 trwchraply	108	787
 tsuruta	408	1404
 tuerkler	366	318
-tulsipur	281	823
+tulsipur	281	823	23	23
+tulsipur	275	824	22	22
 tundra	217	826
 turceni	447	234
 tuz khurmatu	349	446
 twifu praso	56	-16
 tھanے	192	730
-uba	-211	-429
+uba	-211	-429	-12	-12
+uba	105	132	4	4
 ukunda	-43	396
 ulaangom	500	921
 uluberiya	225	881
@@ -675,7 +710,8 @@ ust’-ordynskiy	528	1047
 vadodaro	223	732
 varanasio	253	830
 varennes	457	-734
-varshava	488	376
+varshava	488	376	8	12
+varshava	522	210	4	8
 vejle	557	95
 verkh-neyvinskiy	573	601
 verkhnebakanskiy	448	377
@@ -683,7 +719,8 @@ verkhniy ufaley	561	602
 vernon hills	422	-880
 verviers	506	59
 vikindu	-70	393
-villa park	419	-880
+villa park	419	-880	-24	-20
+villa park	338	-1178	-32	-28
 villazón	-221	-656
 villeneuve-la-garenne	489	23
 villepreux	488	20

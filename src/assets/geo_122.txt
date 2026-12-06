@@ -48,7 +48,8 @@ badajoz	389	-70
 bafang	52	102
 bageqi	371	798
 bago	173	965
-baia	474	262
+baia	474	262	8	12
+baia	-130	-385	-12	-12
 bajwa	224	731
 bala deh	274	536
 bamakɔ	126	-80
@@ -62,7 +63,9 @@ basse-terre	160	-617
 batesburg-leesville	339	-815
 becharaji	235	720
 bedarrides	440	49
-belem	-15	-485
+belem	-15	-485	-12	-12
+belem	119	-156	0	0
+belem	387	-92	0	4
 belo horizonite	-199	-439
 bent	263	595
 bernburg	518	117
@@ -84,7 +87,8 @@ bourbon-lancy	466	38
 box elder	441	-1031
 box hill north	-378	1451
 branson	366	-932
-breukelen	522	50
+breukelen	522	50	4	8
+breukelen	407	-739	-20	-16
 briarcliff manor	411	-738
 brnqyyh	110	-748
 brotas de macaúbas	-120	-426
@@ -203,7 +207,8 @@ frasin	475	258
 frastanz	472	96
 fridley	451	-933
 frohnau	526	133
-fu shan shi	230	1131
+fu shan shi	230	1131	32	32
+fu shan shi	351	1290	36	36
 fuente del maestre	385	-64
 fāqūs	307	318
 g'allaorol shahri	400	676
@@ -221,7 +226,9 @@ gonder	126	375
 gonsenheim	500	82
 goor	522	66
 goražde	437	190
-gore	86	165
+gore	86	165	4	4
+gore	-461	1689	52	48
+gore	82	355	12	12
 gorodovikovsk	461	419
 grosse pointe farms	424	-829
 guessabo	67	-70
@@ -251,7 +258,8 @@ hillegom	523	46
 hindhead	511	-7
 hippolytushoef	529	50
 hisor	385	686
-hollywood	341	-1183
+hollywood	341	-1183	-32	-28
+hollywood	260	-801	-20	-16
 hommersak	589	59
 honmachi	325	1306
 houilles	489	22
@@ -274,7 +282,8 @@ it ong	215	1040
 i̇negol	401	295
 i̇sfehan	327	517
 jablonec nad nisou	507	152
-jacksonville	303	-817
+jacksonville	303	-817	-20	-16
+jacksonville	349	-921	-24	-20
 jaetkaesaari	602	249
 jahāzpur	256	753
 jaiba	-153	-437
@@ -304,7 +313,8 @@ karbalaa	326	440
 karej	358	510
 kaseda-shirakame	314	1303
 kashmar	352	585
-kazo	361	1396
+kazo	361	1396	36	36
+kazo	-1	308	12	12
 keat hong village	14	1037
 kerkuk	355	444
 khetsamsenok	138	1006
@@ -351,8 +361,15 @@ limbdi	226	718
 limo	-120	-770
 linqu	365	1185
 little rock	347	-923
-live oak	370	-1220
-livingston	559	-35
+live oak	370	-1220	-32	-28
+live oak	296	-983	-24	-20
+live oak	303	-830	-20	-16
+livingston	559	-35	0	4
+livingston	408	-743	-20	-16
+livingston	158	-888	-24	-24
+livingston	374	-1207	-32	-28
+livingston	457	-1106	-28	-24
+livingston	307	-949	-24	-20
 lo-yang	347	1124
 lochgelly	561	-33
 lohara	204	781
@@ -392,7 +409,8 @@ mehtar lam	347	702
 meise	509	43
 melaborna	-378	1450
 melton	-377	1446
-meridian	436	-1164
+meridian	436	-1164	-28	-24
+meridian	324	-887	-24	-20
 merrill	452	-897
 meshgin shahr	384	477
 miguelopolis	-202	-480
@@ -410,7 +428,8 @@ moreno valley	339	-1172
 morganton	357	-817
 moriguchi	347	1356
 moscavide e portela	388	-91
-moskovskiy	376	686
+moskovskiy	376	686	20	20
+moskovskiy	556	374	12	12
 mount sinai	409	-730
 mpraeso	66	-7
 mucajaí	24	-609
@@ -439,7 +458,10 @@ nejdek	503	127
 nenagh	529	-82
 new stevenston	558	-40
 new york stad	407	-740
-newton	491	-1228
+newton	491	-1228	-32	-28
+newton	423	-712	-20	-16
+newton	380	-973	-24	-20
+newton	13	1038	32	32
 njinikom	62	103
 nohsa	256	851
 nolensville	360	-867
@@ -494,13 +516,15 @@ pnompenis	116	1049
 poggio a caiano	438	111
 ponnuru	161	806
 pont-eveque	455	49
-port elizabeth	130	-612
+port elizabeth	130	-612	-16	-16
+port elizabeth	-340	256	8	8
 port-de-bouc	434	50
 portes-les-valence	449	49
 pozuelo de alarcon	404	-38
 prestwich	535	-23
 priob'ye	625	656
-puebla	190	-982
+puebla	190	-982	-24	-24
+puebla	326	-1154	-32	-28
 puehblae-de-saragosae	190	-982
 pugachev	520	488
 pulpí	374	-17
@@ -519,13 +543,18 @@ riado	247	467
 ribadavia	423	-81
 rishra	227	883
 rivalta di torino	450	75
-riverton	405	-1119
+riverton	405	-1119	-28	-24
+riverton	475	-1223	-32	-28
+riverton	-320	1159	32	32
 rodas	223	-806
 rostam kolā	367	534
 royal leamington spa	523	-15
 rājgurunagar	189	739
 sai ying pun	223	1141
-salamanca	206	-1012
+salamanca	206	-1012	-24	-24
+salamanca	404	-37	4	8
+salamanca	-318	-710	-12	-16
+salamanca	422	-787	-20	-16
 salazie	-210	555
 san andres ocotlan	192	-996
 san donato milanese	454	93
@@ -554,7 +583,8 @@ seneca falls	429	-768
 senyanq	418	1234
 sepuka	-48	345
 seulum	376	1270
-seven hills	-338	1509
+seven hills	-338	1509	44	40
+seven hills	414	-817	-20	-16
 severnyy	559	375
 severo-zadonsk	540	384
 shangrao shi	285	1179
@@ -615,13 +645,15 @@ thanh liệt	210	1058
 thelepte	350	86
 thondamuthur	110	768
 thonon-les-bains	464	65
-thornbury	-378	1450
+thornbury	-378	1450	44	40
+thornbury	516	-25	0	4
 thottada	118	754
 tie-ine	69	-76
 tio-chiu-chhi	237	1166
 tirumuruganpundi	112	773
 tirutchirapparri	108	787
-troitskoye	530	847
+troitskoye	530	847	28	28
+troitskoye	464	443	12	12
 tupac amaru	-137	-761
 turgen	434	776
 ták-ò̤	336	1140
