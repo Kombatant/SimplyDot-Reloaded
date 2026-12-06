@@ -2,8 +2,8 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.4.0 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
-    ** dotted globe that follows the weather location
+    ** SimplyDot Reloaded v1.4.1 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** dotted globe that follows the weather location, city name and °c/°f switch on the weather line
     */
 
     try {
@@ -22,7 +22,7 @@
         const logger = DeviceRuntimeCore.HmLogger.getLogger('watchface_SashaCX75')
         //end of ignored block
 
-        const L = {"bg": [0, 0, 432, 514], "batt": [301, 113, 86], "week": [46, 140], "day": [135, 136], "month": [209, 140], "year": [298, 136], "dig_w": 29, "hour": [19, 176], "minute": [178, 176], "ampm": [345, 174], "second": [345, 232], "aod_ampm": [345, 185], "hm_space": -13, "sec_space": -6, "step": [113, 174, 292], "step_icon": [301, 292], "temp": [215, 153, 342], "weather": [372, 343], "hr": [281, 87, 392], "heart": [372, 392], "bio": [152, 113, 392], "small_h": 37, "bat_h": 37, "step_h": 37, "popup": {"right": 414, "dig_y": 86, "dig_w": 29, "word_y": 90, "gap": 16, "gap_ww": 20, "unit_gap": 3, "dig_h": 37, "word_h": 38}, "bat_tap": [224, 78, 202, 52], "tap": [13, 178, 407, 108]};
+        const L = {"bg": [0, 0, 432, 514], "batt": [301, 113, 86], "week": [46, 140], "day": [135, 136], "month": [209, 140], "year": [298, 136], "dig_w": 29, "hour": [19, 176], "minute": [178, 176], "ampm": [345, 174], "second": [345, 232], "aod_ampm": [345, 185], "hm_space": -13, "sec_space": -6, "step": [113, 174, 292], "step_icon": [301, 292], "temp": [215, 153, 342], "weather": [372, 343], "hr": [281, 87, 392], "heart": [372, 392], "bio": [152, 113, 392], "small_h": 37, "bat_h": 37, "step_h": 37, "popup": {"right": 414, "dig_y": 86, "dig_w": 29, "word_y": 90, "gap": 16, "gap_ww": 20, "unit_gap": 3, "dig_h": 37, "word_h": 38}, "bat_tap": [224, 78, 202, 52], "tap": [13, 178, 407, 108], "weather_tap": [13, 336, 406, 52]};
         const SETS = {"mn": [["c0_mn_13.png", "c0_mn_14.png", "c0_mn_15.png", "c0_mn_16.png", "c0_mn_17.png", "c0_mn_18.png", "c0_mn_19.png", "c0_mn_20.png", "c0_mn_21.png", "c0_mn_22.png"], ["c1_mn_13.png", "c1_mn_14.png", "c1_mn_15.png", "c1_mn_16.png", "c1_mn_17.png", "c1_mn_18.png", "c1_mn_19.png", "c1_mn_20.png", "c1_mn_21.png", "c1_mn_22.png"], ["c2_mn_13.png", "c2_mn_14.png", "c2_mn_15.png", "c2_mn_16.png", "c2_mn_17.png", "c2_mn_18.png", "c2_mn_19.png", "c2_mn_20.png", "c2_mn_21.png", "c2_mn_22.png"], ["c3_mn_13.png", "c3_mn_14.png", "c3_mn_15.png", "c3_mn_16.png", "c3_mn_17.png", "c3_mn_18.png", "c3_mn_19.png", "c3_mn_20.png", "c3_mn_21.png", "c3_mn_22.png"], ["c4_mn_13.png", "c4_mn_14.png", "c4_mn_15.png", "c4_mn_16.png", "c4_mn_17.png", "c4_mn_18.png", "c4_mn_19.png", "c4_mn_20.png", "c4_mn_21.png", "c4_mn_22.png"], ["c5_mn_13.png", "c5_mn_14.png", "c5_mn_15.png", "c5_mn_16.png", "c5_mn_17.png", "c5_mn_18.png", "c5_mn_19.png", "c5_mn_20.png", "c5_mn_21.png", "c5_mn_22.png"], ["c6_mn_13.png", "c6_mn_14.png", "c6_mn_15.png", "c6_mn_16.png", "c6_mn_17.png", "c6_mn_18.png", "c6_mn_19.png", "c6_mn_20.png", "c6_mn_21.png", "c6_mn_22.png"]], "ma": [["c0_ma_100.png", "c0_ma_101.png", "c0_ma_102.png", "c0_ma_103.png", "c0_ma_104.png", "c0_ma_105.png", "c0_ma_106.png", "c0_ma_107.png", "c0_ma_108.png", "c0_ma_109.png"], ["c1_ma_100.png", "c1_ma_101.png", "c1_ma_102.png", "c1_ma_103.png", "c1_ma_104.png", "c1_ma_105.png", "c1_ma_106.png", "c1_ma_107.png", "c1_ma_108.png", "c1_ma_109.png"], ["c2_ma_100.png", "c2_ma_101.png", "c2_ma_102.png", "c2_ma_103.png", "c2_ma_104.png", "c2_ma_105.png", "c2_ma_106.png", "c2_ma_107.png", "c2_ma_108.png", "c2_ma_109.png"], ["c3_ma_100.png", "c3_ma_101.png", "c3_ma_102.png", "c3_ma_103.png", "c3_ma_104.png", "c3_ma_105.png", "c3_ma_106.png", "c3_ma_107.png", "c3_ma_108.png", "c3_ma_109.png"], ["c4_ma_100.png", "c4_ma_101.png", "c4_ma_102.png", "c4_ma_103.png", "c4_ma_104.png", "c4_ma_105.png", "c4_ma_106.png", "c4_ma_107.png", "c4_ma_108.png", "c4_ma_109.png"], ["c5_ma_100.png", "c5_ma_101.png", "c5_ma_102.png", "c5_ma_103.png", "c5_ma_104.png", "c5_ma_105.png", "c5_ma_106.png", "c5_ma_107.png", "c5_ma_108.png", "c5_ma_109.png"], ["c6_ma_100.png", "c6_ma_101.png", "c6_ma_102.png", "c6_ma_103.png", "c6_ma_104.png", "c6_ma_105.png", "c6_ma_106.png", "c6_ma_107.png", "c6_ma_108.png", "c6_ma_109.png"]], "pn": [["c0_pn_33.png", "c0_pn_34.png"], ["c1_pn_33.png", "c1_pn_34.png"], ["c2_pn_33.png", "c2_pn_34.png"], ["c3_pn_33.png", "c3_pn_34.png"], ["c4_pn_33.png", "c4_pn_34.png"], ["c5_pn_33.png", "c5_pn_34.png"], ["c6_pn_33.png", "c6_pn_34.png"]], "pa": [["c0_pa_110.png", "c0_pa_111.png"], ["c1_pa_110.png", "c1_pa_111.png"], ["c2_pa_110.png", "c2_pa_111.png"], ["c3_pa_110.png", "c3_pa_111.png"], ["c4_pa_110.png", "c4_pa_111.png"], ["c5_pa_110.png", "c5_pa_111.png"], ["c6_pa_110.png", "c6_pa_111.png"]]};          // SETS.mn / ma / pn / pa [colourIndex] -> image list
         const COLOR_COUNT = SETS.mn.length;
         const DEFAULT_COLOR = 3;
@@ -550,11 +550,160 @@
             drawGlobe();
         }
 
+        // ---------- weather line: city name, temperature in °c or °f (tap to switch), icon ----------
+        // weatherSensor.current is the current temperature in the unit set on the watch
+        // (hmSetting.getTemperatureUnit(): 1 = Fahrenheit). If it isn't available, the system
+        // temperature widget stays in charge and the unit can't be switched.
+        const WL = { right: 368, y: 342, word_dy: 4, gap: 14, left: 16, cell: 25, letters: 12, dig_w: 29, sign_w: 33, unit_w: 33 };
+        const UNIT_KEY = 'simple_dot_temp_unit';      // 1 = °c, 2 = °f; unset = as on the watch
+        const UNIT_FILE = 'simple_dot_temp.dat';
+        const TEMP_D = ["76.png","77.png","78.png","79.png","80.png","81.png","82.png","83.png","84.png","85.png"];
+        const FOLD = {"à":"a","á":"a","â":"a","ã":"a","ä":"a","å":"a","ā":"a","ă":"a","ą":"a","æ":"ae","ç":"c","ć":"c","č":"c",
+            "ď":"d","đ":"d","ð":"d","è":"e","é":"e","ê":"e","ë":"e","ē":"e","ė":"e","ę":"e","ě":"e","ğ":"g","ģ":"g","ì":"i","í":"i",
+            "î":"i","ï":"i","ī":"i","į":"i","ı":"i","ķ":"k","ł":"l","ľ":"l","ĺ":"l","ļ":"l","ñ":"n","ń":"n","ň":"n","ņ":"n",
+            "ò":"o","ó":"o","ô":"o","õ":"o","ö":"o","ø":"o","ō":"o","ő":"o","œ":"oe","ŕ":"r","ř":"r","ś":"s","š":"s","ş":"s",
+            "ș":"s","ß":"ss","ť":"t","ţ":"t","ț":"t","þ":"th","ù":"u","ú":"u","û":"u","ü":"u","ū":"u","ů":"u","ű":"u","ų":"u",
+            "ý":"y","ÿ":"y","ź":"z","ż":"z","ž":"z","’":"'","‘":"'",".":""};
+        let tempSys = null;              // system WEATHER_CURRENT widget (fallback)
+        let tempImgs = [], cityImgs = [];
+        let unitPref = 0;
+
+        function loadUnit() {
+            let v;
+            try { v = hmFS.SysProGetInt(UNIT_KEY); } catch (e) { v = undefined; }
+            if (v === 1 || v === 2) return v;
+            try {
+                const [st, err] = hmFS.stat(UNIT_FILE);
+                if (err === 0 && st && st.size >= 4) {
+                    const buf = new Int32Array(1);
+                    const fd = hmFS.open(UNIT_FILE, hmFS.O_RDONLY);
+                    hmFS.read(fd, buf.buffer, 0, 4);
+                    hmFS.close(fd);
+                    if (buf[0] === 1 || buf[0] === 2) {
+                        try { hmFS.SysProSetInt(UNIT_KEY, buf[0]); } catch (e) {}
+                        return buf[0];
+                    }
+                }
+            } catch (e) {}
+            return 0;
+        }
+        function saveUnit(v) {
+            try { hmFS.SysProSetInt(UNIT_KEY, v); } catch (e) {}
+            try {
+                const buf = new Int32Array([v]);
+                const fd = hmFS.open(UNIT_FILE, hmFS.O_WRONLY | hmFS.O_CREAT | hmFS.O_TRUNC);
+                hmFS.write(fd, buf.buffer, 0, 4);
+                hmFS.close(fd);
+            } catch (e) {}
+        }
+        function watchUnit() {
+            try { return hmSetting.getTemperatureUnit() === 1 ? 2 : 1; } catch (e) { return 1; }
+        }
+        // current temperature as { t, unit } in the unit to show, or null if the sensor has none
+        function currentTemp() {
+            let v;
+            try { v = weatherSensor.current; } catch (e) { v = undefined; }
+            if (typeof v === 'string' && v.trim() !== '') v = Number(v);
+            if (typeof v !== 'number' || !isFinite(v) || v < -150 || v > 200) return null;
+            const from = watchUnit();
+            const to = unitPref || from;
+            let t = v;
+            if (from === 1 && to === 2) t = v * 9 / 5 + 32;
+            else if (from === 2 && to === 1) t = (v - 32) * 5 / 9;
+            return { t: Math.round(t), unit: to };
+        }
+        // "Toronto, ON" -> "toronto"; accents folded; null if a letter can't be drawn
+        function cityLabel(name) {
+            let s = String(name).split(',')[0].replace(/\s*\(.*$/, '').toLowerCase();
+            let out = '';
+            for (let k = 0; k < s.length; k++) {
+                const ch = s[k];
+                if ((ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9') || ch === '-' || ch === "'") out += ch;
+                else if (ch === ' ' || ch === '\t') out += ' ';
+                else if (FOLD[ch] !== undefined) out += FOLD[ch];
+                else return null;
+            }
+            out = out.replace(/\s+/g, ' ').trim();
+            return out || null;
+        }
+        // longest start of the label that fits in n cells, preferring whole words
+        function fitLabel(s, n) {
+            if (s.length <= n) return s;
+            const words = s.split(' ');
+            let t = '';
+            for (let k = 0; k < words.length; k++) {
+                const next = t ? t + ' ' + words[k] : words[k];
+                if (next.length > n) break;
+                t = next;
+            }
+            return t || s.slice(0, n);
+        }
+        function letterSrc(ch) {
+            if (ch === '-') return 'tx_dash.png';
+            if (ch === "'") return 'tx_apos.png';
+            return 'tx_' + ch + '.png';
+        }
+        function updateWeatherLine() {
+            if (!tempSys) return;
+            const cur = currentTemp();
+            let left;
+            if (cur) {
+                const s = String(Math.abs(cur.t));
+                const parts = [];
+                if (cur.t < 0) parts.push(['tx_minus.png', WL.sign_w]);
+                for (let k = 0; k < s.length; k++) parts.push([TEMP_D[Number(s[k])], WL.dig_w]);
+                parts.push([cur.unit === 2 ? 'tx_degf.png' : '89.png', WL.unit_w]);
+                let x = WL.right;
+                for (let k = parts.length - 1; k >= 0; k--) x -= parts[k][1];
+                left = x;
+                for (let k = 0; k < tempImgs.length; k++) {
+                    const im = tempImgs[k];
+                    if (k < parts.length) {
+                        im.setProperty(hmUI.prop.MORE, { x: x, y: WL.y, w: parts[k][1], h: 42 });
+                        im.setProperty(hmUI.prop.SRC, parts[k][0]);
+                        im.setProperty(hmUI.prop.VISIBLE, true);
+                        x += parts[k][1];
+                    } else im.setProperty(hmUI.prop.VISIBLE, false);
+                }
+                tempSys.setProperty(hmUI.prop.VISIBLE, false);
+            } else {
+                for (let k = 0; k < tempImgs.length; k++) tempImgs[k].setProperty(hmUI.prop.VISIBLE, false);
+                tempSys.setProperty(hmUI.prop.VISIBLE, true);
+                left = WL.right - 3 * WL.dig_w - WL.unit_w;      // room for the widest usual reading
+            }
+            const name = weatherCity();
+            const label = name === null ? null : cityLabel(name);
+            const room = Math.floor((left - WL.gap - WL.left) / WL.cell);
+            const text = label ? fitLabel(label, Math.min(room, WL.letters)) : '';
+            let x = left - WL.gap - text.length * WL.cell;
+            for (let k = 0; k < cityImgs.length; k++) {
+                const im = cityImgs[k];
+                const ch = k < text.length ? text[k] : ' ';
+                if (ch !== ' ') {
+                    im.setProperty(hmUI.prop.MORE, { x: x + k * WL.cell, y: WL.y + WL.word_dy, w: WL.cell, h: 38 });
+                    im.setProperty(hmUI.prop.SRC, letterSrc(ch));
+                    im.setProperty(hmUI.prop.VISIBLE, true);
+                } else im.setProperty(hmUI.prop.VISIBLE, false);
+            }
+        }
+        function toggleUnit() {
+            if (!currentTemp()) return;
+            const shown = unitPref || watchUnit();
+            unitPref = shown === 2 ? 1 : 2;
+            saveUnit(unitPref);
+            updateWeatherLine();
+        }
+        function refreshWeather() {
+            updateLocation();
+            updateWeatherLine();
+        }
+
         __$$module$$__.module = DeviceRuntimeCore.WatchFace({
             init_view() {
             timeSensor = hmSensor.createSensor(hmSensor.id.TIME);
             batSensor = hmSensor.createSensor(hmSensor.id.BATTERY);
             colorIndex = loadColor();
+            unitPref = loadUnit();
             loadBat();
             sampleBattery();
             try { batSensor.addEventListener(hmSensor.event.CHANGE, function () { sampleBattery(); }); } catch (e) {}
@@ -588,7 +737,7 @@
             globePin.setProperty(hmUI.prop.VISIBLE, false);
             loadGeo();
             try { weatherSensor = hmSensor.createSensor(hmSensor.id.WEATHER); } catch (e) { weatherSensor = null; }
-            try { weatherSensor.addEventListener(hmSensor.event.CHANGE, function () { updateLocation(); }); } catch (e) {}
+            try { weatherSensor.addEventListener(hmSensor.event.CHANGE, function () { refreshWeather(); }); } catch (e) {}
             updateLocation();
 
             hmUI.createWidget(hmUI.widget.TEXT_IMG, {
@@ -711,7 +860,7 @@
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
 
-            hmUI.createWidget(hmUI.widget.TEXT_IMG, {
+            tempSys = hmUI.createWidget(hmUI.widget.TEXT_IMG, {
               x: L.temp[0], y: L.temp[2], w: L.temp[1], h: L.bat_h,
               font_array: ["76.png","77.png","78.png","79.png","80.png","81.png","82.png","83.png","84.png","85.png"],
               padding: false, h_space: 0,
@@ -730,6 +879,25 @@
               type: hmUI.data_type.WEATHER_CURRENT,
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
+
+            // our own temperature (sign, up to 3 digits, unit) and the city name, placed by updateWeatherLine
+            for (let k = 0; k < 5; k++) {
+              const im = hmUI.createWidget(hmUI.widget.IMG, {
+                x: WL.right, y: WL.y, w: WL.dig_w, h: 42, src: TEMP_D[0],
+                show_level: hmUI.show_level.ONLY_NORMAL,
+              });
+              im.setProperty(hmUI.prop.VISIBLE, false);
+              tempImgs.push(im);
+            }
+            for (let k = 0; k < WL.letters; k++) {
+              const im = hmUI.createWidget(hmUI.widget.IMG, {
+                x: WL.left, y: WL.y + WL.word_dy, w: WL.cell, h: 38, src: 'tx_a.png',
+                show_level: hmUI.show_level.ONLY_NORMAL,
+              });
+              im.setProperty(hmUI.prop.VISIBLE, false);
+              cityImgs.push(im);
+            }
+            updateWeatherLine();
 
             console.log('Watch_Face.ScreenAOD');
 
@@ -780,6 +948,16 @@
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
 
+            // tap the weather line to switch between °c and °f
+            hmUI.createWidget(hmUI.widget.BUTTON, {
+              x: L.weather_tap[0], y: L.weather_tap[1], w: L.weather_tap[2], h: L.weather_tap[3],
+              text: '',
+              normal_src: '0_Empty.png',
+              press_src: '0_Empty.png',
+              click_func: () => { toggleUnit(); },
+              show_level: hmUI.show_level.ONLY_NORMAL,
+            });
+
             // tap anywhere on the clock to switch the minute colour
             hmUI.createWidget(hmUI.widget.BUTTON, {
               x: L.tap[0], y: L.tap[1], w: L.tap[2], h: L.tap[3],
@@ -796,7 +974,7 @@
                 applyColor();
                 hidePopup();
                 sampleBattery();
-                updateLocation();
+                refreshWeather();
               },
             });
             },

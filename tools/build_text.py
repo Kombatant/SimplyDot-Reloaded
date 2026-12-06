@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Build the weather-line text assets for SimplyDot Reloaded (v1.4.1+).
+
+- src/assets/tx_*.png   city-name letters (a-z, 0-9, - ') in the Doto dot font, styled like the
+                        weekday/month labels; one 25 x 38 cell per letter
+- src/assets/tx_degf.png  "°f" in the style of the existing "°c" (89.png)
+- src/assets/tx_minus.png minus sign for negative temperatures
+- Makes the images drawn over the globe transparent where they were black, by changing only their
+  palettes (alpha = brightness), so text no longer cuts black boxes out of the globe. Safe to rerun.
+
+Usage: python3 tools/build_text.py
+"""
+import os
+import struct
+import sys
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_globe import ASSETS, write_tga  # noqa: E402
+
+FONT = os.path.join(ASSETS, 'fonts', 'Doto-VariableFont_ROND,wght.ttf')
+# Matches the existing lbl_*.png / w_*.png labels (fitted against lbl_sat.png)
+FONT_SIZE, ROUND, WEIGHT, DX, DY = 42, 100, 800, 0.25, -10.5
+CELL_W, CELL_H = 25, 38
+CHARS = {c: c for c in 'abcdefghijklmnopqrstuvwxyz0123456789'}
+CHARS.update({'-': 'dash', "'": 'apos'})
+
+# images drawn on the bottom three lines, over the globe
+OVER_GLOBE = (['%d.png' % n for n in range(55, 65)] +      # BioCharge / heart rate digits (also the day)
+              ['%d.png' % n for n in range(65, 76)] +      # step digits and "steps"
+              ['%d.png' % n for n in range(76, 86)] +      # temperature (and battery) digits
+              ['87.png', '88.png', '89.png', '178.png', '179.png', 'heart_red.png'] +
+              ['%d.png' % n for n in range(134, 163)])     # weather icons
+
+
+def read_tga(path):
+    b = open(path, 'rb').read()
+    idlen = b[0]
+    return b, 18 + idlen
+
+
+def unmultiply_palette(path):
+    b, off = read_tga(path)
+    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4).astype(float).copy()
+    m = pal[:, :3].max(axis=1)
+    a = pal[:, 3] * m / 255.0
+    rgb = np.where(m[:, None] > 0, pal[:, :3] * 255.0 / np.maximum(m[:, None], 1), 0)
+    new = np.concatenate([np.round(rgb), np.round(a)[:, None]], axis=1).clip(0, 255).astype(np.uint8)
+    new[new[:, 3] == 0] = 0
+    with open(path, 'wb') as f:
+        f.write(b[:off] + new.tobytes() + b[off + 1024:])
+
+
+def glyph(ch, ss=4):
+    f = ImageFont.truetype(FONT, FONT_SIZE * ss)
+    f.set_variation_by_axes([ROUND, WEIGHT])
+    im = Image.new('L', (CELL_W * ss, CELL_H * ss), 0)
+    ImageDraw.Draw(im).text((DX * ss, DY * ss), ch, font=f, fill=255)
+    a = np.asarray(im.resize((CELL_W, CELL_H), Image.BOX)).astype(float) / 255.0
+    out = np.zeros((CELL_H, CELL_W, 4), np.uint8)
+    out[..., :3] = 255
+    out[..., 3] = np.round(np.round(a * 16) / 16 * 255).astype(np.uint8)
+    out[out[..., 3] == 0] = 0
+    return out
+
+
+def deg_f():
+    """89.png is "°c" on a ~4 px dot grid; keep the degree sign and stamp an "f" in place of the c."""
+    b, off = read_tga(os.path.join(ASSETS, '89.png'))
+    pw, h = struct.unpack('<HH', b[12:16])
+    w = struct.unpack('<H', b[22:24])[0]
+    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4)
+    px = np.frombuffer(b[off + 1024:off + 1024 + pw * h], np.uint8).reshape(h, pw)[:, :w]
+    rgba = pal[px].astype(float)
+    lum = rgba[..., :3].max(axis=2) * rgba[..., 3] / 255.0
+    dot = lum[15:20, 22:27].copy()          # one dot of the c's top row, centred at (24, 17)
+    out = lum.copy()
+    out[:, 10:] = 0                          # drop the c, keep the degree sign
+    cols = [12, 16, 20, 24]
+    rows = [5.75, 9.5, 13.25, 17, 21, 25, 28.5, 32]
+    pattern = ['..XX',
+               '.X..',
+               '.X..',
+               'XXXX',
+               '.X..',
+               '.X..',
+               '.X..',
+               '.X..']
+    for r, line in zip(rows, pattern):
+        for c, on in zip(cols, line):
+            if on == 'X':
+                y0, x0 = int(round(r)) - 2, c - 2
+                out[y0:y0 + 5, x0:x0 + 5] = np.maximum(out[y0:y0 + 5, x0:x0 + 5], dot)
+    img = np.zeros((h, w, 4), np.uint8)
+    img[..., :3] = 255
+    img[..., 3] = np.round(np.round(out / 255.0 * 32) / 32 * 255).astype(np.uint8)
+    img[img[..., 3] == 0] = 0
+    return img
+
+
+def minus():
+    """88.png's dash without the faint unlit dots around it, for negative temperatures."""
+    b, off = read_tga(os.path.join(ASSETS, '88.png'))
+    pw, h = struct.unpack('<HH', b[12:16])
+    w = struct.unpack('<H', b[22:24])[0]
+    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4)
+    px = np.frombuffer(b[off + 1024:off + 1024 + pw * h], np.uint8).reshape(h, pw)[:, :w]
+    rgba = pal[px].astype(float)
+    lum = rgba[..., :3].max(axis=2) * rgba[..., 3] / 255.0
+    lum[lum < 90] = 0
+    img = np.zeros((h, w, 4), np.uint8)
+    img[..., :3] = 255
+    img[..., 3] = np.round(np.round(lum / 255.0 * 32) / 32 * 255).astype(np.uint8)
+    img[img[..., 3] == 0] = 0
+    return img
+
+
+def main():
+    for ch, name in CHARS.items():
+        write_tga(os.path.join(ASSETS, 'tx_%s.png' % name), glyph(ch))
+    for n in OVER_GLOBE:
+        unmultiply_palette(os.path.join(ASSETS, n))
+    write_tga(os.path.join(ASSETS, 'tx_degf.png'), deg_f())
+    write_tga(os.path.join(ASSETS, 'tx_minus.png'), minus())
+    print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png' % (len(CHARS), len(OVER_GLOBE)))
+
+
+if __name__ == '__main__':
+    main()

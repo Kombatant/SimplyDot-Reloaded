@@ -18,4 +18,12 @@ python3 tools/build_globe.py ne_50m_land.geojson cities5000.txt
 
 The globe geometry (`CX`, `CY`, `R`, rows, columns) and the bucket count must match `GLOBE` and `GEO_BUCKETS` in `index.js`.
 
+## build_text.py
+
+Builds the weather-line text: the city-name letters `tx_a.png` … `tx_z.png`, `tx_0.png` … `tx_9.png`, `tx_dash.png` and `tx_apos.png` in the Doto font (styled like the weekday and month labels), plus `tx_degf.png` (°f) and `tx_minus.png`. It also makes the images drawn over the globe transparent where they were black, by changing only their palettes. It is safe to run again.
+
+```sh
+python3 tools/build_text.py
+```
+
 Data: land outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain); city names and coordinates from [GeoNames](https://www.geonames.org/) (CC BY 4.0).

@@ -5,7 +5,7 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 ![SimplyDot Reloaded: normal screen, battery estimate and always-on screen](docs/screenshot.png)
 
-*Left to right: the normal screen with the globe on Toronto, the same face in Tokyo with amber minutes, the battery-time estimate after tapping the battery, and the always-on screen.*
+*Left to right: the normal screen with the globe on Toronto, the same face in Tokyo with amber minutes, after tapping the battery (time left) and the weather line (°f), and the always-on screen.*
 
 ## Install
 
@@ -13,7 +13,7 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 1. Open this page on another screen (a computer, for example).
 2. In the **Zepp** app on your phone, go to **Profile → your watch → Developer Mode → Scan**.
-3. Scan the QR code. The watch face downloads from the [v1.4.0 release](../../releases/tag/v1.4.0) and installs on your watch.
+3. Scan the QR code. The watch face downloads from the [v1.4.1 release](../../releases/tag/v1.4.1) and installs on your watch.
 
 If you don't see **Developer Mode**, go to **Profile → Settings → About** and tap the Zepp logo 7 times.
 Your phone and watch must be signed in to the same Zepp account, and you need Zepp app 6.6.0 or newer.
@@ -21,7 +21,7 @@ Your phone and watch must be signed in to the same Zepp account, and you need Ze
 The QR code contains:
 
 ```
-zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.0/SimplyDot_Reloaded.zip
+zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.1/SimplyDot_Reloaded.zip
 ```
 
 You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../releases) and host it anywhere. Build your own QR code from its direct-download link with `https://` replaced by `zpkd1://`.
@@ -34,13 +34,14 @@ You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../re
 - **One-line date:** `sat 03 jan 2026`, with the full four-digit year.
 - **Battery time left.** Tap the battery line to show an estimate, such as `13d 20h left`, for 5 seconds. See [How the battery estimate works](#how-the-battery-estimate-works).
 - **Dotted globe that follows you.** A dot-matrix globe rises behind the bottom lines, turned so the place your weather comes from sits under a small marker. Land near you takes the minute colour and the rest stays grey. See [How the globe finds you](#how-the-globe-finds-you).
-- **Activity and weather:** steps, current temperature with a weather icon, BioCharge (%), and heart rate with a red heart.
+- **Weather line with your city:** `toronto 17°c` plus a weather icon. Tap the weather line to switch between °c and °f; your choice is remembered. Long city names are shortened to whole words where possible. Names in scripts the dot font can't draw (for example Chinese) are left out.
+- **Activity:** steps, BioCharge (%), and heart rate with a red heart.
 - **Always-on display:** hours and the coloured minutes on black.
 - **Layout:** all lines end on the same right edge, with equal spacing between them.
 
 ## How the globe finds you
 
-Watch faces can't read GPS, so the globe uses the city name from the Zepp weather data:
+Watch faces can't read GPS, so the globe (and the city on the weather line) uses the city name from the Zepp weather data:
 
 - The name is looked up in a built-in list of about 100,000 place names (every town of 5,000 people or more, plus foreign-language names of cities over a million). Variants such as `Toronto, ON` or `Toronto (CA)` also match.
 - It checks again whenever the weather data changes and each time the screen wakes. Only a new city name costs a lookup.
@@ -67,7 +68,7 @@ src/                  watch face package contents (what goes into device.zip)
   assets/             images in Zepp's TGA format (named .png), including the globe (gl_*.png)
   assets/geo_*.txt    city name → latitude/longitude lookup for the globe
 docs/                 screenshot and install QR code
-tools/build_globe.py  rebuilds the globe images, city lookup and land mask (see tools/README.md)
+tools/                rebuild the globe images, city lookup, land mask and weather-line letters (see tools/README.md)
 ```
 
 The images in `assets/` are not real PNG files. They are Zepp palette TGA images (RGBA palette, width padded to 16 px). Re-saving them as ordinary PNGs will break the face.
