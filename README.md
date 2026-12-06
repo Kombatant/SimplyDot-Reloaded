@@ -5,7 +5,7 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 ![SimplyDot Reloaded: normal screen, battery estimate and always-on screen](docs/screenshot.png)
 
-*Left to right: the normal screen with the globe on Toronto, the same face in Tokyo with amber minutes, after tapping the battery (time left) and the weather line (°f), and the always-on screen.*
+*Left to right: the normal screen with the globe on Toronto, the same face in Tokyo with amber minutes, in Oakland after tapping the battery (time left) and the weather line (°f), and the always-on screen.*
 
 ## Install
 
