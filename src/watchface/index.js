@@ -2,7 +2,8 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.3.1 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart
+    ** SimplyDot Reloaded v1.4.0 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** dotted globe that follows the weather location
     */
 
     try {
@@ -91,6 +92,7 @@
                 ampmN[i].setProperty(hmUI.prop.VISIBLE, on);
                 ampmA[i].setProperty(hmUI.prop.VISIBLE, on);
             }
+            recolorGlobe();
         }
         function nextColor() {
             colorIndex = (colorIndex + 1) % COLOR_COUNT;
@@ -270,6 +272,284 @@
             if (popupTimer) hidePopup(); else showPopup();
         }
 
+        // ---------- dotted globe that follows your location ----------
+        // The weather city is looked up in geo_NNN.txt (GeoNames), the globe is turned so that place
+        // sits under the marker at (px, py), and land dots are drawn as runs cut from 55-dot strip images.
+        // Sea dots are one fixed image. Land near the marker uses the minute colour, the rest is grey;
+        // three shades darken towards the rim. Bucket count and geometry must match tools/build_globe.py.
+        const GLOBE = { cx: 150, cy: 520, r: 234, px: 110, py: 420, cell: 7, row0: 41, row1: 72, cols: 55, near: 126, pool: 240 };
+        const GEO_BUCKETS = 128;
+        const GEO_KEYS = ['sd_geo_v', 'sd_geo_h', 'sd_geo_lat', 'sd_geo_lon'];
+        const GEO_FILE = 'simple_dot_geo.dat';
+        const GEO_MASK = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADP//8BCf///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJ////x////////AAAAAAAAAAAOAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAA////5////////4AAAAAQgAAD5/wAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAGA///+A////////AAAAB//wAAAAAAAAAAP8gAAAAAAAAAAAAAAAAAAAAAAAOH7n//5////////4AAAAB/8AAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAAAAAccIh5P/A/////////AAAAAPHAAAAAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAD/jG9///AP///////9AAAAACAAAAAAAT4AAAAn/+AAAAAAAAAAAAAAAAAAAAAf/7/z/8AAAf//////AAAAAAAAAAAAH8AAAB////AAAB/sAAAAAAAAAAAAAAPA4AA7/8AAAH/////+AAAAAAAAAAAAfAAAAP///+AAAAIAAAAAAAAAAAAAAAf+AYe+f/gAAD/////8AAAAAAAAAAAB4ACAP/////+HwAOAAAAAAAAAAAAAAA//+4/Y//4AAD/////wAAAAAAAAAAADwAHl////////4Af+AAAAAwAAAAAAAAOf/8O4///gAD/////wAAAAAAAAAAADwAf/////////8///gAAABAAAf/wAACAP//B8f//8AB////+wAAAAAAD/gAAAYAfv/////////////8AAAAAB///+H//n//n/D//+AB3////AAAAAAB//8AAQA+fv///////////////v+wAP////////f8H/zwf+AAf///4AAAAAAP///4MH///v/////////////////+AD/////////////4Z/4A///4AAAAAAAP///+M////v//////////////////8N/////////////wD/+A///wAQYAAAAf///+v///////////////////////4//////////////gf+YAf/+AA/8AAAA/8/+D///////////////////////BwP////////////7w//gAP/wAAf8AAAD/8//f//////////////////////+AOB////////////HIg/wAH/gAADAAAAP/z/////////////////////////+AAH///////////8Aw2PQAD/AAAAAAAA//H/////////////////////////+AAP///////////4AA/gAAB/AAAAAAAB/+H//////////////////////jv/AAAf///////////wAA/4QAAOAAAAAACB//n/////////////////////+A/4AAAA/7AH///////gAA/44AAAAAAAAAAB//g////////////////////++DwAAAAAn0AA///////4AA//4AAAAAAAABYA5+D///////////////////8AAHAAAAAADcAAP//////8AAf/+AAAAAAAAD8AC+m///////////////////wAAfgAAAAAMAAAH///////wCf/+AAAAAAAAA8AO+H///////////////////AAA/gAAAAB4AAAD////////A///AAAAAAAAB8AP4H//////////////////+AAB/AAAAAGAAAABf///////z///4AAAAAAAP/APz////////////////////AAA/AAAABQAAAABf///////x///8AAAAAAAPPA//////////////////////6AA8AAAAAAAAAAAn///////5///8AAAAAAAPfz//////////////////////+AA4AAAIAAAAAAAD///////////8AAAAAAAIfn//////////////////////7AAwAAAAAAAAAAAD///////////sAAAAAAAAef//////////////////////7ABAAAAAAAAAAAAB/////////+MPAAAAAAAAD///////////////////////7AAAAAAAAAAAAAAAf/////////wfgAAAAAAAf///////////////////////yAAAAAAAAAAAAAAAf/////////gfgAAAAAAAH///////////////////////iAAAAAAAAAAAAAAAP/////////5AAAAAAAAAD//////P/h//////////////DAAAAAAAAAAAAAAAP//////////AAAAAAAAAB/////H/+B/////////////+ECAAAAAAAAAAAAAAP////////+4AAAAAAAAAB//v/+AP+H/////////////8DAAAAAAAAAAAAAAAP////////wgAAAAAAAAH//jz/+AD+D/////////////4HwAAAAAAAAAAAAAAf////////gAAAAAAAAAH/4Fw/8AB/B////////////+APAAAAAAAAAAAAAAAP////////wAAAAAAAAAH/4E8f+Ph/g////////////8AIAAAAAAAAAAAAAAAP///////+AAAAAAAAAAH/gMPf////h///////////v4AMAAAAAAAAAAAAAAAP///////8AAAAAAAAAAH/AMCPP///g///////////ZwAMAAAAAAAAAAAAAAAH///////4AAAAAAAAAAH/AAGPP///g//////////8B4AcAAAAAAAAAAAAAAAH///////wAAAAAAAAAAH+AAYHn///g//////////+w4A4AAAAAAAAAAAAAAAD///////wAAAAAAAAAAAgf+ACHv//////////////g8D4AAAAAAAAAAAAAAAB///////4AAAAAAAAAAAh/+AAwE//////////////A8f4AAAAAAAAAAAAAAAB///////gAAAAAAAAAAB//+AAAA//////////////Ax/AAAAAAAAAAAAAAAAAP/////+AAAAAAAAAAAD///AAAB//////////////gn8AAAAAAAAAAAAAAAAAH/////8AAAAAAAAAAAH///4OAB//////////////gDAAAAAAAAAAAAAAAAAAH/////4AAAAAAAAAAAP///8P4z//////////////wCAAAAAAAAAAAAAAAAAADf////4AAAAAAAAAAAP/////////////////////wAAAAAAAAAAAAAAAAAAAD///3gYAAAAAAAAAAAP/////////P///////////wAAAAAAAAAAAAAAAAAAAAv//AAYAAAAAAAAAAQ//////////n///////////wAAAAAAAAAAAAAAAAAAAB3/+AAcAAAAAAAAAAB///////9//j///////////gAAAAAAAAAAAAAAAAAAAAb/+AAMgAAAAAAAAAD///////8//w3//////////AAAAAAAAAAAAAAAAAAAAAJ/+AAEAAAAAAAAAAH///////+f/8b//////////AAAAAAAAAAAAAAAAAAAAAM/+AAAgAAAAAAAAAH///////+f/84Af///////+QAAAAAAAAAAAAAAAAAAAAGf8AAAAAAAAAAAAAP////////P//+AP///////4wAAAAAAAAAAAAAAAAAAAAAP8AA/EAAAAAAAAAf////////H///AH///////ggAAAAAAAAAAAAAAAAAAAAAP+A4DgAAAAAAAAAf////////n//+AD//+P//8AAAAAAAAAAAAAAAAAAAAAAAP+B4A8AAAAAAAAAf////////n//+AAf/4P/+IAAAAAAAAAAAAAAAgAAAAAAAH/B4AB4AAAAAAAAf////////h//8AAf/gH/8YAAAAAAAAAAAAAAAAAAAAAAAD/vwAj9AAAAAAAAP////////x//4AAf/AD/8QAQAAAAAAAAAAAAAAAAAAAAAA//wAAAAAAAAAAAP////////4//wAAf+AD/+AAwAAAAAAAAAAAAAAAAAAAAAAH/wAAACAAAAAAAf////////4/+AAAf8AD//AAwAAAAAAAAAAAAAAAAAAAAAABH/AAAAAAAAAAAf////////8f8AAAP4AAP/gAwAAAAAAAAAAAAAAAAAAAAAAAD/gAAAAAAAAAAf////////+fwAAAPwAAP/gA4AAAAAAAAAAAAAAAAAAAAAAAA/gAAAAAAAAAAf/////////+AAAAHwAAP/wA8AAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAf/////////wAAAAHwAIN/gAWAAAAAAAAAAAAAAAAAAAAAAAADAD4AAAAAAAAP/////////wYAAAHwAAMfgAPAAAAAAAAAAAAAAAAAAAAAAAADgP/eAAAAAAAH//////////4AAADwAAIfABPAAAAAAAAAAAAAAAAAAAAAAAAByP/+AAAAAAAD//////////4AAAD4AAMEACNAAAAAAAAAAAAAAAAAAAAAAAAA9///gAAAAAAB//////////wAAABIAAMAAEHgAAAAAAAAAAAAAAAAAAAAAAAAM///wAAAAAAB//////////wAAAAMAAGAAAPgAAAAAAAAAAAAAAAAAAAAAAAAA///4AAAAAAAf/////////gAAAAMAADAAMDAAAAAAAAAAAAAAAAAAAAAAAAAA////gAAAAAAP/B///////gAAAAAABDgAeAAAAAAAAAAAAAAAAAAAAAAAAAAA////4AAAAAACAA///////AAAAAAAAzwA+AAAAAAAAAAAAAAAAAAAAAAAAAAA////4AAAAAAAAAP/////+AAAAAAAAZwB8AAAAAAAAAAAAAAAAAAAAAAAAAAB////4AAAAAAAAAD/////8AAAAAAAAfwH8AIAAAAAAAAAAAAAAAAAAAAAAAAB////8AAAAAAAAAH/////4AAAAAAAAHwf+AYAAAAAAAAAAAAAAAAAAAAAAAAD////8AAAAAAAAAH/////gAAAAAAAAHwf8+YAAAAAAAAAAAAAAAAAAAAAADAH/////gAAAAAAAAH/////gAAAAAAAAD4f8ATwAAAAAAAAAAAAAAAAAAAAAAAH/////4AAAAAAAAH/////AAAAAAAAAD4f58BzAAAAAAAAAAAAAAAAAAAAAAAH/////+AAAAAAAAD////+AAAAAAAAAB+P5wA74AAAAAAAAAAAAAAAAAAAAAAH//////4AAAAAAAB////8AAAAAAAAAA8C54+f/AAAAAAAAAAAAAAAAAAAAAAH//////+AAAAAAAA////8AAAAAAAAAAcAB4AH/wYAAAAAAAAAAAAAAAAAAAAH///////gAAAAAAA////8AAAAAAAAAAMABoAA/zwAAAAAAAAAAAAAAAAAAAAH///////gAAAAAAA////8AAAAAAAAAAHsAAAI/8BAAAAAAAAAAAAAAAAAAAAD///////gAAAAAAAf///8AAAAAAAAAAB/AABA/8AAAAAAAAAAAAAAAAAAAAAB///////gAAAAAAAf///8AAAAAAAAAAAD//gAvMAUAAAAAAAAAAAAAAAAAAAB///////gAAAAAAAf///8AAAAAAAAAAAABiAAAHgCAAAAAAAAAAAAAAAAAAAA///////AAAAAAAAf///+AAAAAAAAAAAAAEAACBgAAAAAAAAAAAAAAAAAAAAA//////+AAAAAAAAP///+AAAAAAAAAAAAAADiCAAAAAAAAAAAAAAAAAAAAAAAf/////8AAAAAAAAf///+AQAAAAAAAAAAAAD+CAAAAAAAQAAAAAAAAAAAAAAAP/////4AAAAAAAAf///+AwAAAAAAAAAAAAD+HAAAAAAAAAAAAAAAAAAAAAAAP/////4AAAAAAAA////+BwAAAAAAAAAAAB38HgAAAAAAAAAAAAAAAAAAAAAAH/////4AAAAAAAA////+D4AAAAAAAAAAAD/+HwAAAAAAAAAAAAAAAAAAAAAAB/////4AAAAAAAA////8PwAAAAAAAAAAAH//HwAABABAAAAAgAAAAAAAAAAAA/////4AAAAAAAB////wPwAAAAAAAAAAAP///wAAAAGAAAAAAAAAAAAAAAAAAf////4AAAAAAAA////gPgAAAAAAAAAAAP///4AAAAAAAAAAAAAAAAAAAAAAAP////wAAAAAAAAf//+APgAAAAAAAAAAAf///8AAAAAAAAAAAAAAAAAAAAAAAP////wAAAAAAAAf//+APgEAAAAAAAAAH////+AAIAAAAAAAAAAAAAAAAAAAAP////gAAAAAAAAP//+AfAAAAAAAAAAAf////+AAEAAAAAAAAAAAAAAAAAAAAP////gAAAAAAAAP///AfAAAAAAAAAAA//////gAAAAAAAAAAAAAAAAAAAAAAf///4AAAAAAAAAP///AfAAAAAAAAAAA//////gAAAAAAAAAAAAAAAAAAAAAAf///gAAAAAAAAAP//+AOAAAAAAAAAAB//////wAAAAAAAAAAAAAAAAAAAAAAf///AAAAAAAAAAH//4AEAAAAAAAAAAA//////4AAAAAAAAAAAAAAAAAAAAAAf///AAAAAAAAAAH//4AAAAAAAAAAAAB//////4AAAAAAAAAAAAAAAAAAAAAAf///AAAAAAAAAAH//4AAAAAAAAAAAAA//////8AAAAAAAAAAAAAAAAAAAAAAf//+AAAAAAAAAAD//4AAAAAAAAAAAAA//////8AAAAAAAAAAAAAAAAAAAAAA///8AAAAAAAAAAB//gAAAAAAAAAAAAAf/////8AAAAAAAAAAAAAAAAAAAAAA///8AAAAAAAAAAB//gAAAAAAAAAAAAAf/////4AAAAAAAAAAAAAAAAAAAAAA///4AAAAAAAAAAA//AAAAAAAAAAAAAAf/////4AAAAAAAAAAAAAAAAAAAAAA///wAAAAAAAAAAA/+AAAAAAAAAAAAAAf/gP//4AAAAAAAAAAAAAAAAAAAAAA///gAAAAAAAAAAA/4AAAAAAAAAAAAAAf8AH//wAAAAAAAAAAAAAAAAAAAAAA///AAAAAAAAAAAAcAAAAAAAAAAAAAAAeAAF//gAAAAAAAAAAAAAAAAAAAAAB//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//gAABgAAAAAAAAAAAAAAAAAB//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/AAAAwAAAAAAAAAAAAAAAAAD//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/AAAAQAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAA8AAAAAAAAAAAAAAAAAB/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAAAAD/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAAAAD/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAADwAAAAAAAAAAAAAAAAAD/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAAAHAAAAAAAAAAAAAAAAAAB/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAeAAAAAAAAAAAAAAAAAAH/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAAAAAH+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAP+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAAAAAH/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4BwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAP4AAAAAf//PgHj/wAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAH//+AAD//////////wAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAEB////8A////////////yAAAAAAAAAAAAAAAAAAAAAB/8AAAAAAAAAAAAAAAHn////8D/////////////8AAAAAAAAAAAAAAAAAAAAM/+AAAAAAAABED+/nJ//////4//////////////+8AAAAAAAAAAAAAAAAAAAP/+AAAAAAAA/////////////x////////////////4AAAAAAAAAAAAABPAAAF5/AAAAAAAB/////////////v////////////////wAAAAAAAAABkAAB///v///AAAAAAAP/////////////////////////////+QAAAAAAAABj2/sAf/////+AAAAAAA//////////////////////////////4AAAAAAAC/////////////wAAAAAAf//////////////////////////////gAAAAAAB/////////////4AAAAAA////////////////////////////////gAAAAAD/////////////8AAAAAAf////////////////////////////////zgAAAAA/////////////AEAAD8A/////////////////////////////////+AAAAD4D////////////w7AAH+Az///////////////////////////////+AAAAAAAA////////////4AfA/gAf///////////////////////////////+AAAAAAB///////////////wAAA//////////////////////////////////AAAAAAAP//////////////8D////////////////////////////////////8AAAH////////////////////////////////////////////////////////+A//H/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////';
+        const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+
+        let weatherSensor = null;
+        let globeSea = null, globePin = null;
+        let globeImgs = [];             // pool of strip images
+        let globeCls = [];              // shade class shown by each pool image (0-2 colour, 3-5 grey)
+        let globeShown = 0;             // pool images in use
+        let globeColor = -1;            // minute colour the strips were drawn with
+        let globeAt = null;             // [lat, lon] (tenths of a degree) currently drawn
+        let dots = null;                // per-dot constants, filled once
+        let maskVals = null;            // GEO_MASK decoded to 6-bit values
+        let lastCity = null;            // weather city name last handled
+        // location: h = hash of the city name it came from, lat/lon in tenths of a degree
+        let geo = { ok: false, h: 0, lat: 0, lon: 0 };
+
+        function isLand(lat, lon) {
+            if (!maskVals) {
+                maskVals = new Uint8Array(GEO_MASK.length);
+                for (let k = 0; k < GEO_MASK.length; k++) maskVals[k] = B64.indexOf(GEO_MASK[k]);
+            }
+            let r = Math.floor(90 - lat), c = Math.floor(lon + 180);
+            if (r < 0) r = 0; else if (r > 179) r = 179;
+            c = ((c % 360) + 360) % 360;
+            const bit = r * 360 + c;
+            const v = maskVals[Math.floor(bit / 6)];
+            return v >= 0 && ((v >> (5 - bit % 6)) & 1) === 1;
+        }
+
+        // Every dot's position in the "user at the front, north up" frame never changes, nor does its
+        // shade class, so both are worked out once. Screen S = Rx(a) * Ry(b) * V puts the front point V=(0,0,1)
+        // under the marker, so V = Ry(b)^T * Rx(a)^T * S.
+        function prepareDots() {
+            const G = GLOBE;
+            const sb = (G.px - G.cx) / G.r, cb = Math.sqrt(1 - sb * sb);
+            const sa = -((G.cy - G.py) / G.r) / cb, ca = Math.sqrt(1 - sa * sa);
+            const list = [];
+            for (let j = G.row0; j <= G.row1; j++) {
+                for (let i = 0; i < G.cols; i++) {
+                    const x = i * G.cell + 3.5, y = j * G.cell + 3.5;
+                    const X = (x - G.cx) / G.r, Y = (G.cy - y) / G.r;
+                    const d2 = X * X + Y * Y;
+                    if (d2 > 1) continue;
+                    const Z = Math.sqrt(1 - d2);
+                    const y1 = Y * ca + Z * sa, z1 = -Y * sa + Z * ca;
+                    const vx = X * cb - z1 * sb, vz = X * sb + z1 * cb;
+                    const shade = Z > 0.67 ? 0 : (Z > 0.33 ? 1 : 2);
+                    const near = Math.sqrt((x - G.px) * (x - G.px) + (y - G.py) * (y - G.py)) <= G.near;
+                    list.push({ i: i, j: j, vx: vx, vy: y1, vz: vz, cls: (near ? 0 : 3) + shade });
+                }
+            }
+            dots = list;
+        }
+
+        function stripSrc(cls) {
+            return cls < 3 ? 'gl_a' + colorIndex + '_' + cls + '.png' : 'gl_g' + (cls - 3) + '.png';
+        }
+
+        // runs of neighbouring land dots with the same shade, for a location in tenths of a degree
+        function globeRuns(lat10, lon10) {
+            if (!dots) prepareDots();
+            const f = lat10 / 10 * Math.PI / 180, l = lon10 / 10 * Math.PI / 180;
+            const sf = Math.sin(f), cf = Math.cos(f), sl = Math.sin(l), cl = Math.cos(l);
+            const ex = -sl, ey = cl;                                 // east
+            const nx = -sf * cl, ny = -sf * sl, nz = cf;             // north
+            const ux = cf * cl, uy = cf * sl, uz = sf;               // the location itself
+            const runs = [];
+            let cur = null;
+            for (let k = 0; k < dots.length; k++) {
+                const d = dots[k];
+                const wx = d.vx * ex + d.vy * nx + d.vz * ux;
+                const wy = d.vx * ey + d.vy * ny + d.vz * uy;
+                const wz = d.vy * nz + d.vz * uz;
+                const lat = Math.asin(Math.max(-1, Math.min(1, wz))) * 180 / Math.PI;
+                const lon = Math.atan2(wy, wx) * 180 / Math.PI;
+                if (!isLand(lat, lon)) { cur = null; continue; }
+                if (cur && cur.j === d.j && cur.i + cur.n === d.i && cur.cls === d.cls) cur.n++;
+                else { cur = { i: d.i, j: d.j, n: 1, cls: d.cls }; runs.push(cur); }
+            }
+            return runs;
+        }
+
+        function drawGlobe() {
+            if (!globeSea) return;
+            if (!geo.ok) {
+                globeSea.setProperty(hmUI.prop.VISIBLE, false);
+                globePin.setProperty(hmUI.prop.VISIBLE, false);
+                for (let k = 0; k < globeShown; k++) globeImgs[k].setProperty(hmUI.prop.VISIBLE, false);
+                globeShown = 0;
+                globeAt = null;
+                return;
+            }
+            if (globeAt && globeAt[0] === geo.lat && globeAt[1] === geo.lon) { recolorGlobe(); return; }
+            const runs = globeRuns(geo.lat, geo.lon);
+            const n = Math.min(runs.length, GLOBE.pool);
+            if (runs.length > GLOBE.pool) console.log('globe: ' + runs.length + ' runs, pool ' + GLOBE.pool);
+            const c = GLOBE.cell;
+            for (let k = 0; k < n; k++) {
+                const run = runs[k], im = globeImgs[k];
+                im.setProperty(hmUI.prop.MORE, { x: run.i * c, y: run.j * c, w: run.n * c, h: c });
+                im.setProperty(hmUI.prop.SRC, stripSrc(run.cls));
+                globeCls[k] = run.cls;
+                if (k >= globeShown) im.setProperty(hmUI.prop.VISIBLE, true);
+            }
+            for (let k = n; k < globeShown; k++) globeImgs[k].setProperty(hmUI.prop.VISIBLE, false);
+            globeShown = n;
+            globeAt = [geo.lat, geo.lon];
+            globeColor = colorIndex;
+            globePin.setProperty(hmUI.prop.SRC, 'gl_pin' + colorIndex + '.png');
+            globeSea.setProperty(hmUI.prop.VISIBLE, true);
+            globePin.setProperty(hmUI.prop.VISIBLE, true);
+        }
+
+        function recolorGlobe() {
+            if (!globeSea || globeColor === colorIndex) return;
+            for (let k = 0; k < globeShown; k++) {
+                if (globeCls[k] < 3) globeImgs[k].setProperty(hmUI.prop.SRC, stripSrc(globeCls[k]));
+            }
+            globePin.setProperty(hmUI.prop.SRC, 'gl_pin' + colorIndex + '.png');
+            globeColor = colorIndex;
+        }
+
+        // ---------- location from the weather city ----------
+        function cityKey(s) {
+            return String(s).replace(/\s+/g, ' ').trim().toLowerCase();
+        }
+        function utf8(s) {
+            const out = [];
+            for (let k = 0; k < s.length; k++) {
+                let c = s.charCodeAt(k);
+                if (c >= 0xd800 && c < 0xdc00 && k + 1 < s.length) {
+                    const d = s.charCodeAt(k + 1);
+                    if (d >= 0xdc00 && d < 0xe000) { c = 0x10000 + ((c - 0xd800) << 10) + (d - 0xdc00); k++; }
+                }
+                if (c < 0x80) out.push(c);
+                else if (c < 0x800) out.push(0xc0 | (c >> 6), 0x80 | (c & 63));
+                else if (c < 0x10000) out.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+                else out.push(0xf0 | (c >> 18), 0x80 | ((c >> 12) & 63), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+            }
+            return out;
+        }
+        function fnv1a(bytes) {
+            let h = 0x811c9dc5;
+            for (let k = 0; k < bytes.length; k++) h = Math.imul((h ^ bytes[k]) >>> 0, 0x01000193) >>> 0;
+            return h;
+        }
+        function readAsset(name) {
+            try {
+                const [st, err] = hmFS.stat_asset(name);
+                if (err !== 0 || !st || !(st.size > 0)) return null;
+                const buf = new Uint8Array(st.size);
+                const fd = hmFS.open_asset(name, hmFS.O_RDONLY);
+                hmFS.read(fd, buf.buffer, 0, st.size);
+                hmFS.close(fd);
+                return buf;
+            } catch (e) { return null; }
+        }
+        function parseInt10(buf, k, end) {
+            let neg = false, v = 0, any = false;
+            if (buf[k] === 45) { neg = true; k++; }
+            for (; k < end; k++) {
+                const ch = buf[k];
+                if (ch < 48 || ch > 57) break;
+                v = v * 10 + (ch - 48); any = true;
+            }
+            return any ? (neg ? -v : v) : NaN;
+        }
+        // line format: name<TAB>lat*10<TAB>lon*10
+        function lookupName(key) {
+            const b = utf8(key);
+            if (!b.length) return null;
+            const num = fnv1a(b) % GEO_BUCKETS;
+            const buf = readAsset('geo_' + (num < 10 ? '00' : (num < 100 ? '0' : '')) + num + '.txt');
+            if (!buf) return null;
+            let s = 0;
+            while (s < buf.length) {
+                let e = s;
+                while (e < buf.length && buf[e] !== 10) e++;
+                if (e - s > b.length && buf[s + b.length] === 9) {
+                    let same = true;
+                    for (let k = 0; k < b.length; k++) if (buf[s + k] !== b[k]) { same = false; break; }
+                    if (same) {
+                        let p = s + b.length + 1;
+                        const lat = parseInt10(buf, p, e);
+                        while (p < e && buf[p] !== 9) p++;
+                        const lon = parseInt10(buf, p + 1, e);
+                        if (lat >= -900 && lat <= 900 && lon >= -1800 && lon <= 1800) return [lat, lon];
+                        return null;
+                    }
+                }
+                s = e + 1;
+            }
+            return null;
+        }
+        // "Toronto", "Toronto, ON", "Toronto - Downtown", "Toronto (CA)" all find Toronto
+        function lookupCity(key) {
+            const tries = [key];
+            const add = function (t) { t = t.trim(); if (t && tries.indexOf(t) < 0) tries.push(t); };
+            add(key.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+/g, ' '));
+            add(key.split(',')[0]);
+            add(key.split(' - ')[0]);
+            for (let k = 0; k < tries.length; k++) {
+                const r = lookupName(tries[k]);
+                if (r) return r;
+            }
+            return null;
+        }
+
+        function saveGeo() {
+            const vals = [1, geo.h, geo.lat, geo.lon];
+            try { for (let i = 0; i < vals.length; i++) hmFS.SysProSetInt(GEO_KEYS[i], vals[i]); } catch (e) {}
+            try {
+                const buf = new Int32Array(vals);
+                const fd = hmFS.open(GEO_FILE, hmFS.O_WRONLY | hmFS.O_CREAT | hmFS.O_TRUNC);
+                hmFS.write(fd, buf.buffer, 0, buf.length * 4);
+                hmFS.close(fd);
+            } catch (e) {}
+        }
+        function setGeo(v) {
+            if (v[0] === 1 && v[2] >= -900 && v[2] <= 900 && v[3] >= -1800 && v[3] <= 1800) {
+                geo = { ok: true, h: v[1], lat: v[2], lon: v[3] };
+                return true;
+            }
+            return false;
+        }
+        function loadGeo() {
+            try {
+                if (setGeo(GEO_KEYS.map(k => hmFS.SysProGetInt(k)))) return;
+            } catch (e) {}
+            try {
+                const [st, err] = hmFS.stat(GEO_FILE);
+                if (err === 0 && st && st.size >= 16) {
+                    const buf = new Int32Array(4);
+                    const fd = hmFS.open(GEO_FILE, hmFS.O_RDONLY);
+                    hmFS.read(fd, buf.buffer, 0, 16);
+                    hmFS.close(fd);
+                    if (setGeo(Array.from(buf))) {
+                        try { for (let i = 0; i < 4; i++) hmFS.SysProSetInt(GEO_KEYS[i], buf[i]); } catch (e) {}
+                    }
+                }
+            } catch (e) {}
+        }
+
+        function weatherCity() {
+            try {
+                const fw = weatherSensor.getForecastWeather();
+                const name = fw && fw.cityName;
+                return (typeof name === 'string' && name.trim()) ? name : null;
+            } catch (e) { return null; }
+        }
+        // Called at start, on every wake and whenever the weather data changes.
+        // Only a new city name costs a file read; an unknown name keeps the last place found.
+        function updateLocation() {
+            const name = weatherCity();
+            if (name !== null && name !== lastCity) {
+                lastCity = name;
+                const key = cityKey(name);
+                const h = fnv1a(utf8(key)) & 0x7fffffff;
+                if (!(geo.ok && geo.h === h)) {
+                    const r = lookupCity(key);
+                    if (r) {
+                        geo = { ok: true, h: h, lat: r[0], lon: r[1] };
+                        saveGeo();
+                    }
+                }
+            }
+            drawGlobe();
+        }
+
         __$$module$$__.module = DeviceRuntimeCore.WatchFace({
             init_view() {
             timeSensor = hmSensor.createSensor(hmSensor.id.TIME);
@@ -285,6 +565,31 @@
               src: '2.png',
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
+
+            // dotted globe, under everything else; hidden until a location is known
+            globeSea = hmUI.createWidget(hmUI.widget.IMG, {
+              x: 0, y: GLOBE.row0 * GLOBE.cell, src: 'gl_sea.png',
+              show_level: hmUI.show_level.ONLY_NORMAL,
+            });
+            globeSea.setProperty(hmUI.prop.VISIBLE, false);
+            for (let k = 0; k < GLOBE.pool; k++) {
+              const im = hmUI.createWidget(hmUI.widget.IMG, {
+                x: 0, y: GLOBE.row0 * GLOBE.cell, w: GLOBE.cell, h: GLOBE.cell, src: 'gl_g0.png',
+                show_level: hmUI.show_level.ONLY_NORMAL,
+              });
+              im.setProperty(hmUI.prop.VISIBLE, false);
+              globeImgs.push(im);
+              globeCls.push(3);
+            }
+            globePin = hmUI.createWidget(hmUI.widget.IMG, {
+              x: GLOBE.px - 9, y: GLOBE.py - 9, src: 'gl_pin' + colorIndex + '.png',
+              show_level: hmUI.show_level.ONLY_NORMAL,
+            });
+            globePin.setProperty(hmUI.prop.VISIBLE, false);
+            loadGeo();
+            try { weatherSensor = hmSensor.createSensor(hmSensor.id.WEATHER); } catch (e) { weatherSensor = null; }
+            try { weatherSensor.addEventListener(hmSensor.event.CHANGE, function () { updateLocation(); }); } catch (e) {}
+            updateLocation();
 
             hmUI.createWidget(hmUI.widget.TEXT_IMG, {
               x: L.bio[0], y: L.bio[2], w: L.bio[1], h: L.small_h,
@@ -491,6 +796,7 @@
                 applyColor();
                 hidePopup();
                 sampleBattery();
+                updateLocation();
               },
             });
             },

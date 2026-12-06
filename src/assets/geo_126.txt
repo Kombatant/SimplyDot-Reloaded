@@ -1,0 +1,769 @@
+'ali shahr	289	511
+'s-gravenland	519	46
+abdanan	330	474
+abu hummus	311	303
+abū qīr	313	301
+achern	486	81
+adendorf	533	104
+adhanah	370	353
+agde	433	35
+agidel'	559	539
+aguazul	52	-725
+ahiwara	214	814
+aizenay	467	-16
+ajmer	265	746
+al bada'i' al wusta	260	437
+al bawīţī	283	289
+al hindīyah	325	442
+al hoceima	353	-39
+al qahirah al jadidah	300	314
+al qaţrānah	313	360
+al wajh	262	365
+al ḩāmūl	313	311
+aleksandrovskoye	447	430
+altinkum	374	273
+alwa tirunagari	86	779
+amadora	388	-92
+ambohitrolomahitsy	-187	477
+ambon	-37	1282
+ampelakia	380	235
+andreapol’	567	323
+anlong reab	123	1030
+anlong thnaot	125	1042
+antananaryvas	-189	475
+antaruya	369	307
+anūpshahr	284	783
+arafo	283	-164
+aral moreira	-229	-556
+arauquita	70	-714
+artova	401	363
+arys	424	688
+ash shallāl	118	344
+ashoknagar	246	777
+athmallik	207	845
+atholi	114	758
+avalon	-412	1749
+avocado heights	340	-1180
+azangaro	-149	-702
+babīlā	335	363
+bad vilbel	502	87
+baekrajan	-68	1109
+bagnols-sur-ceze	442	46
+bailen	381	-38
+baiquan	476	1261
+baladruz	337	451
+balwyn	-378	1451
+balykchy	425	762
+balykshi	471	519
+ban kèngkok	164	1052
+bansud	129	1215
+baracoa	203	-745
+barpathar	263	939
+barra de santana	-75	-360
+barsێlۆna	414	22
+baruwāli	305	747
+bayamo	204	-766
+bayanaul	508	757
+beersheba	313	348
+behlana	307	768
+beninshiti	63	56
+berrouaghia	361	29
+betera	396	-5
+bhagwantnagar	262	808
+bhardua	249	838
+bhīm tāl	293	796
+bidokht	343	588
+bilara	262	737
+bilohirsk	451	346
+bima	-85	1187
+biruch	506	384
+bla	130	-58
+boditi	70	379
+boisbriand	456	-738
+borj el amri	367	99
+boticas	417	-77
+bounantinfla	68	-59
+braslovce	463	150
+brod	451	180
+bruay-la-buissiere	505	26
+bràsílíà	-158	-479
+buco zau	-48	126
+budapest xxiii. kerület	474	191
+budhana	293	775
+bueng kan	184	1037
+bueyuek agri	396	441
+buna hir	345	742
+buon tur	125	1080
+burscheid	511	71
+bützow	538	120
+bānsātārkheda	238	793
+cacoal	-114	-614
+cadereyta jiménez	256	-1000
+cankova	467	160
+carachi	249	670
+cattagrama	223	918
+cavan	540	-74
+cesano	421	123
+cesario lange	-232	-480
+cessnock	-328	1514
+ch'ing-p'u-hsien	312	1211
+chacabuco	-346	-605
+chalisgaon	205	750
+chapada dos guimarães	-155	-557
+charles hill	-223	201
+chen yang	418	1234
+chen'nai	131	803
+chennasamudram	111	779
+chermside west	-274	1530
+chiang-ling	304	1122
+chiautla de tapia	183	-986
+chikmagalūr	133	758
+ching-wian si	237	1130
+chisten'koye	449	340
+chūbīn dar	362	499
+cilegon	-60	1061
+cimislia	465	288
+cintruenigo	421	-18
+circoiscrizione v	451	77
+ciudad cuauhtémoc	222	-978
+clemencia	106	-753
+cocos	-142	-445
+colares	-9	-483
+coldwater	419	-850
+cologna	509	70
+colonial park	403	-768
+commercy	488	56
+corralejo	287	-139
+corumbaiba	-181	-486
+cosamaloapan	184	-958
+coulounieix-chamiers	452	7
+coursan	432	31
+craigmore	-347	1387
+crateús	-52	-407
+crato	-72	-394
+cristina	-222	-453
+croix-des-bouquets	186	-722
+csepel-kiralyerdo	474	191
+csongrad	467	201
+csurgo	463	171
+cuengues	382	393
+cwlen	509	70
+cẩm châu	411	1211
+dagon	168	962
+dakor	228	731
+dalbandin	289	644
+daryapur kalan	288	770
+daule	-19	-800
+dedifla	73	-66
+delījān	340	507
+den burg	531	48
+deomali	272	955
+deqen	300	907
+deux-montagnes	455	-739
+dietenhofen	494	107
+dijkot	312	730
+dobczyce	499	201
+domusnovas	393	86
+dos de mayo	-270	-547
+doukouya	64	-56
+douéra	367	29
+downtown dieppe	461	-647
+doxey	201	-992
+duarte	341	-1180
+dubai motor city	250	552
+dugny	490	24
+dzindzou	411	1211
+dâr-ül-beydâ	336	-76
+džajpur	269	758
+east maitland	-328	1516
+east moline	415	-904
+east patchogue	408	-730
+east somerville	424	-711
+eccles	535	-23
+ejido san lorenzo cuauhtenco	193	-998
+el caire	301	312
+eldersburg	394	-770
+elisabethville	-117	275
+emanzimtoti	-301	309
+emlichheim	526	69
+equador	-69	-367
+er-riyad	247	467
+erevan	402	445
+erskineville	-339	1512
+ettenheim	483	78
+faaa	-176	-1496
+feodosiya	450	354
+fiesso	454	120
+florestopolis	-229	-514
+fockbek	543	96
+fontarron	404	-36
+fontoura xavier	-290	-523
+forest acres	340	-810
+friendly	388	-770
+fuco	261	1193
+fuente palmera	377	-51
+funyan bira	94	423
+futog	452	197
+fürstenberg	532	131
+fīniksa	334	-1121
+gaggenau	488	83
+gao	163	0
+gaosyongshih	226	1203
+garla-mare	442	228
+gasiyabad	287	774
+gharqabad	351	498
+gola bazar	263	834
+gong zhou	258	1149
+gotan	267	737
+goueda	62	-57
+gourane	76	-73
+goyerkāta	267	890
+grimes	417	-938
+gualán	151	-894
+guangshui	316	1140
+guatraché	-377	-635
+gudźranwala	322	742
+gvangajho'u	231	1132
+głogówek	504	179
+haag in oberbayern	482	122
+hadano	354	1392
+hagenow	534	112
+ham duong	343	1087
+hamburga	536	100
+hambùrk	536	100
+hampden	393	-766
+hampton wick	514	-3
+haney	492	-1226
+hantai	331	1070
+harai	335	1312
+harsīn	343	476
+haydarabad	254	684
+hebertshausen	483	115
+heijo	390	1258
+heliópolis	-107	-383
+heong-yang si	269	1126
+hereford	521	-27
+heroyiv mariupolya	491	334
+hlanganani	-250	312
+hohota	408	1117
+hollinwood	535	-21
+hsuchow	340	1139
+hui-chou-ch’eng	231	1144
+hāthras	276	781
+iguatemi	-236	-464
+ilongero	-47	349
+ilovays’k	479	382
+imarui	-283	-488
+inada	364	1405
+indaw	242	961
+indio	337	-1162
+inocencia	-197	-519
+ipswich	521	12
+isenbuttel	524	106
+isfahāna	327	517
+isphahana	327	517
+itabaianinha	-113	-378
+itaja	-56	-369
+itapema	-271	-486
+itaperuçu	-252	-493
+ivanteyevka	560	379
+jacobsdal	-291	248
+jalhay	506	60
+jennings lodge	454	-1226
+jifeng	337	1057
+jinan-gun	358	1274
+joaquim pires	-35	-422
+jorf	315	-44
+josu	99	89
+juara	-113	-575
+jāwad	246	749
+ka ka mei jia	3	348
+ka ra ci	249	670
+ka'ohasi'unga	226	1203
+kaech’ŏn	397	1259
+kakata	65	-104
+kanata-lakes	453	-759
+kanchipuram	128	797
+kang	-237	228
+karabük	412	326
+karhal	270	789
+kasozi	0	305
+kathanian	316	748
+katoya	236	881
+kaurānwāli	304	741
+kawalu	-74	1082
+kefamenanu	-94	1245
+kendall park	404	-746
+keng tung	216	999
+khangah dogran	318	736
+khlung	125	1022
+khomeyn	336	501
+khorinsk	522	1098
+khotran	312	758
+khunti	231	853
+khŭm ângkôr ban	120	1052
+kicevo	415	210
+kilju	410	1293
+kimana	-28	375
+kinhwafu	291	1196
+kinrooi	511	57
+kirkuk	355	444
+kirkwall	590	-30
+kisaran	30	996
+kisela voda	419	215
+kiến an	208	1066
+kloten	475	86
+ko samui	95	999
+kodiébouman	62	-45
+kolasib	242	927
+koni	221	821
+kot isa khan	309	751
+kotamangalam	101	766
+kozhukkallur	115	757
+kozu	353	1392
+krasnogvardeyskoye	458	415
+krauchenwies	480	92
+kuala pahang	35	1035
+kulgam	336	750
+kullursandai	95	780
+kun ming	250	1027
+kwnmyng	250	1027
+kyaka ii refugee camp	4	311
+kéibly	60	-75
+kārimangalam	123	782
+kūttankuli	82	778
+la linea de la concepcion	362	-53
+labytnangi	667	664
+lake stickney	479	-1223
+lauda-königshofen	496	97
+laudenbach	496	87
+layla	223	467
+le vauclin	145	-608
+legden	520	71
+leon guanajuato	211	-1017
+les lilas	489	24
+lichtenau	516	89
+lintong	344	1092
+linzhou	243	1094
+liou-čou	243	1094
+listowel	437	-809
+liverdun	487	61
+liyadeu	247	467
+llucmajor	395	29
+loharu	284	758
+lohfelden	513	95
+loma plata	-224	-598
+lomas de barrillas	181	-945
+longmeadow	421	-726
+loos	506	30
+losino-petrovskiy	559	382
+lubuምbashi	-117	275
+luckeesarai	252	861
+lutang	295	1083
+lysterfield	-379	1453
+löbtau	510	137
+lübars	526	134
+machelen	509	44
+madan	415	249
+madyembeni	-248	310
+mae chan	201	999
+mahādula	213	791
+makubetsu	454	1418
+malāyer	343	488
+mar del plata	-380	-576
+maravatío de ocampo	199	-1004
+mardakan	405	501
+maria da fé	-223	-454
+marlin	313	-969
+marāgheh	374	462
+mashado	363	596
+maubara	-86	1252
+mbekenyera	-100	390
+mediolanum	455	92
+mei shan	300	1038
+mellouleche	352	110
+melrose park	419	-879
+melsele	512	43
+merta road	267	739
+meshkīn dasht	357	509
+messadine	358	106
+miaozi	366	1182
+miri	44	1140
+mision san pablo	257	-1001
+misrikh	274	805
+miyata	337	1307
+mombassa	-41	397
+moncao	-35	-453
+montefrio	373	-40
+montereau-fault-yonne	484	30
+moonee ponds	-378	1449
+moratalla	382	-19
+morton	406	-895
+mosoel	363	431
+muecheln	513	118
+murtosa	407	-86
+muskego	429	-881
+muzayri‘	231	538
+myyshan	300	1038
+mūllānpur	309	757
+nafplio	376	228
+nagatoro	361	1391
+nagod	246	806
+nagpwr	211	791
+nanchang, shenzhen	226	1138
+nanling	227	1000
+nantou	227	1133
+narkher	215	785
+narón	435	-82
+navoloki	575	420
+navàs	419	19
+negombo	72	798
+negresti-oas	479	234
+nemby	-254	-575
+ngọc hồi	209	1059
+nia valencia	79	1251
+nieuw-vennep	523	46
+niseko	428	1407
+nogueira da regedoura	410	-86
+nonoichi	365	1366
+north cowichan	488	-1237
+north la crosse	438	-912
+nossa senhora dos remédios	-40	-426
+nova darnytsya	504	307
+nova iorque	407	-740
+novelda	384	-8
+novodvinsk	644	408
+novolukoml’	547	292
+nowy jork	407	-740
+néa péramos	380	234
+oak park	419	-878
+oberwinterthur (kreis 2) / talacker	475	88
+obolensk	550	372
+ochsenfurt	497	101
+okahao	-179	151
+olympia	470	-1229
+olyphant	415	-756
+oostakker	511	38
+ouanaminthe	195	-717
+oud metha	252	553
+oyo	79	39
+ozerne	502	287
+pabradė	550	258
+paithan	195	754
+palamos	418	31
+palpala	-243	-652
+pandavarmangalam	92	779
+papantla de olarte	204	-973
+paracho de verduzco	196	-1020
+paracuru	-34	-390
+paraguacu	-215	-457
+pariyāpuram	110	759
+paszto	479	197
+pecel	475	193
+pequín	399	1164
+peruíbe	-243	-470
+peshawar	340	716
+pet	-320	1159
+phumĭ yoŭl toŭng	113	1047
+pinarāyi	118	755
+pindai	-145	-427
+piove di sacco-piovega	453	120
+pipalrawān	232	765
+pipili	201	858
+piracicaba	-227	-476
+pleinfeld	491	110
+plopşoru	448	234
+pocitos	219	-1023
+podu turcului	462	274
+poggio rusco	450	111
+pogo	104	-56
+pointe aux piments	-201	575
+ponnamaravati	103	785
+popcorn house	434	-803
+porto sant'elpidio	433	138
+porus	180	-774
+presidente dutra	-53	-445
+presidente olegario	-184	-464
+prichard	307	-881
+prudente de morais	-195	-442
+puconci	467	162
+puerto píritu	101	-650
+puerto salgar	55	-747
+punay	60	1212
+purepero de echaiz	199	-1020
+pādiyanallūr	132	802
+pʻrak	501	144
+qibah	274	443
+queretaro city	206	-1004
+rancho cordova	386	-1213
+raul soares	-201	-425
+raxaul	270	849
+raypur	212	816
+redovan	381	-9
+regensdorf	474	85
+reginopolis	-219	-492
+reguiba	336	67
+reinickendorf	526	133
+renala khurd	309	736
+renens	465	66
+rinopolis	-217	-507
+rio de janeiru	-229	-432
+rio do antônio	-144	-421
+riu de janeiro	-229	-432
+riverstone	-337	1509
+rives	454	55
+rizhao	354	1195
+robertsville	403	-743
+ronciglione	423	122
+roslindale	423	-711
+rostov ved don	472	397
+rosário do ivaí	-243	-512
+rothwell	524	-8
+rozzano	454	92
+rudarpur	264	836
+rumbeke	509	32
+rumonge	-40	294
+rutana	-39	300
+rutherford	408	-741
+rychvald	499	184
+rūnīz	292	538
+sabha	270	144
+sabroom	230	917
+saginaw township north	435	-840
+saint-cloud	488	22
+saint-jean-bonnefonds	455	44
+saint-nicolas	506	55
+sam sen nai	138	1006
+samare	532	501
+samch’ŏn	384	1253
+san francisco del valle	144	-890
+san giorgio del sannio	411	149
+san jeronimo cuatro vientos	193	-988
+san juan pueblo	156	-872
+san lucas tolimán	146	-911
+san mateo xoloc	197	-993
+san miniato	437	108
+san pedro garza garcía	257	-1004
+san rafael	-346	-683
+san ġiljan	359	145
+san'yanga	418	1234
+san-dieqo	327	-1172
+santa-daminga	185	-699
+santana do manhuacu	-201	-419
+santo antonio do jardim	-221	-467
+santo domingo de los colorados	-3	-792
+santo pipo	-271	-554
+sao miguel do anta	-207	-427
+saratamata	-153	1680
+sarbisheh	326	598
+sarimpur	256	840
+sassuolo	445	108
+sathamba	232	733
+sayyān	152	443
+sbiba	355	91
+schepdaal	508	42
+scotia	428	-740
+sderot	315	346
+seddouk	365	47
+serra preta	-122	-393
+settiyarpatti	94	775
+shadrinsk	561	636
+shahpur chakar	262	687
+shahrak-e goldasteh	356	513
+shaktinagar	164	774
+sheffield lake	415	-821
+shih-ch'eng	216	1103
+sidi ech chahmi	357	-5
+sinendé	103	24
+sinilian first	157	1205
+sint-kruis	512	32
+skarżysko-kamienna	511	209
+skoghall	593	135
+skåre	594	134
+sofja	427	233
+somers	426	-879
+songlingcun	403	1183
+sopo	49	-739
+south upi	68	1242
+springlands	-415	1739
+stara tura	488	177
+stokgol'm	593	181
+straja	479	256
+strzegom	510	164
+sukheke mandi	319	735
+sunshine coast	-267	1531
+superior	467	-921
+svilengrad	418	262
+swartz creek	430	-838
+swnjyangh	418	1234
+szerencs	482	212
+ta-lien-shih	389	1216
+tacámbaro de codallos	192	-1015
+tai wai	224	1142
+taibejus	251	1215
+taihe	301	1060
+tainanas	230	1202
+taishihe	337	1052
+talghar	433	772
+taman universiti	15	1036
+taznakht	306	-72
+tchang-šan	396	1182
+te aro	-413	1748
+telenesti	475	284
+teocelo	194	-970
+thái nguyên	216	1058
+tian jin shi	391	1172
+tie-jang	235	1164
+tiete	-231	-477
+tihvana	325	-1170
+tiong bahru estate	13	1038
+tonnerre	479	40
+torbay	477	-527
+tounfit	325	-52
+tres marias	-182	-452
+troitske	499	383
+truchiljas	-81	-790
+trélissac	452	8
+tubay	92	1255
+tucupita	91	-621
+tyumentsevo	533	815
+uberlandia	-189	-483
+uchzhun	380	1062
+udono	337	1360
+ueskuedar	410	290
+ulverstone	-412	1462
+umaria	235	808
+umm sa'ad	316	250
+undurkhaan	473	1107
+upplands vaesby	595	179
+uruçuca	-146	-393
+ust'-charyshskaya pristan'	524	837
+vadso	701	297
+val-des-sources	458	-719
+vammala	613	229
+vattalkundu	102	778
+vavuniya	88	805
+vedia	-345	-615
+ves'yegonsk	587	373
+vetraz-monthoux	462	63
+vila cova	413	-82
+vila flor	-90	133
+villadose	451	119
+villeneuve-tolosane	435	13
+vorotynsk	544	360
+voula	378	238
+vrindavan	276	777
+vukhu	314	1184
+várzea da roça	-116	-401
+wadayama	353	1349
+warnemuende	542	121
+warstein	514	83
+weehawken	408	-740
+wei-hsien	367	1191
+wendlingen am neckar	487	94
+west end of london	515	-2
+west village	407	-740
+westminster	398	-1050
+williams lake	521	-1221
+willowbrook	339	-1183
+wshakھ pٹnm	177	832
+wu xi shi	316	1203
+wu zhong zhen	380	1062
+wuzhishan	188	1095
+wxl kok rad	487	445
+wādi	171	770
+xiazhuang	364	1198
+xinye	325	1124
+yamanashi	357	1387
+yangjang si	219	1120
+yenicaga	408	320
+ylivieska	641	246
+yonedacho sendo	348	1348
+yong zhou shi	264	1116
+yongxing	290	1062
+yopal	53	-724
+yun-ch'eng	229	1120
+yuto	-236	-645
+zaozhuang	349	1176
+zavitinsk	501	1294
+zazeran	326	515
+zhang zhi shi	362	1131
+zharkent	442	800
+zhushan	238	1207
+zlotow	534	170
+zymna voda	498	239
+älmhult	566	141
+çayıralan	393	356
+āsasa	71	392
+āsika	196	847
+čanša	282	1130
+ōamishirasato	355	1404
+μανίλα	146	1210
+брысбен	-275	1530
+далянь	389	1216
+джэксонвилл	303	-817
+къазан	558	491
+кӧльн	509	70
+маракайба	106	-716
+осло	599	107
+порт-элизабет	-340	256
+суцянь	339	1183
+чанчүнь хот	439	1253
+яньчэн	334	1202
+ատտալիա	369	307
+բամակո	126	-80
+գազիանթեպ	371	374
+փրակ	501	144
+ברקיסימטו	101	-694
+מומבאי	191	729
+أوتاوا	454	-757
+ئاستانا	512	714
+بَيْرُوت	339	355
+جۆھانسبێرگ	-262	280
+دا نانج	161	1082
+داژو	312	1075
+دوبەی	251	553
+راولبندي	336	730
+لس آنجلس	341	-1182
+ناغويا	352	1369
+هیوستون	298	-954
+چلیابینسک	552	614
+یچنگ	307	1113
+मशहद	363	596
+मांडले	220	961
+रबाट	340	-68
+लुआंडा	-88	132
+सैन डिएगो	327	-1172
+ह्युस्टन	298	-954
+ह्यू	165	1076
+দার এস সালাম	-68	393
+ਢਾਕਾ	237	904
+அடிலெயிட்	-349	1386
+அவானா	231	-824
+கீவ்	505	305
+ఫీనిక్స్ నగరం	334	-1121
+ಢಾಕಾ	237	904
+ജക്കാർത്ത	-62	1068
+จี่หนาน	367	1170
+ชีราซ	296	525
+ကီးယက်မြို့	505	305
+ბელუ-ორიზონტი	-199	-439
+მაპუტუ	-260	326
+მონტევიდეო	-349	-562
+አንታልያ	369	307
+አክራ	56	-2
+ṭinṭâne	164	-102
+アンタルヤ	369	307
+オムスク	550	734
+上海市	312	1215
+利雅德	247	467
+布里斯本	-275	1530
+广州	231	1132
+臨沂	351	1183
+荊州	304	1122
+馬德里	404	-37
+난닝 시	228	1083
+마두라이	99	781
+몬테비데오	-349	-562
+바탐 섬	11	1040
+북경	399	1164
