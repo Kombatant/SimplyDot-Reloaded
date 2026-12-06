@@ -37,6 +37,9 @@ SCREEN_H = 514
 
 GEO_BUCKETS = 128
 ALT_NAME_MIN_POP = 1000000         # also index alternate (foreign-language) names of big cities
+GREEK_COUNTRIES = {'GR'}           # ...and the Greek-script names of every town in these countries
+GREEK = re.compile('[\u0370-\u03ff\u1f00-\u1fff]')
+GREEK_PLAIN = str.maketrans('άέήίόύώϊΐϋΰ', 'αεηιουωιιυυ')
 
 SEA = (0x15, 0x15, 0x15)
 GREYS = [(0x42, 0x42, 0x42), (0x36, 0x36, 0x36), (0x2a, 0x2a, 0x2a)]
@@ -214,6 +217,11 @@ def build_geo(cities, timezones):
                 if not a or (a.isupper() and len(a) <= 4) or 'http' in a or any(ch.isdigit() for ch in a):
                     continue
                 add(a, (1, pop), lat, lon, zone)
+        if f[8] in GREEK_COUNTRIES:
+            for a in alt.split(','):
+                if a and GREEK.search(a) and not any(ch.isdigit() for ch in a):
+                    add(a, (1, pop), lat, lon, zone)
+                    add(norm(a).translate(GREEK_PLAIN), (1, pop), lat, lon, zone)   # without accents
 
     buckets = [[] for _ in range(GEO_BUCKETS)]
     rows = 0

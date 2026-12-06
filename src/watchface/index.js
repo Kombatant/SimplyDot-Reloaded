@@ -2,7 +2,7 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.4.3 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** SimplyDot Reloaded v1.4.4 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
     ** dotted globe that follows the weather location, city name and °c/°f switch on the weather line
     */
 
@@ -503,6 +503,8 @@
             add(key.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+/g, ' '));
             add(key.split(',')[0]);
             add(key.split(' - ')[0]);
+            const n = tries.length;
+            for (let k = 0; k < n; k++) add(greekPlain(tries[k]));      // Greek without accents
             for (let k = 0; k < tries.length; k++) {
                 const r = lookupName(tries[k], tzq);
                 if (r) return r;
@@ -635,9 +637,25 @@
             else if (from === 2 && to === 1) t = (v - 32) * 5 / 9;
             return { t: Math.round(t), unit: to };
         }
-        // "Toronto, ON" -> "toronto"; accents folded; null if a letter can't be drawn
+        // Greek names (Greek towns are looked up by their Greek names too): strip accents for the lookup,
+        // and spell them in Latin letters for the dot font, e.g. "Θεσσαλονίκη" -> "thessaloniki"
+        const GREEK_PLAIN = {"ά":"α","έ":"ε","ή":"η","ί":"ι","ό":"ο","ύ":"υ","ώ":"ω","ϊ":"ι","ΐ":"ι","ϋ":"υ","ΰ":"υ"};
+        const GREEK_LATIN = {"α":"a","β":"v","γ":"g","δ":"d","ε":"e","ζ":"z","η":"i","θ":"th","ι":"i","κ":"k","λ":"l",
+            "μ":"m","ν":"n","ξ":"x","ο":"o","π":"p","ρ":"r","σ":"s","ς":"s","τ":"t","υ":"y","φ":"f","χ":"ch","ψ":"ps","ω":"o"};
+        function greekPlain(s) {
+            let out = '';
+            for (let k = 0; k < s.length; k++) out += GREEK_PLAIN[s[k]] || s[k];
+            return out;
+        }
+        function greekLatin(s) {
+            s = greekPlain(s).replace(/ου/g, 'ou').replace(/αυ/g, 'av').replace(/ευ/g, 'ev').replace(/γγ/g, 'ng');
+            let out = '';
+            for (let k = 0; k < s.length; k++) out += GREEK_LATIN[s[k]] || s[k];
+            return out;
+        }
+        // "Toronto, ON" -> "toronto"; accents folded; Greek spelled in Latin letters; null if a letter can't be drawn
         function cityLabel(name) {
-            let s = String(name).split(',')[0].replace(/\s*\(.*$/, '').toLowerCase();
+            let s = greekLatin(String(name).split(',')[0].replace(/\s*\(.*$/, '').toLowerCase());
             let out = '';
             for (let k = 0; k < s.length; k++) {
                 const ch = s[k];
