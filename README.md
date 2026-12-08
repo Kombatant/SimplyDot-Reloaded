@@ -13,7 +13,7 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 1. Open this page on another screen (a computer, for example).
 2. In the **Zepp** app on your phone, go to **Profile → your watch → Developer Mode → Scan**.
-3. Scan the QR code. The watch face downloads from the [v1.4.5 release](../../releases/tag/v1.4.5) and installs on your watch.
+3. Scan the QR code. The watch face downloads from the [v1.4.6 release](../../releases/tag/v1.4.6) and installs on your watch.
 
 If you don't see **Developer Mode**, go to **Profile → Settings → About** and tap the Zepp logo 7 times.
 Your phone and watch must be signed in to the same Zepp account, and you need Zepp app 6.6.0 or newer.
@@ -21,7 +21,7 @@ Your phone and watch must be signed in to the same Zepp account, and you need Ze
 The QR code contains:
 
 ```
-zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.5/SimplyDot_Reloaded.zip
+zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.6/SimplyDot_Reloaded.zip
 ```
 
 You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../releases) and host it anywhere. Build your own QR code from its direct-download link with `https://` replaced by `zpkd1://`.
@@ -32,7 +32,7 @@ You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../re
 
 - **Big clock with coloured minutes.** Tap the clock to cycle the minute colour: white, red, blue, YInMn blue (default), amber, yellow and purple. The am/pm marker (12-hour mode) follows the same colour, and your choice is remembered.
 - **One-line date:** `sat 03 jan 2026`, with the full four-digit year.
-- **Battery time left.** Tap the battery line to show an estimate, such as `13d 20h left`, for 5 seconds, then the whole charge's expected life, such as `total 17d 7h`, for another 5 seconds. See [How the battery estimate works](#how-the-battery-estimate-works).
+- **Battery time left.** Tap the battery line to show an estimate, such as `13d 20h left`, for 5 seconds, then the whole charge's expected life, such as `total 17d 7h`, for another 5 seconds. Tap again to skip ahead: from the time left to the total, from the total back to the battery. See [How the battery estimate works](#how-the-battery-estimate-works).
 - **Dotted globe that follows you.** A dot-matrix globe rises behind the bottom lines, turned so the place your weather comes from sits under a small marker. Land near you takes the minute colour and the rest stays grey. See [How the globe finds you](#how-the-globe-finds-you).
 - **Weather line with your city:** `toronto 17°c` plus a weather icon. Tap the weather line to switch between °c and °f; your choice is remembered. Long city names are shortened to whole words where possible. Greek names are spelled in Latin letters; names in other scripts the dot font can't draw (for example Chinese) are left out.
 - **Activity:** steps, BioCharge (%), and heart rate with a red heart.

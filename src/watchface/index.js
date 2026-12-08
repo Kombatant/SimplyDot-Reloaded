@@ -2,7 +2,7 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.4.5 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** SimplyDot Reloaded v1.4.6 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
     ** dotted globe that follows the weather location, city name and °c/°f switch on the weather line
     */
 
@@ -51,7 +51,7 @@
         let batteryText = null;
         let popupImgs = [];
         let popupTimer = null;
-        let popupTotal = null;          // tokens for the "total" step, or null when it has none
+        let popupTotal = null;          // tokens for the "total" step while it is still to come, else null
         // battery history: levels in %, times in minutes since 1970, rate in %/hour x1000
         let bat = { last: -1, lastT: 0, seg: -1, segT: 0, rate: 0, riseT: 0 };
 
@@ -253,11 +253,13 @@
             const e = estimate();
             drawPopup(popupTokens(e));
             popupTotal = totalTokens(e);
-            popupAfter(POPUP_MS, function () {
-                if (!popupTotal) { hidePopup(); return; }
-                drawPopup(popupTotal);
-                popupAfter(POPUP_MS, hidePopup);
-            });
+            popupAfter(POPUP_MS, function () { if (popupTotal) showTotal(); else hidePopup(); });
+        }
+        function showTotal() {
+            const t = popupTotal;
+            popupTotal = null;
+            drawPopup(t);
+            popupAfter(POPUP_MS, hidePopup);
         }
         function drawPopup(tokens) {
             // lay out right-to-left so the line ends on the shared right edge
@@ -293,8 +295,11 @@
             }
             if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, false);
         }
+        // a tap during the time left skips to the total; a tap during the total goes back to the battery
         function toggleBatteryPopup() {
-            if (popupTimer) hidePopup(); else showPopup();
+            if (!popupTimer) showPopup();
+            else if (popupTotal) showTotal();
+            else hidePopup();
         }
 
         // ---------- dotted globe that follows your location ----------
