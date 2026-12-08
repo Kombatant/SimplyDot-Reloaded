@@ -13,7 +13,8 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 1. Open this page on another screen (a computer, for example).
 2. In the **Zepp** app on your phone, go to **Profile → your watch → Developer Mode → Scan**.
-3. Scan the QR code. The watch face downloads from the [v1.4.6 release](../../releases/tag/v1.4.6) and installs on your watch.
+3. Scan the QR code. The watch face downloads from the [v1.4.7 release](../../releases/tag/v1.4.7) and installs on your watch.
+4. To check which version you have, look at the face's name under **Developer Mode**: it includes the version, e.g. `SimplyDot Reloaded 1.4.7`.
 
 If you don't see **Developer Mode**, go to **Profile → Settings → About** and tap the Zepp logo 7 times.
 Your phone and watch must be signed in to the same Zepp account, and you need Zepp app 6.6.0 or newer.
@@ -21,7 +22,7 @@ Your phone and watch must be signed in to the same Zepp account, and you need Ze
 The QR code contains:
 
 ```
-zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.6/SimplyDot_Reloaded.zip
+zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.7/SimplyDot_Reloaded.zip
 ```
 
 You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../releases) and host it anywhere. Build your own QR code from its direct-download link with `https://` replaced by `zpkd1://`.
@@ -84,7 +85,7 @@ cd src && zip -r -D -X ../device.zip . -x '.*' && cd ..
 zip SimplyDot_Reloaded.zip device.zip
 ```
 
-When you publish a release, attach the zip as `SimplyDot_Reloaded.zip`. The install QR code points at one specific release (`releases/download/<tag>/SimplyDot_Reloaded.zip`), so regenerate `docs/install-qr.png` and update the link above for each new release.
+When you publish a release, attach the zip as `SimplyDot_Reloaded.zip`. The install QR code points at one specific release (`releases/download/<tag>/SimplyDot_Reloaded.zip`), so regenerate `docs/install-qr.png` and update the link above for each new release. The Zepp app shows no version for watch faces, so the face's name carries it: update both `appName` fields in `src/app.json` along with `version`.
 
 ## Credits
 
