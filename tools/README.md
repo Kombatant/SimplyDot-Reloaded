@@ -21,10 +21,18 @@ The globe geometry (`CX`, `CY`, `R`, rows, columns) and the bucket count must ma
 
 ## build_text.py
 
-Builds the weather-line text: the city-name letters `tx_a.png` … `tx_z.png`, `tx_0.png` … `tx_9.png`, `tx_dash.png` and `tx_apos.png` in the Doto font (styled like the weekday and month labels), plus `tx_degf.png` (°f) and `tx_minus.png`. It also makes the images drawn over the globe transparent where they were black, by changing only their palettes. It is safe to run again.
+Builds the weather-line text: the city-name letters `tx_a.png` … `tx_z.png`, `tx_0.png` … `tx_9.png`, `tx_dash.png` and `tx_apos.png` in the Doto font (styled like the weekday and month labels), plus `tx_degf.png` (°f), `tx_minus.png` and the battery popup word `w_total.png`. It also makes the images drawn over the globe transparent where they were black, by changing only their palettes. It is safe to run again.
 
 ```sh
 python3 tools/build_text.py
+```
+
+## render_screenshot.py
+
+Renders `docs/screenshot.png`. Each panel runs the real `src/watchface/index.js` through `render_scene.js`, a Node mock of the Zepp OS API (clock, battery history, weather city, taps and waiting time are set per scene), then composites the images it draws the way the watch blends them. The scenes are listed in `SCENES`; the first label shows the version from `src/app.json`. It needs `node`, `numpy` and `Pillow`.
+
+```sh
+python3 tools/render_screenshot.py
 ```
 
 Data: land outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain); city names and coordinates from [GeoNames](https://www.geonames.org/) (CC BY 4.0).

@@ -2,7 +2,7 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.4.4 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** SimplyDot Reloaded v1.4.5 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
     ** dotted globe that follows the weather location, city name and °c/°f switch on the weather line
     */
 
@@ -37,7 +37,7 @@
         const MONTHS = ["lbl_jan.png", "lbl_feb.png", "lbl_mar.png", "lbl_apr.png", "lbl_may.png", "lbl_jun.png", "lbl_jul.png", "lbl_aug.png", "lbl_sep.png", "lbl_oct.png", "lbl_nov.png", "lbl_dec.png"];
         const AOD_H = ["90.png","91.png","92.png","93.png","94.png","95.png","96.png","97.png","98.png","99.png"];
 
-        const WORDS = {"d": ["w_d.png", 21], "h": ["w_h.png", 21], "left": ["w_left.png", 94], "learning": ["w_learning.png", 356], "charging": ["w_charging.png", 202]};        // key -> [image, width]
+        const WORDS = {"d": ["w_d.png", 21], "h": ["w_h.png", 21], "left": ["w_left.png", 94], "learning": ["w_learning.png", 356], "charging": ["w_charging.png", 202], "total": ["w_total.png", 118]};        // key -> [image, width]
         const BAT_D = ["76.png","77.png","78.png","79.png","80.png","81.png","82.png","83.png","84.png","85.png"];
         const BAT_KEYS = ['sd_bat_v', 'sd_bat_last', 'sd_bat_lastT', 'sd_bat_seg', 'sd_bat_segT', 'sd_bat_rate', 'sd_bat_riseT'];
         const BAT_FILE = 'simple_dot_battery.dat';
@@ -51,6 +51,7 @@
         let batteryText = null;
         let popupImgs = [];
         let popupTimer = null;
+        let popupTotal = null;          // tokens for the "total" step, or null when it has none
         // battery history: levels in %, times in minutes since 1970, rate in %/hour x1000
         let bat = { last: -1, lastT: 0, seg: -1, segT: 0, rate: 0, riseT: 0 };
 
@@ -189,7 +190,7 @@
                 saveBat();
             }
         }
-        // returns {charging:true} | {learning:true} | {hours:n}
+        // returns {charging:true} | {learning:true} | {hours:n, since:n} (since = hours since the last charge)
         function estimate() {
             const lvl = batLevel();
             const now = nowMin();
@@ -210,29 +211,55 @@
                 r = cur;
             }
             if (!(r > 0)) return { learning: true };
-            return { hours: lvl / r };
+            return { hours: lvl / r, since: Math.max(0, hrs) };
         }
         // compact so it fits the larger font: "13d 20h left", "9h left"
-        function popupTokens(e) {
-            if (e.charging) return [['w', 'charging']];
-            if (e.learning) return [['w', 'learning']];
-            let total = Math.max(1, Math.round(e.hours));
+        function durationTokens(hours) {
+            let total = Math.max(1, Math.round(hours));
             let days = Math.floor(total / 24), hrs = total % 24;
             if (days > 99) { days = 99; hrs = 0; }
             const t = [];
             if (days > 0) t.push(['n', String(days)], ['u', 'd']);
             if (hrs > 0 || days === 0) t.push(['n', String(hrs)], ['u', 'h']);
-            t.push(['w', 'left']);
             return t;
         }
-        function hidePopup() {
+        function popupTokens(e) {
+            if (e.charging) return [['w', 'charging']];
+            if (e.learning) return [['w', 'learning']];
+            return durationTokens(e.hours).concat([['w', 'left']]);
+        }
+        // whole charge: time since the last charge plus the time left, "total 17d 6h"
+        function totalTokens(e) {
+            if (!(e.hours > 0)) return null;
+            return [['w', 'total']].concat(durationTokens(e.since + e.hours));
+        }
+        function stopPopupTimer() {
             if (popupTimer) { try { timer.stopTimer(popupTimer); } catch (e) {} popupTimer = null; }
+        }
+        // one-shot timer: a huge period, stopped when it fires
+        function popupAfter(ms, fn) {
+            stopPopupTimer();
+            popupTimer = timer.createTimer(ms, 2147483647, function () { stopPopupTimer(); fn(); }, {});
+        }
+        function hidePopup() {
+            stopPopupTimer();
+            popupTotal = null;
             for (let i = 0; i < popupImgs.length; i++) popupImgs[i].setProperty(hmUI.prop.VISIBLE, false);
             if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, true);
         }
+        // tap: time left for 5 s, then the total for 5 s (skipped while charging or learning), then the battery
         function showPopup() {
             sampleBattery();
-            const tokens = popupTokens(estimate());
+            const e = estimate();
+            drawPopup(popupTokens(e));
+            popupTotal = totalTokens(e);
+            popupAfter(POPUP_MS, function () {
+                if (!popupTotal) { hidePopup(); return; }
+                drawPopup(popupTotal);
+                popupAfter(POPUP_MS, hidePopup);
+            });
+        }
+        function drawPopup(tokens) {
             // lay out right-to-left so the line ends on the shared right edge
             const items = [];
             let x = L.popup.right;
@@ -265,8 +292,6 @@
                 }
             }
             if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, false);
-            if (popupTimer) { try { timer.stopTimer(popupTimer); } catch (e) {} }
-            popupTimer = timer.createTimer(POPUP_MS, 2147483647, function () { hidePopup(); }, {});
         }
         function toggleBatteryPopup() {
             if (popupTimer) hidePopup(); else showPopup();
@@ -979,7 +1004,7 @@
               popupImgs.push(im);
             }
 
-            // tap the battery line to show the estimated time left for 5 seconds
+            // tap the battery line to show the estimated time left, then the total, 5 seconds each
             hmUI.createWidget(hmUI.widget.BUTTON, {
               x: L.bat_tap[0], y: L.bat_tap[1], w: L.bat_tap[2], h: L.bat_tap[3],
               text: '',

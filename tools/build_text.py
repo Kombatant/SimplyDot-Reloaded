@@ -5,6 +5,7 @@
                         weekday/month labels; one 25 x 38 cell per letter
 - src/assets/tx_degf.png  "°f" in the style of the existing "°c" (89.png)
 - src/assets/tx_minus.png minus sign for negative temperatures
+- src/assets/w_total.png  "total" for the battery popup, cropped to its ink like w_left.png
 - Makes the images drawn over the globe transparent where they were black, by changing only their
   palettes (premultiplied: colour kept, alpha = brightness), so text no longer cuts black boxes out of
   the globe and looks the same over black. Safe to rerun.
@@ -27,6 +28,7 @@ FONT_SIZE, ROUND, WEIGHT, DX, DY = 42, 100, 800, 0.25, -10.5
 CELL_W, CELL_H = 25, 38
 CHARS = {c: c for c in 'abcdefghijklmnopqrstuvwxyz0123456789'}
 CHARS.update({'-': 'dash', "'": 'apos'})
+POPUP_WORDS = ['total']        # w_total.png for the battery popup ("total 17d 6h")
 
 # images drawn on the bottom three lines, over the globe
 OVER_GLOBE = (['%d.png' % n for n in range(55, 65)] +      # BioCharge / heart rate digits (also the day)
@@ -132,6 +134,30 @@ def minus():
     return img
 
 
+def word(text, ss=4):
+    """A whole word for the battery popup (w_*.png), cropped to its ink like w_left.png."""
+    f = ImageFont.truetype(FONT, FONT_SIZE * ss)
+    f.set_variation_by_axes([ROUND, WEIGHT])
+    w = CELL_W * len(text) + 8
+    im = Image.new('L', (w * ss, CELL_H * ss), 0)
+    ImageDraw.Draw(im).text((DX * ss, DY * ss), text, font=f, fill=255)
+    a = np.round(np.asarray(im.resize((w, CELL_H), Image.BOX)).astype(float) / 255.0 * 16) / 16
+    cols = np.where(a.max(axis=0) > 0)[0]
+    a = a[:, cols.min():cols.max() + 1]
+    out = np.zeros(a.shape + (4,), np.uint8)
+    out[..., :3] = 255
+    out[..., 3] = np.round(a * 255).astype(np.uint8)
+    out[out[..., 3] == 0] = 0
+    return out
+
+
+def build_words():
+    for t in POPUP_WORDS:
+        img = word(t)
+        write_tga(os.path.join(ASSETS, 'w_%s.png' % t), img)
+        print('w_%s.png  width %d' % (t, img.shape[1]))
+
+
 def main():
     for ch, name in CHARS.items():
         write_tga(os.path.join(ASSETS, 'tx_%s.png' % name), glyph(ch))
@@ -140,6 +166,7 @@ def main():
     write_tga(os.path.join(ASSETS, 'tx_degf.png'), deg_f())
     write_tga(os.path.join(ASSETS, 'tx_minus.png'), minus())
     print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png' % (len(CHARS), len(OVER_GLOBE)))
+    build_words()
 
 
 if __name__ == '__main__':
