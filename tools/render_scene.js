@@ -7,7 +7,8 @@
 //   battery, steps, bio, hr, temp, icon (weather icon index, 3 = sun), city, unit (saved °c/°f choice:
 //   1 °c, 2 °f), watchF (true: the watch itself is set to °f, so temp is in °f), colour (0-6),
 //   aod (true: always-on screen), bat {last, seg, sinceH, rate} (battery history: level now, level at
-//   the last charge, hours since it, learned rate in %/h), taps ['battery', 'weather', ...],
+//   the last charge, hours since it, learned rate in %/h, riseMin: minutes since a rise was seen live,
+//   which makes the face show it as charging), taps ['battery', 'weather', ...],
 //   wait (seconds to let pass after the taps).
 'use strict';
 const fs = require('fs');
@@ -121,7 +122,8 @@ if (sc.colour !== undefined) sysPro.simple_dot_minute_colour = sc.colour + 1;
 if (sc.unit) sysPro.simple_dot_temp_unit = sc.unit;
 if (sc.bat) {
     const nowMin = Math.floor(clock / 60000);
-    const v = [1, sc.bat.last, nowMin, sc.bat.seg, nowMin - Math.round(sc.bat.sinceH * 60), Math.round((sc.bat.rate || 0) * 1000), 0];
+    const v = [1, sc.bat.last, nowMin, sc.bat.seg, nowMin - Math.round(sc.bat.sinceH * 60), Math.round((sc.bat.rate || 0) * 1000),
+               sc.bat.riseMin === undefined ? 0 : nowMin - sc.bat.riseMin];
     ['sd_bat_v', 'sd_bat_last', 'sd_bat_lastT', 'sd_bat_seg', 'sd_bat_segT', 'sd_bat_rate', 'sd_bat_riseT'].forEach((k, i) => { sysPro[k] = v[i]; });
 }
 

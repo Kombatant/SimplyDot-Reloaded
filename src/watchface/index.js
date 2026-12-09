@@ -42,6 +42,10 @@
         const BAT_KEYS = ['sd_bat_v', 'sd_bat_last', 'sd_bat_lastT', 'sd_bat_seg', 'sd_bat_segT', 'sd_bat_rate', 'sd_bat_riseT'];
         const BAT_FILE = 'simple_dot_battery.dat';
         const POPUP_MS = 5000;
+        const ICONS = { bolt: ['178.png', 26] };     // key -> [image, width]
+        const BAT_ICON = ['bat_1.png', 'bat_2.png', 'bat_3.png', 'bat_4.png'];   // 1-4 inner rows lit
+        const BAT_ICON_X = L.batt[0] + L.batt[1] - ICONS.bolt[1];   // where the number's blank unit sits (388)
+        const CHARGE_CHECK_MS = 60000;  // while charging, look again this often so the line ends on time
 
         let colorIndex = DEFAULT_COLOR;
         let minuteN = [], minuteA = [], ampmN = [], ampmA = [];
@@ -49,9 +53,13 @@
         let timeSensor = null;
         let batSensor = null;
         let batteryText = null;
+        let batteryIcon = null;         // the battery after the number, filled by level
         let popupImgs = [];
         let popupTimer = null;
         let popupTotal = null;          // tokens for the "total" step while it is still to come, else null
+        let chargeImgs = [];            // the "charging 76 (bolt)" line, shown instead of the battery line
+        let chargeTimer = null;
+        let seenT = 0;                  // when the battery was last sampled (minutes), this run only
         // battery history: levels in %, times in minutes since 1970, rate in %/hour x1000
         let bat = { last: -1, lastT: 0, seg: -1, segT: 0, rate: 0, riseT: 0 };
 
@@ -171,6 +179,8 @@
             const lvl = batLevel();
             if (lvl < 0) return;
             const now = nowMin();
+            const seen = Math.max(bat.lastT, seenT);              // last time the level was looked at
+            seenT = now;
             if (bat.lastT <= 0 || bat.last < 0 || now < bat.lastT) {   // first run or clock moved back
                 bat.last = lvl; bat.lastT = now; bat.seg = lvl; bat.segT = now; bat.riseT = 0;
                 saveBat();
@@ -179,7 +189,7 @@
             // count a rise as charging if it is 2% or more, or reaches 100% (ignores 1% wobbles)
             if (lvl >= bat.last + 2 || (lvl > bat.last && lvl === 100)) {
                 closeSegment();
-                bat.riseT = (now - bat.lastT <= 10) ? now : 0;     // "charging" only when seen live
+                bat.riseT = (now - seen <= 10) ? now : 0;           // "charging" only when seen live
                 bat.last = lvl; bat.lastT = now; bat.seg = lvl; bat.segT = now;
                 saveBat();
             } else if (lvl < bat.last) {
@@ -190,12 +200,17 @@
                 saveBat();
             }
         }
+        // the watch gives watch faces no charging signal: a live rise counts as charging for 20 minutes
+        function isCharging() {
+            const now = nowMin();
+            return bat.riseT > 0 && now >= bat.riseT && now - bat.riseT < 20;
+        }
         // returns {charging:true} | {learning:true} | {hours:n, since:n} (since = hours since the last charge)
         function estimate() {
             const lvl = batLevel();
             const now = nowMin();
             if (lvl < 0) return { learning: true };
-            if (bat.riseT > 0 && now - bat.riseT < 20) return { charging: true };
+            if (isCharging()) return { charging: true };
             const d = bat.seg - lvl;
             const hrs = (now - bat.segT) / 60;
             const learned = bat.rate > 0 ? bat.rate / 1000 : 0;
@@ -245,11 +260,43 @@
             stopPopupTimer();
             popupTotal = null;
             for (let i = 0; i < popupImgs.length; i++) popupImgs[i].setProperty(hmUI.prop.VISIBLE, false);
-            if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, true);
+            updateBatteryLine();
         }
-        // tap: time left for 5 s, then the total for 5 s (skipped while charging or learning), then the battery
-        function showPopup() {
+        // the top line: "76 (battery)" from the system, or "charging 76 (bolt)" drawn by us
+        function updateBatteryLine() {
+            const lvl = batLevel();
+            const charging = lvl >= 0 && isCharging();
+            if (charging && popupTimer) {               // started charging while the popup was up
+                stopPopupTimer();
+                popupTotal = null;
+                for (let i = 0; i < popupImgs.length; i++) popupImgs[i].setProperty(hmUI.prop.VISIBLE, false);
+            }
+            if (charging && !chargeTimer) {
+                try { chargeTimer = timer.createTimer(CHARGE_CHECK_MS, CHARGE_CHECK_MS, function () { updateBatteryLine(); }, {}); } catch (e) {}
+            } else if (!charging && chargeTimer) {
+                try { timer.stopTimer(chargeTimer); } catch (e) {}
+                chargeTimer = null;
+            }
+            if (popupTimer) return;                     // the popup owns the line for now
+            if (charging) layoutLine([['w', 'charging'], ['n', String(lvl)], ['i', 'bolt']], chargeImgs);
+            else for (let i = 0; i < chargeImgs.length; i++) chargeImgs[i].setProperty(hmUI.prop.VISIBLE, false);
+            if (batteryIcon && lvl >= 0) batteryIcon.setProperty(hmUI.prop.SRC, BAT_ICON[batIconIndex(lvl)]);
+            showBatteryNumber(!charging);
+        }
+        // never empty, so it can't be read as a 0: one row below 38%, then a row per 25%
+        function batIconIndex(lvl) {
+            return lvl >= 88 ? 3 : lvl >= 63 ? 2 : lvl >= 38 ? 1 : 0;
+        }
+        function showBatteryNumber(on) {
+            if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, on);
+            if (batteryIcon) batteryIcon.setProperty(hmUI.prop.VISIBLE, on);
+        }
+        function onBattery() {
             sampleBattery();
+            updateBatteryLine();
+        }
+        // tap: time left for 5 s, then the total for 5 s (skipped while learning), then the battery
+        function showPopup() {
             const e = estimate();
             drawPopup(popupTokens(e));
             popupTotal = totalTokens(e);
@@ -262,6 +309,12 @@
             popupAfter(POPUP_MS, hidePopup);
         }
         function drawPopup(tokens) {
+            layoutLine(tokens, popupImgs);
+            for (let i = 0; i < chargeImgs.length; i++) chargeImgs[i].setProperty(hmUI.prop.VISIBLE, false);
+            showBatteryNumber(false);
+        }
+        // tokens: ['w', word] | ['u', unit letter] | ['n', digits] | ['i', icon]; imgs: the pool to draw with
+        function layoutLine(tokens, imgs) {
             // lay out right-to-left so the line ends on the shared right edge
             const items = [];
             let x = L.popup.right;
@@ -271,6 +324,10 @@
                     const [src, w] = WORDS[val];
                     x -= w;
                     items.push({ src, x, y: L.popup.word_y, w, h: L.popup.word_h });
+                } else if (kind === 'i') {
+                    const [src, w] = ICONS[val];
+                    x -= w;
+                    items.push({ src, x, y: L.popup.dig_y, w, h: L.popup.dig_h });
                 } else {
                     for (let j = val.length - 1; j >= 0; j--) {
                         x -= L.popup.dig_w;
@@ -281,23 +338,27 @@
                 // blank that digit images carry themselves, so every space looks the same
                 const prev = i > 0 ? tokens[i - 1][0] : 'w';
                 if (kind === 'u' && prev === 'n') x -= L.popup.unit_gap;
+                else if (kind === 'i' && prev === 'n') {}    // icon right after the number, as the battery line has it
                 else if (kind !== 'n' && prev !== 'n') x -= L.popup.gap_ww;
                 else x -= L.popup.gap;
             }
-            for (let i = 0; i < popupImgs.length; i++) {
+            for (let i = 0; i < imgs.length; i++) {
                 const it = items[i];
                 if (it) {
-                    popupImgs[i].setProperty(hmUI.prop.MORE, { x: it.x, y: it.y, w: it.w, h: it.h, src: it.src });
-                    popupImgs[i].setProperty(hmUI.prop.VISIBLE, true);
+                    imgs[i].setProperty(hmUI.prop.MORE, { x: it.x, y: it.y, w: it.w, h: it.h, src: it.src });
+                    imgs[i].setProperty(hmUI.prop.VISIBLE, true);
                 } else {
-                    popupImgs[i].setProperty(hmUI.prop.VISIBLE, false);
+                    imgs[i].setProperty(hmUI.prop.VISIBLE, false);
                 }
             }
-            if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, false);
         }
-        // a tap during the time left skips to the total; a tap during the total goes back to the battery
+        // a tap during the time left skips to the total; a tap during the total goes back to the battery.
+        // While charging the line already says so, and a tap does nothing.
         function toggleBatteryPopup() {
-            if (!popupTimer) showPopup();
+            if (!popupTimer) {
+                onBattery();
+                if (!isCharging()) showPopup();
+            }
             else if (popupTotal) showTotal();
             else hidePopup();
         }
@@ -777,7 +838,7 @@
             unitPref = loadUnit();
             loadBat();
             sampleBattery();
-            try { batSensor.addEventListener(hmSensor.event.CHANGE, function () { sampleBattery(); }); } catch (e) {}
+            try { batSensor.addEventListener(hmSensor.event.CHANGE, function () { onBattery(); }); } catch (e) {}
 
             console.log('Watch_Face.ScreenNormal');
             hmUI.createWidget(hmUI.widget.IMG, {
@@ -925,9 +986,14 @@
               x: L.batt[0], y: L.batt[2], w: L.batt[1], h: L.bat_h,
               font_array: ["76.png","77.png","78.png","79.png","80.png","81.png","82.png","83.png","84.png","85.png"],
               padding: false, h_space: 0,
-              unit_sc: '178.png', unit_tc: '178.png', unit_en: '178.png',
+              unit_sc: 'bat_gap.png', unit_tc: 'bat_gap.png', unit_en: 'bat_gap.png',   // blank: room for the icon
               align_h: hmUI.align.RIGHT,
               type: hmUI.data_type.BATTERY,
+              show_level: hmUI.show_level.ONLY_NORMAL,
+            });
+            batteryIcon = hmUI.createWidget(hmUI.widget.IMG, {
+              x: BAT_ICON_X, y: L.batt[2], w: ICONS.bolt[1], h: L.bat_h,
+              src: BAT_ICON[batIconIndex(Math.max(0, batLevel()))],
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
 
@@ -1009,6 +1075,17 @@
               popupImgs.push(im);
             }
 
+            // "charging 76 (bolt)": the word, up to three digits and the bolt; hidden unless charging
+            for (let i = 0; i < 5; i++) {
+              const im = hmUI.createWidget(hmUI.widget.IMG, {
+                x: 0, y: L.popup.dig_y, src: BAT_D[0],
+                show_level: hmUI.show_level.ONLY_NORMAL,
+              });
+              im.setProperty(hmUI.prop.VISIBLE, false);
+              chargeImgs.push(im);
+            }
+            updateBatteryLine();
+
             // tap the battery line to show the estimated time left, then the total, 5 seconds each
             hmUI.createWidget(hmUI.widget.BUTTON, {
               x: L.bat_tap[0], y: L.bat_tap[1], w: L.bat_tap[2], h: L.bat_tap[3],
@@ -1043,8 +1120,8 @@
               resume_call: function () {
                 updateYear();
                 applyColor();
-                hidePopup();
                 sampleBattery();
+                hidePopup();                // also redraws the battery line
                 refreshWeather();
               },
             });

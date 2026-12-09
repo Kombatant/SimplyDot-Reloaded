@@ -36,9 +36,10 @@ def version():
 
 SCENES = [
     ('v%s · weather city: Toronto' % version(), 'America/Toronto',
-     {'city': 'Toronto', 'colour': 3, 'date': [2026, 1, 3], 'time': [21, 51, 45]}),
-    ('Tokyo, amber minutes', 'Asia/Tokyo',
-     {'city': 'Tokyo', 'colour': 4, 'date': [2026, 1, 4], 'time': [11, 51, 45]}),
+     {'city': 'Toronto', 'colour': 3, 'date': [2026, 1, 3], 'time': [21, 51, 45], 'battery': 64}),
+    ('Tokyo, amber minutes, charging', 'Asia/Tokyo',
+     {'city': 'Tokyo', 'colour': 4, 'date': [2026, 1, 4], 'time': [11, 51, 45],
+      'bat': {'last': 76, 'seg': 76, 'sinceH': 0, 'riseMin': 2}}),
     ('after tapping battery and weather', 'America/Los_Angeles',
      {'city': 'Oakland', 'colour': 3, 'unit': 1, 'watchF': True, 'temp': 63, 'bat': BAT, 'taps': ['battery', 'weather']}),
     ('5 s later: the whole charge', 'America/Los_Angeles',

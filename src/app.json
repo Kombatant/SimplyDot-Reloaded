@@ -3,11 +3,11 @@
   "app": {
     "appIdType": 0,
     "appId": 9593023,
-    "appName": "SimplyDot Reloaded 1.4.7",
+    "appName": "SimplyDot Reloaded 1.4.8",
     "appType": "watchface",
     "version": {
-      "code": 14,
-      "name": "1.4.7"
+      "code": 15,
+      "name": "1.4.8"
     },
     "vender": "zepp",
     "description": "",
@@ -31,7 +31,7 @@
   "i18n": {
     "en-US": {
       "icon": "1.png",
-      "appName": "SimplyDot Reloaded 1.4.7"
+      "appName": "SimplyDot Reloaded 1.4.8"
     }
   },
   "defaultLanguage": "en-US",

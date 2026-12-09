@@ -6,6 +6,8 @@
 - src/assets/tx_degf.png  "°f" in the style of the existing "°c" (89.png)
 - src/assets/tx_minus.png minus sign for negative temperatures
 - src/assets/w_total.png  "total" for the battery popup, cropped to its ink like w_left.png
+- src/assets/bat_1.png … bat_4.png  dotted battery after the battery level, 1-4 inner rows lit by level
+                        (the bolt 178.png while charging); bat_gap.png is the blank the level leaves for it
 - Makes the images drawn over the globe transparent where they were black, by changing only their
   palettes (premultiplied: colour kept, alpha = brightness), so text no longer cuts black boxes out of
   the globe and looks the same over black. Safe to rerun.
@@ -134,6 +136,39 @@ def minus():
     return img
 
 
+def battery_icon(fill):
+    """bat_<fill>.png: a dotted battery (cap on top) on the battery digits' 4 px dot grid with its
+    bottom `fill` of 4 inner rows lit, the same size as the charging bolt 178.png it swaps with.
+    fill 0 is the blank bat_gap.png that the system battery number keeps free for it."""
+    b, off = read_tga(os.path.join(ASSETS, '76.png'))
+    pw, h = struct.unpack('<HH', b[12:16])
+    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4)
+    px = np.frombuffer(b[off + 1024:off + 1024 + pw * h], np.uint8).reshape(h, pw)
+    dot = visible_lum(pal[px])[12:17, 4:9]   # one dot of the 0's left side, centred at (6.5, 14)
+    w = struct.unpack('<H', read_tga(os.path.join(ASSETS, '178.png'))[0][22:24])[0]
+    out = np.zeros((h, w))
+    cols = [3, 7, 11, 15, 19]
+    rows = [5.5, 9.5, 13.5, 18, 22, 26, 30]  # the digits' rows
+    pattern = ['.XXX.',
+               'XXXXX',
+               'X...X',
+               'X...X',
+               'X...X',
+               'X...X',
+               'XXXXX']
+    pattern[6 - fill:6] = ['XXXXX'] * fill
+    for r, line in zip(rows, pattern):
+        for c, on in zip(cols, line):
+            if on == 'X' and fill > 0:
+                y0, x0 = int(round(r)) - 2, c - 2
+                out[y0:y0 + 5, x0:x0 + 5] = np.maximum(out[y0:y0 + 5, x0:x0 + 5], dot)
+    img = np.zeros((h, w, 4), np.uint8)
+    img[..., :3] = 255
+    img[..., 3] = np.round(np.round(out / 255.0 * 32) / 32 * 255).astype(np.uint8)
+    img[img[..., 3] == 0] = 0
+    return img
+
+
 def word(text, ss=4):
     """A whole word for the battery popup (w_*.png), cropped to its ink like w_left.png."""
     f = ImageFont.truetype(FONT, FONT_SIZE * ss)
@@ -165,7 +200,9 @@ def main():
         premultiply_palette(os.path.join(ASSETS, n))
     write_tga(os.path.join(ASSETS, 'tx_degf.png'), deg_f())
     write_tga(os.path.join(ASSETS, 'tx_minus.png'), minus())
-    print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png' % (len(CHARS), len(OVER_GLOBE)))
+    for fill in range(5):
+        write_tga(os.path.join(ASSETS, 'bat_%d.png' % fill if fill else 'bat_gap.png'), battery_icon(fill))
+    print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png, bat_gap.png, bat_1-4.png' % (len(CHARS), len(OVER_GLOBE)))
     build_words()
 
 
