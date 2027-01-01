@@ -5,7 +5,7 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 ![SimplyDot Reloaded: normal screen, battery estimate and always-on screen](docs/screenshot.png)
 
-*Left to right: the normal screen with the globe on Toronto, the same face in Tokyo with amber minutes while charging, in Oakland after tapping the battery (time left) and the weather line (°f), the same 5 seconds later (the whole charge), and the always-on screen.*
+*Left to right: the normal screen with the globe on Toronto, the same face in Tokyo with amber minutes while charging, the battery line when the phone is not connected, in Oakland after tapping the battery (time left) and the weather line (°f), the same 5 seconds later (the whole charge), and the always-on screen.*
 
 ## Install
 
@@ -13,8 +13,8 @@ Every line is right-aligned, the big clock dominates the middle, and the minutes
 
 1. Open this page on another screen (a computer, for example).
 2. In the **Zepp** app on your phone, go to **Profile → your watch → Developer Mode → Scan**.
-3. Scan the QR code. The watch face downloads from the [v1.4.8 release](../../releases/tag/v1.4.8) and installs on your watch.
-4. To check which version you have, look at the face's name under **Developer Mode**: it includes the version, e.g. `SimplyDot Reloaded 1.4.8`.
+3. Scan the QR code. The watch face downloads from the [v1.4.9 release](../../releases/tag/v1.4.9) and installs on your watch.
+4. To check which version you have, look at the face's name under **Developer Mode**: it includes the version, e.g. `SimplyDot Reloaded 1.4.9`.
 
 If you don't see **Developer Mode**, go to **Profile → Settings → About** and tap the Zepp logo 7 times.
 Your phone and watch must be signed in to the same Zepp account, and you need Zepp app 6.6.0 or newer.
@@ -22,7 +22,7 @@ Your phone and watch must be signed in to the same Zepp account, and you need Ze
 The QR code contains:
 
 ```
-zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.8/SimplyDot_Reloaded.zip
+zpkd1://github.com/Kombatant/SimplyDot-Reloaded/releases/download/v1.4.9/SimplyDot_Reloaded.zip
 ```
 
 You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../releases) and host it anywhere. Build your own QR code from its direct-download link with `https://` replaced by `zpkd1://`.
@@ -34,6 +34,7 @@ You can also download `SimplyDot_Reloaded.zip` from the [releases page](../../re
 - **Big clock with coloured minutes.** Tap the clock to cycle the minute colour: white, red, blue, YInMn blue (default), amber, yellow and purple. The am/pm marker (12-hour mode) follows the same colour, and your choice is remembered.
 - **One-line date:** `sat 03 jan 2026`, with the full four-digit year.
 - **Battery line:** the level with a dotted battery icon that fills with the charge: one row lit below 38%, two from 38%, three from 63% and four from 88%. It never shows empty, so it can't be read as a `0`. While the watch charges it reads `charging 76` with a bolt instead; see [How the battery estimate works](#how-the-battery-estimate-works) for how the face notices.
+- **Phone not connected:** when the watch loses its Bluetooth connection to the phone, a Bluetooth sign with a small red x appears at the right end of the battery line, and the rest of the line moves left to make room. It disappears when the phone is back.
 - **Battery time left.** Tap the battery line to show an estimate, such as `13d 20h left`, for 5 seconds, then the whole charge's expected life, such as `total 17d 7h`, for another 5 seconds. Tap again to skip ahead: from the time left to the total, from the total back to the battery. See [How the battery estimate works](#how-the-battery-estimate-works).
 - **Dotted globe that follows you.** A dot-matrix globe rises behind the bottom lines, turned so the place your weather comes from sits under a small marker. Land near you takes the minute colour and the rest stays grey. See [How the globe finds you](#how-the-globe-finds-you).
 - **Weather line with your city:** `toronto 17°c` plus a weather icon. Tap the weather line to switch between °c and °f; your choice is remembered. Long city names are shortened to whole words where possible. Greek names are spelled in Latin letters; names in other scripts the dot font can't draw (for example Chinese) are left out.

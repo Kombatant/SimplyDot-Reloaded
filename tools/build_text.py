@@ -8,6 +8,7 @@
 - src/assets/w_total.png  "total" for the battery popup, cropped to its ink like w_left.png
 - src/assets/bat_1.png … bat_4.png  dotted battery after the battery level, 1-4 inner rows lit by level
                         (the bolt 178.png while charging); bat_gap.png is the blank the level leaves for it
+- src/assets/bt_off.png   dotted bluetooth sign with a small red x: the phone isn't connected
 - Makes the images drawn over the globe transparent where they were black, by changing only their
   palettes (premultiplied: colour kept, alpha = brightness), so text no longer cuts black boxes out of
   the globe and looks the same over black. Safe to rerun.
@@ -169,6 +170,36 @@ def battery_icon(fill):
     return img
 
 
+def bluetooth_off():
+    """bt_off.png: a white bluetooth sign and a small red x on the battery digits' dot grid."""
+    b, off = read_tga(os.path.join(ASSETS, '76.png'))
+    pw, h = struct.unpack('<HH', b[12:16])
+    pal = np.frombuffer(b[off:off + 1024], np.uint8).reshape(256, 4)
+    px = np.frombuffer(b[off + 1024:off + 1024 + pw * h], np.uint8).reshape(h, pw)
+    dot = visible_lum(pal[px])[12:17, 4:9]   # the same dot as battery_icon
+    rows = [5.5, 9.5, 13.5, 18, 22, 26, 30]
+    pattern = ['..X......',
+               '..XX.....',
+               'X.X.X....',
+               '.XXX.....',
+               'X.X.X.r.r',
+               '..XX...r.',
+               '..X...r.r']
+    img = np.zeros((h, 40, 4), np.uint8)
+    for key, colour in (('X', (255, 255, 255)), ('r', (226, 52, 40))):
+        out = np.zeros((h, 40))
+        for r, line in zip(rows, pattern):
+            for i, ch in enumerate(line):
+                if ch == key:
+                    y0, x0 = int(round(r)) - 2, 1 + 4 * i
+                    out[y0:y0 + 5, x0:x0 + 5] = np.maximum(out[y0:y0 + 5, x0:x0 + 5], dot)
+        a = np.round(np.round(out / 255.0 * 32) / 32 * 255).astype(np.uint8)
+        on = a > img[..., 3]
+        img[on, :3] = colour
+        img[on, 3] = a[on]
+    return img
+
+
 def word(text, ss=4):
     """A whole word for the battery popup (w_*.png), cropped to its ink like w_left.png."""
     f = ImageFont.truetype(FONT, FONT_SIZE * ss)
@@ -202,7 +233,8 @@ def main():
     write_tga(os.path.join(ASSETS, 'tx_minus.png'), minus())
     for fill in range(5):
         write_tga(os.path.join(ASSETS, 'bat_%d.png' % fill if fill else 'bat_gap.png'), battery_icon(fill))
-    print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png, bat_gap.png, bat_1-4.png' % (len(CHARS), len(OVER_GLOBE)))
+    write_tga(os.path.join(ASSETS, 'bt_off.png'), bluetooth_off())
+    print('%d letters, %d images made transparent, tx_degf.png, tx_minus.png, bat_gap.png, bat_1-4.png, bt_off.png' % (len(CHARS), len(OVER_GLOBE)))
     build_words()
 
 

@@ -21,7 +21,7 @@ The globe geometry (`CX`, `CY`, `R`, rows, columns) and the bucket count must ma
 
 ## build_text.py
 
-Builds the weather-line text: the city-name letters `tx_a.png` … `tx_z.png`, `tx_0.png` … `tx_9.png`, `tx_dash.png` and `tx_apos.png` in the Doto font (styled like the weekday and month labels), plus `tx_degf.png` (°f), `tx_minus.png` and the battery popup word `w_total.png`. It also makes the images drawn over the globe transparent where they were black, by changing only their palettes. It is safe to run again.
+Builds the weather-line text: the city-name letters `tx_a.png` … `tx_z.png`, `tx_0.png` … `tx_9.png`, `tx_dash.png` and `tx_apos.png` in the Doto font (styled like the weekday and month labels), plus `tx_degf.png` (°f), `tx_minus.png` the battery icons `bat_1.png` … `bat_4.png`, the "phone not connected" icon `bt_off.png` and the battery popup word `w_total.png`. It also makes the images drawn over the globe transparent where they were black, by changing only their palettes. It is safe to run again.
 
 ```sh
 python3 tools/build_text.py

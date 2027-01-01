@@ -2,7 +2,7 @@
     ** Watch_Face_Editor tool v 18.0
     ** watchface js version v2.1.1
     ** Copyright © SashaCX75. All Rights Reserved
-    ** SimplyDot Reloaded v1.4.7 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
+    ** SimplyDot Reloaded v1.4.9 (Bip Max): colour switching, one-line date (ddd dd mmm yyyy), larger clock, red heart,
     ** dotted globe that follows the weather location, city name and °c/°f switch on the weather line
     */
 
@@ -45,6 +45,8 @@
         const ICONS = { bolt: ['178.png', 26] };     // key -> [image, width]
         const BAT_ICON = ['bat_1.png', 'bat_2.png', 'bat_3.png', 'bat_4.png'];   // 1-4 inner rows lit
         const BAT_ICON_X = L.batt[0] + L.batt[1] - ICONS.bolt[1];   // where the number's blank unit sits (388)
+        const BT_OFF = { src: 'bt_off.png', w: 40, gap: 10 };       // "phone not connected", at the right end of the top line
+        const BT_SHIFT = BT_OFF.w + BT_OFF.gap;                     // how far the rest of the line moves left for it
         const CHARGE_CHECK_MS = 60000;  // while charging, look again this often so the line ends on time
 
         let colorIndex = DEFAULT_COLOR;
@@ -52,10 +54,13 @@
         let yearDigits = [];
         let timeSensor = null;
         let batSensor = null;
-        let batteryText = null;
-        let batteryIcon = null;         // the battery after the number, filled by level
+        let batteryText = [];           // the battery number: [usual place, moved left for the bluetooth icon]
+        let batteryIcon = [];           // the battery after the number, filled by level; same two places
+        let btIcon = null;
+        let btOff = false;              // true while the watch has no connection to the phone
         let popupImgs = [];
         let popupTimer = null;
+        let popupShown = null;          // tokens the popup is showing, to redraw it when the connection changes
         let popupTotal = null;          // tokens for the "total" step while it is still to come, else null
         let chargeImgs = [];            // the "charging 76 (bolt)" line, shown instead of the battery line
         let chargeTimer = null;
@@ -280,7 +285,7 @@
             if (popupTimer) return;                     // the popup owns the line for now
             if (charging) layoutLine([['w', 'charging'], ['n', String(lvl)], ['i', 'bolt']], chargeImgs);
             else for (let i = 0; i < chargeImgs.length; i++) chargeImgs[i].setProperty(hmUI.prop.VISIBLE, false);
-            if (batteryIcon && lvl >= 0) batteryIcon.setProperty(hmUI.prop.SRC, BAT_ICON[batIconIndex(lvl)]);
+            if (lvl >= 0) for (let i = 0; i < batteryIcon.length; i++) batteryIcon[i].setProperty(hmUI.prop.SRC, BAT_ICON[batIconIndex(lvl)]);
             showBatteryNumber(!charging);
         }
         // never empty, so it can't be read as a 0: one row below 38%, then a row per 25%
@@ -288,8 +293,26 @@
             return lvl >= 88 ? 3 : lvl >= 63 ? 2 : lvl >= 38 ? 1 : 0;
         }
         function showBatteryNumber(on) {
-            if (batteryText) batteryText.setProperty(hmUI.prop.VISIBLE, on);
-            if (batteryIcon) batteryIcon.setProperty(hmUI.prop.VISIBLE, on);
+            for (let i = 0; i < batteryText.length; i++) {
+                const here = on && i === (btOff ? 1 : 0);
+                batteryText[i].setProperty(hmUI.prop.VISIBLE, here);
+                batteryIcon[i].setProperty(hmUI.prop.VISIBLE, here);
+            }
+        }
+        // ---------- phone connection ----------
+        // Only a clear "not connected" counts: if the watch can't tell, the line stays as it is when connected.
+        function isBtOff(status) {
+            return status === false || status === 0;
+        }
+        function readConnection() {
+            try { return isBtOff(hmBle.connectStatus()); } catch (e) { return false; }
+        }
+        function onConnection(off) {
+            if (off === btOff) return;
+            btOff = off;
+            if (btIcon) btIcon.setProperty(hmUI.prop.VISIBLE, off);
+            if (popupTimer && popupShown) layoutLine(popupShown, popupImgs);
+            updateBatteryLine();
         }
         function onBattery() {
             sampleBattery();
@@ -309,15 +332,16 @@
             popupAfter(POPUP_MS, hidePopup);
         }
         function drawPopup(tokens) {
+            popupShown = tokens;
             layoutLine(tokens, popupImgs);
             for (let i = 0; i < chargeImgs.length; i++) chargeImgs[i].setProperty(hmUI.prop.VISIBLE, false);
             showBatteryNumber(false);
         }
         // tokens: ['w', word] | ['u', unit letter] | ['n', digits] | ['i', icon]; imgs: the pool to draw with
         function layoutLine(tokens, imgs) {
-            // lay out right-to-left so the line ends on the shared right edge
+            // lay out right-to-left so the line ends on the shared right edge, or before the bluetooth icon
             const items = [];
-            let x = L.popup.right;
+            let x = L.popup.right - (btOff ? BT_SHIFT : 0);
             for (let i = tokens.length - 1; i >= 0; i--) {
                 const [kind, val] = tokens[i];
                 if (kind === 'w' || kind === 'u') {
@@ -982,20 +1006,30 @@
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
 
-            batteryText = hmUI.createWidget(hmUI.widget.TEXT_IMG, {
-              x: L.batt[0], y: L.batt[2], w: L.batt[1], h: L.bat_h,
-              font_array: ["76.png","77.png","78.png","79.png","80.png","81.png","82.png","83.png","84.png","85.png"],
-              padding: false, h_space: 0,
-              unit_sc: 'bat_gap.png', unit_tc: 'bat_gap.png', unit_en: 'bat_gap.png',   // blank: room for the icon
-              align_h: hmUI.align.RIGHT,
-              type: hmUI.data_type.BATTERY,
+            for (let i = 0; i < 2; i++) {       // 0: usual place, 1: moved left for the bluetooth icon
+              batteryText.push(hmUI.createWidget(hmUI.widget.TEXT_IMG, {
+                x: L.batt[0] - i * BT_SHIFT, y: L.batt[2], w: L.batt[1], h: L.bat_h,
+                font_array: ["76.png","77.png","78.png","79.png","80.png","81.png","82.png","83.png","84.png","85.png"],
+                padding: false, h_space: 0,
+                unit_sc: 'bat_gap.png', unit_tc: 'bat_gap.png', unit_en: 'bat_gap.png',   // blank: room for the icon
+                align_h: hmUI.align.RIGHT,
+                type: hmUI.data_type.BATTERY,
+                show_level: hmUI.show_level.ONLY_NORMAL,
+              }));
+              batteryIcon.push(hmUI.createWidget(hmUI.widget.IMG, {
+                x: BAT_ICON_X - i * BT_SHIFT, y: L.batt[2], w: ICONS.bolt[1], h: L.bat_h,
+                src: BAT_ICON[batIconIndex(Math.max(0, batLevel()))],
+                show_level: hmUI.show_level.ONLY_NORMAL,
+              }));
+            }
+            btOff = readConnection();
+            btIcon = hmUI.createWidget(hmUI.widget.IMG, {
+              x: L.batt[0] + L.batt[1] - BT_OFF.w, y: L.batt[2], w: BT_OFF.w, h: L.bat_h,
+              src: BT_OFF.src,
               show_level: hmUI.show_level.ONLY_NORMAL,
             });
-            batteryIcon = hmUI.createWidget(hmUI.widget.IMG, {
-              x: BAT_ICON_X, y: L.batt[2], w: ICONS.bolt[1], h: L.bat_h,
-              src: BAT_ICON[batIconIndex(Math.max(0, batLevel()))],
-              show_level: hmUI.show_level.ONLY_NORMAL,
-            });
+            btIcon.setProperty(hmUI.prop.VISIBLE, btOff);
+            try { hmBle.addListener(function (status) { onConnection(isBtOff(status)); }); } catch (e) {}
 
             tempSys = hmUI.createWidget(hmUI.widget.TEXT_IMG, {
               x: L.temp[0], y: L.temp[2], w: L.temp[1], h: L.bat_h,
@@ -1121,6 +1155,7 @@
                 updateYear();
                 applyColor();
                 sampleBattery();
+                onConnection(readConnection());
                 hidePopup();                // also redraws the battery line
                 refreshWeather();
               },
@@ -1134,6 +1169,7 @@
                 logger.log('index page.js on ready invoke');
             },
             onDestroy() {
+                try { hmBle.removeListener(); } catch (e) {}
                 logger.log('index page.js on destroy invoke');
             }
         });

@@ -9,7 +9,7 @@
 //   aod (true: always-on screen), bat {last, seg, sinceH, rate} (battery history: level now, level at
 //   the last charge, hours since it, learned rate in %/h, riseMin: minutes since a rise was seen live,
 //   which makes the face show it as charging), taps ['battery', 'weather', ...],
-//   wait (seconds to let pass after the taps).
+//   wait (seconds to let pass after the taps), btOff (true: no connection to the phone).
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -108,6 +108,7 @@ global.hmSetting = new Proxy({
     getTemperatureUnit: () => (sc.watchF ? 1 : 0),
     is12HourFormat: () => sc.h12 !== false,
 }, { get: (o, k) => (k in o ? o[k] : () => 0) });
+global.hmBle = { connectStatus: () => !sc.btOff, addListener() {}, removeListener() {} };
 global.hmApp = { packageInfo: () => ({}) };
 let face = null;
 global.DeviceRuntimeCore = {
