@@ -1,5 +1,8 @@
 # SimplyDot Reloaded
 
+> [!IMPORTANT]  
+> Used various LLMs as a playground for code generation and assistance in forking/structuring/coding the project.
+
 A minimal dot-matrix watch face for the **Amazfit Bip Max** (Zepp OS, 432 × 514).
 Every line is right-aligned, the big clock dominates the middle, and the minutes come in a colour of your choice.
 
